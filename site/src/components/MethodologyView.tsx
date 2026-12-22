@@ -64,7 +64,7 @@ export default function MethodologyView() {
         <div className="eyebrow">04 · Full Transparency, Plain-English Glossary &amp; Adversarial Audit</div>
         <h1 className="text-3xl sm:text-4xl font-bold text-ink">How We Tested It — Methodology &amp; Audit</h1>
         <p className="text-sm text-muted max-w-3xl leading-relaxed">
-          Start with the 30-second plain-English guide below, or dive into every preprocessing rule, baseline replication, adversarial sensitivity check, and all {manifest.length} documents in our library — including the 3 code bugs we found and fixed in V2.
+          Start with the 30-second plain-English guide below, or dive into every preprocessing rule, baseline replication, adversarial sensitivity check, and all {manifest.length} documents in our library.
         </p>
       </header>
 
@@ -159,16 +159,6 @@ export default function MethodologyView() {
               ))}
             </div>
           </div>
-
-          <div className="panel border-lab-amber/30 space-y-2">
-            <div className="eyebrow">V1 → V2 Forensic Code Audit Log</div>
-            <h3 className="text-lg font-semibold text-ink">3 Real Code Bugs Found &amp; Patched</h3>
-            <ul className="space-y-2 text-xs text-muted list-disc pl-5 leading-relaxed">
-              <li><strong className="text-ink">Bug #1 (exp07 char_3/char_5):</strong> <code>build_char_ngram_matrix</code> omitted <code>n=n_char</code> on query matrix, producing all-zero vectors for char-3 and char-5. Fixed and re-verified.</li>
-              <li><strong className="text-ink">Bug #2 (exp01 Jockers spelling):</strong> Stanford <code>dataMatrix.txt</code> spells Oliver Cowdery&apos;s 19 rows as <code>"Cowdrey"</code>. Added alias; now exact <code>239</code> BoM chapters &amp; <code>217</code> candidate rows.</li>
-              <li><strong className="text-ink">Bug #3 (exp04 Cosine Delta control):</strong> Two-class z-score standardization degraded the Federalist control. Switched to standard multi-author Würzburg background standardization + explicit GI pairwise accuracy.</li>
-            </ul>
-          </div>
         </div>
       )}
 
@@ -179,7 +169,7 @@ export default function MethodologyView() {
             <div className="eyebrow">Jockers et al. (2008) Stanford Replication</div>
             <h2 className="text-xl font-semibold text-ink">Closed-Set NSC — Exact Matrix Audit ({jRep.n_bom_chapters} BoM chapters / {jRep.n_candidates_docs} candidate rows)</h2>
             <p className="text-xs text-muted">
-              Fixing the <code>"Cowdrey"</code> typo restores all 19 Cowdery rows and yields exact 239 BoM chapters. Remember: closed-set NSC forces probabilities to sum to 1.0 even for unrelated authors (Dickens, Hawthorne, Melville).
+              Includes all 19 Oliver Cowdery rows (spelled <code>"Cowdrey"</code> in the Stanford matrix) and all 239 BoM chapters. Remember: closed-set NSC forces probabilities to sum to 1.0 even for unrelated authors (Dickens, Hawthorne, Melville).
             </p>
             <EChart option={jOption} height={320} />
           </div>
