@@ -207,6 +207,14 @@ export default function BottomLineView() {
         </div>
         <div className="flex flex-col items-start lg:items-end gap-2 shrink-0">
           <PipelineToggle pipeline={pipe} onChange={setPipe} />
+          <a
+            href={`${base}/reports/bom-stylometry-report.pdf`}
+            download="BoM-Forensic-Stylometry-Report.pdf"
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs font-mono font-medium bg-lab-cyan/15 text-lab-cyan border border-lab-cyan/40 hover:bg-lab-cyan/25 transition-colors"
+          >
+            <span>Download Full PDF Report</span>
+            <span className="text-[10px] opacity-80">8 pp. ↓</span>
+          </a>
           <div className="text-[11px] text-dim max-w-[260px] lg:text-right leading-snug">
             {pipe === 'controlled'
               ? 'Default view: quoted King James Bible verses and "and it came to pass" are removed so they can’t skew the comparison.'

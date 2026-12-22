@@ -99,6 +99,14 @@ function isActive(href: string) {
             <div class="text-[10px] font-mono text-dim">269k tokens · zero-punct · dual KJV</div>
           </div>
           <a
+            href={`${base}/reports/bom-stylometry-report.pdf`}
+            download="BoM-Forensic-Stylometry-Report.pdf"
+            class="flex items-center justify-between px-3 py-2 rounded-lg text-[11px] font-mono font-medium text-lab-cyan bg-lab-cyan/10 hover:bg-lab-cyan/20 border border-lab-cyan/40 transition-colors"
+          >
+            <span>Download PDF Report</span>
+            <span>↓</span>
+          </a>
+          <a
             href="https://github.com/michaelrussell4/bom-stylometry"
             target="_blank"
             rel="noreferrer"
@@ -119,9 +127,18 @@ function isActive(href: string) {
             </span>
             <span class="font-display font-semibold text-sm text-ink">BoM Stylometry</span>
           </a>
-          <span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-lab-emerald/10 border border-lab-emerald/30 text-lab-emerald">
-            v2 · Open-Set
-          </span>
+          <div class="flex items-center gap-2">
+            <a
+              href={`${base}/reports/bom-stylometry-report.pdf`}
+              download="BoM-Forensic-Stylometry-Report.pdf"
+              class="font-mono text-[10px] font-medium px-2.5 py-0.5 rounded-full bg-lab-cyan/15 border border-lab-cyan/40 text-lab-cyan hover:bg-lab-cyan/25 transition-colors"
+            >
+              PDF ↓
+            </a>
+            <span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-lab-emerald/10 border border-lab-emerald/30 text-lab-emerald">
+              v2 · Open-Set
+            </span>
+          </div>
         </div>
         <nav class="px-3 pb-2.5 flex gap-1.5 overflow-x-auto">
           {navItems.map((item) => {

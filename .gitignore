@@ -15,6 +15,7 @@ data/external/
 data/derived/
 data/processed/texts/
 *.pdf
+!site/public/reports/bom-stylometry-report.pdf
 *.epub
 
 # Frontend build artifacts
