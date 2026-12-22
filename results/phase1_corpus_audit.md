@@ -1,8 +1,8 @@
 # Phase 1 Corpus Engineering & Hygiene Audit
 
-- **Cataloged documents:** 590
-- **Included primary documents:** 578
-- **Total included words:** 12,010,448
+- **Cataloged documents:** 602
+- **Included primary documents:** 590
+- **Total included words:** 12,035,413
 - **Primary BoM (Skousen *Earliest Text*):** 269,228 words (OCR OOV: 0.678%, delta vs. 1830: +0.34%)
 - **Pipeline B KJV masked (Skousen):** 22,392 words (580 spans)
 - **Pipeline B formula stripped (Skousen):** 1,116 occurrences (6,613 words)
@@ -10,7 +10,7 @@
 ## Corpus Summary by Group
 | Group | Included / Total | Words | Max OOV Rate |
 | --- | ---: | ---: | ---: |
-| `candidate_19c` | 17 / 19 | 399,074 | 11.222% |
+| `candidate_19c` | 29 / 31 | 424,039 | 11.222% |
 | `candidate_js` | 11 / 11 | 6,761 | 10.648% |
 | `candidate_js_dictated` | 12 / 12 | 102,225 | 7.531% |
 | `candidate_js_mixed` | 0 / 4 | 0 | 13.402% |

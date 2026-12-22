@@ -127,13 +127,16 @@ def _evaluate_control_verification(df: pd.DataFrame) -> dict[str, Any]:
                 test_m[i] = True
 
     tr_m = ~test_m
-    cd = CosineDelta().fit(X_fed[tr_m], y_fed[tr_m], rejection_quantile=0.95)
+    bg_X = np.vstack([X_fed[tr_m], X_imp])
+    # Fit Würzburg Cosine Delta z-scores on multi-author background (Federalist + impostors),
+    # then calibrate intra-author rejection cutoff against held-in Federalist distances.
+    cd = CosineDelta().fit(X_fed[tr_m], y_fed[tr_m], rejection_quantile=0.95, background_X=bg_X)
     pos_preds, pos_dists = cd.predict(X_fed[test_m], use_open_set=True)
     neg_preds, neg_dists = cd.predict(X_neg, use_open_set=True)
 
     # GI same-author vs different-author AUC on held-out Federalist vs negative controls
-    g_mean = np.vstack([X_fed[tr_m], X_imp]).mean(axis=0)
-    g_std = np.where(np.vstack([X_fed[tr_m], X_imp]).std(axis=0) == 0, 1e-12, np.vstack([X_fed[tr_m], X_imp]).std(axis=0))
+    g_mean = bg_X.mean(axis=0)
+    g_std = np.where(bg_X.std(axis=0) == 0, 1e-12, bg_X.std(axis=0))
     same_scores, diff_scores = [], []
     test_idxs = np.where(test_m)[0][:18]
     for ti in test_idxs:
@@ -156,6 +159,8 @@ def _evaluate_control_verification(df: pd.DataFrame) -> dict[str, Any]:
         )
         for ni in neg_sample_idx
     ]
+    gi_pairwise_acc = float(np.mean(np.array(same_scores) > np.array(diff_scores)))
+    gi_oos_rej_05 = float(np.mean(np.array(oos_scores) < 0.5))
 
     return {
         "cosine_delta_fed_accuracy_all": round(float(np.mean(pos_preds == y_fed[test_m])), 4),
@@ -167,6 +172,8 @@ def _evaluate_control_verification(df: pd.DataFrame) -> dict[str, Any]:
         "gi_same_author_mean_score": round(float(np.mean(same_scores)), 4),
         "gi_diff_author_mean_score": round(float(np.mean(diff_scores)), 4),
         "gi_oos_mean_score": round(float(np.mean(oos_scores)), 4),
+        "gi_pairwise_accuracy": round(gi_pairwise_acc, 4),
+        "gi_oos_rejection_rate_at_0_5": round(gi_oos_rej_05, 4),
         "gi_accuracy_at_0_5": round(float((np.sum(np.array(same_scores) >= 0.5) + np.sum(np.array(diff_scores) < 0.5)) / max(len(same_scores) + len(diff_scores), 1)), 4),
     }
 

@@ -7,6 +7,21 @@ interface Props {
   className?: string;
 }
 
+export const LAB_THEME = {
+  text: '#EEF2F7',
+  muted: '#8B99B0',
+  dim: '#5E6B82',
+  grid: '#1E293B',
+  surface: '#121826',
+  border: '#222B3D',
+  cyan: '#22D3EE',
+  emerald: '#10B981',
+  amber: '#F59E0B',
+  rose: '#F43F5E',
+  violet: '#A78BFA',
+  slate: '#64748B',
+};
+
 export default function EChart({ option, height = 360, className = '' }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const inst = useRef<echarts.ECharts | null>(null);
@@ -26,7 +41,14 @@ export default function EChart({ option, height = 360, className = '' }: Props) 
 
   useEffect(() => {
     if (inst.current) {
-      inst.current.setOption(option, { notMerge: true });
+      inst.current.setOption(
+        {
+          backgroundColor: 'transparent',
+          textStyle: { fontFamily: 'Inter, system-ui, sans-serif', color: LAB_THEME.muted },
+          ...option,
+        },
+        { notMerge: true },
+      );
     }
   }, [option]);
 

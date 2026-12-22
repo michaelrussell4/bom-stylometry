@@ -1339,6 +1339,46 @@
     "oov_count": 112,
     "oov_rate": 0.02769
   },
+  "candidate_19c__phelps__1834__ma_v1n2_letter_from_w_w_phelps_to_oliver_cowdery_oct_20_18": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1681,
+    "checked_tokens_len3plus": 1338,
+    "oov_count": 114,
+    "oov_rate": 0.0852
+  },
+  "candidate_19c__phelps__1834__ma_v1n3_letter_from_w_w_phelps_to_oliver_cowdery_nov_6_183": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2008,
+    "checked_tokens_len3plus": 1597,
+    "oov_count": 101,
+    "oov_rate": 0.06324
+  },
+  "candidate_19c__phelps__1834__ma_v1n4_letter_to_oliver_cowdery_from_w_w_phelps_nov_13_18": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1897,
+    "checked_tokens_len3plus": 1507,
+    "oov_count": 100,
+    "oov_rate": 0.06636
+  },
+  "candidate_19c__phelps__1835__ma_v1n10_letter_to_oliver_cowdery_from_w_w_phelps_jul_1835": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2075,
+    "checked_tokens_len3plus": 1658,
+    "oov_count": 28,
+    "oov_rate": 0.01689
+  },
   "candidate_19c__phelps__1835__ma_v1n7_letter_cowdery": {
     "unicode_long_s_normalized": 0,
     "legacy_f_to_s_repairs": 0,
@@ -1348,6 +1388,86 @@
     "checked_tokens_len3plus": 891,
     "oov_count": 37,
     "oov_rate": 0.04153
+  },
+  "candidate_19c__phelps__1835__ma_v1n9_letter_from_w_w_phelps_to_oliver_cowdery_jun_1835": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2174,
+    "checked_tokens_len3plus": 1721,
+    "oov_count": 33,
+    "oov_rate": 0.01917
+  },
+  "candidate_19c__phelps__1835__ma_v2n1_letter_to_oliver_cowdery_from_w_w_phelps_oct_1835": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2059,
+    "checked_tokens_len3plus": 1633,
+    "oov_count": 61,
+    "oov_rate": 0.03735
+  },
+  "candidate_19c__phelps__1835__ma_v2n2_letter_to_oliver_cowdery_from_w_w_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2356,
+    "checked_tokens_len3plus": 1843,
+    "oov_count": 34,
+    "oov_rate": 0.01845
+  },
+  "candidate_19c__phelps__1836__ma_v2n10_letter_to_oliver_cowdery_from_w_w_phelps_june_2_1": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 796,
+    "checked_tokens_len3plus": 593,
+    "oov_count": 43,
+    "oov_rate": 0.07251
+  },
+  "candidate_19c__rigdon_early__1835__ma_v2n5_letter_to_oliver_barr_from_sidney_rigdon_nov_15_18": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3614,
+    "checked_tokens_len3plus": 2779,
+    "oov_count": 77,
+    "oov_rate": 0.02771
+  },
+  "candidate_19c__rigdon_early__1836__ma_v2n4_letter_from_sidney_rigdon_jan_1836": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3689,
+    "checked_tokens_len3plus": 2742,
+    "oov_count": 132,
+    "oov_rate": 0.04814
+  },
+  "candidate_19c__rigdon_early__1836__ma_v2n6_letter_to_o_barr_from_sidney_rigdon_mar_1836": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 768,
+    "checked_tokens_len3plus": 564,
+    "oov_count": 10,
+    "oov_rate": 0.01773
+  },
+  "candidate_19c__rigdon_early__1836__ma_v2n7_letter_to_oliver_cowdery_from_sidney_rigdon_apr_18": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1905,
+    "checked_tokens_len3plus": 1460,
+    "oov_count": 79,
+    "oov_rate": 0.05411
   },
   "candidate_19c__rigdon_early__1838__oration_4th_july_1838": {
     "unicode_long_s_normalized": 0,

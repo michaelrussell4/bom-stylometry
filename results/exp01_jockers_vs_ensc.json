@@ -23,84 +23,87 @@
         "fed_madison": {
           "n_chunks": 15,
           "forced_assignments": {
-            "ethan_smith": 12,
-            "pratt": 2,
-            "cowdery": 1
+            "ethan_smith": 13,
+            "rigdon_early": 2
           },
-          "mean_max_false_prob": 0.7511
+          "mean_max_false_prob": 0.8049
         },
         "impostor_dickens": {
           "n_chunks": 179,
           "forced_assignments": {
-            "joseph_smith_holograph": 123,
-            "pratt": 54,
-            "cowdery": 2
+            "joseph_smith_holograph": 127,
+            "pratt": 51,
+            "cowdery": 1
           },
-          "mean_max_false_prob": 0.9234
+          "mean_max_false_prob": 0.9235
         },
         "impostor_hawthorne": {
           "n_chunks": 116,
           "forced_assignments": {
-            "pratt": 98,
+            "pratt": 99,
             "spalding": 14,
-            "cowdery": 4
+            "cowdery": 3
           },
-          "mean_max_false_prob": 0.88
+          "mean_max_false_prob": 0.8745
         },
         "impostor_melville": {
           "n_chunks": 108,
           "forced_assignments": {
             "pratt": 91,
             "spalding": 9,
-            "cowdery": 6,
+            "cowdery": 3,
+            "rigdon_early": 3,
             "joseph_smith_holograph": 2
           },
-          "mean_max_false_prob": 0.8643
+          "mean_max_false_prob": 0.8514
         }
       },
       "open_set_ensc_negative_control_rejection": {
         "fed_madison": {
           "n_chunks": 15,
-          "rejected_as_unknown_rate": 0.4,
+          "rejected_as_unknown_rate": 0.1333,
           "assignments": {
-            "ethan_smith": 7,
-            "UNKNOWN": 6,
-            "rigdon_early": 2
+            "ethan_smith": 11,
+            "rigdon_early": 2,
+            "UNKNOWN": 2
           }
         },
         "impostor_dickens": {
           "n_chunks": 179,
-          "rejected_as_unknown_rate": 0.8994,
+          "rejected_as_unknown_rate": 0.7542,
           "assignments": {
-            "UNKNOWN": 161,
-            "joseph_smith_holograph": 11,
-            "pratt": 7
+            "UNKNOWN": 135,
+            "joseph_smith_holograph": 30,
+            "pratt": 14
           }
         },
         "impostor_hawthorne": {
           "n_chunks": 116,
-          "rejected_as_unknown_rate": 0.1466,
+          "rejected_as_unknown_rate": 0.1121,
           "assignments": {
-            "pratt": 64,
-            "spalding": 28,
-            "UNKNOWN": 17,
+            "pratt": 63,
+            "spalding": 32,
+            "UNKNOWN": 13,
             "cowdery": 6,
-            "joseph_smith_holograph": 1
+            "joseph_smith_holograph": 1,
+            "rigdon_early": 1
           }
         },
         "impostor_melville": {
           "n_chunks": 108,
-          "rejected_as_unknown_rate": 0.1759,
+          "rejected_as_unknown_rate": 0.1667,
           "assignments": {
-            "pratt": 58,
-            "UNKNOWN": 19,
-            "cowdery": 15,
-            "spalding": 13,
-            "ethan_smith": 3
+            "pratt": 57,
+            "UNKNOWN": 18,
+            "cowdery": 12,
+            "spalding": 11,
+            "rigdon_early": 5,
+            "ethan_smith": 4,
+            "joseph_smith_holograph": 1
           }
         }
       },
-      "overall_open_set_rejection_rate": 0.4856
+      "overall_open_set_rejection_rate": 0.4019
     },
     "controlled": {
       "federalist_heldout_n_chunks": 19,
@@ -111,94 +114,98 @@
         "fed_madison": {
           "n_chunks": 15,
           "forced_assignments": {
-            "ethan_smith": 12,
-            "pratt": 2,
-            "cowdery": 1
+            "ethan_smith": 13,
+            "rigdon_early": 2
           },
-          "mean_max_false_prob": 0.7511
+          "mean_max_false_prob": 0.8049
         },
         "impostor_dickens": {
           "n_chunks": 179,
           "forced_assignments": {
-            "joseph_smith_holograph": 123,
-            "pratt": 54,
-            "cowdery": 2
+            "joseph_smith_holograph": 127,
+            "pratt": 51,
+            "cowdery": 1
           },
-          "mean_max_false_prob": 0.9234
+          "mean_max_false_prob": 0.9235
         },
         "impostor_hawthorne": {
           "n_chunks": 116,
           "forced_assignments": {
-            "pratt": 98,
+            "pratt": 99,
             "spalding": 14,
-            "cowdery": 4
+            "cowdery": 3
           },
-          "mean_max_false_prob": 0.88
+          "mean_max_false_prob": 0.8745
         },
         "impostor_melville": {
           "n_chunks": 108,
           "forced_assignments": {
             "pratt": 91,
             "spalding": 9,
-            "cowdery": 6,
+            "cowdery": 3,
+            "rigdon_early": 3,
             "joseph_smith_holograph": 2
           },
-          "mean_max_false_prob": 0.8643
+          "mean_max_false_prob": 0.8514
         }
       },
       "open_set_ensc_negative_control_rejection": {
         "fed_madison": {
           "n_chunks": 15,
-          "rejected_as_unknown_rate": 0.4,
+          "rejected_as_unknown_rate": 0.1333,
           "assignments": {
-            "ethan_smith": 7,
-            "UNKNOWN": 6,
-            "rigdon_early": 2
+            "ethan_smith": 11,
+            "rigdon_early": 2,
+            "UNKNOWN": 2
           }
         },
         "impostor_dickens": {
           "n_chunks": 179,
-          "rejected_as_unknown_rate": 0.8994,
+          "rejected_as_unknown_rate": 0.7542,
           "assignments": {
-            "UNKNOWN": 161,
-            "joseph_smith_holograph": 11,
-            "pratt": 7
+            "UNKNOWN": 135,
+            "joseph_smith_holograph": 30,
+            "pratt": 14
           }
         },
         "impostor_hawthorne": {
           "n_chunks": 116,
-          "rejected_as_unknown_rate": 0.1466,
+          "rejected_as_unknown_rate": 0.1121,
           "assignments": {
-            "pratt": 64,
-            "spalding": 28,
-            "UNKNOWN": 17,
+            "pratt": 63,
+            "spalding": 32,
+            "UNKNOWN": 13,
             "cowdery": 6,
-            "joseph_smith_holograph": 1
+            "joseph_smith_holograph": 1,
+            "rigdon_early": 1
           }
         },
         "impostor_melville": {
           "n_chunks": 108,
-          "rejected_as_unknown_rate": 0.1759,
+          "rejected_as_unknown_rate": 0.1667,
           "assignments": {
-            "pratt": 58,
-            "UNKNOWN": 19,
-            "cowdery": 15,
-            "spalding": 13,
-            "ethan_smith": 3
+            "pratt": 57,
+            "UNKNOWN": 18,
+            "cowdery": 12,
+            "spalding": 11,
+            "rigdon_early": 5,
+            "ethan_smith": 4,
+            "joseph_smith_holograph": 1
           }
         }
       },
-      "overall_open_set_rejection_rate": 0.4856
+      "overall_open_set_rejection_rate": 0.4019
     }
   },
   "primary_results": {
     "jockers_2008_stanford_nsc_replication": {
-      "n_candidates_docs": 198,
-      "n_bom_chapters": 258,
+      "n_candidates_docs": 217,
+      "n_bom_chapters": 239,
       "n_features": 106,
-      "cv_threshold": 0.5,
+      "cv_threshold": 0.25,
       "candidate_classes": {
         "barlow": 12,
+        "cowdery": 19,
         "isaiah_malachi": 70,
         "longfellow": 23,
         "pratt": 53,
@@ -206,18 +213,20 @@
         "spalding": 17
       },
       "bom_assigned_counts": {
-        "rigdon": 92,
-        "isaiah_malachi": 80,
-        "spalding": 71,
-        "pratt": 14,
-        "longfellow": 1
+        "isaiah_malachi": 78,
+        "rigdon": 72,
+        "spalding": 62,
+        "cowdery": 17,
+        "pratt": 8,
+        "longfellow": 2
       },
       "bom_assigned_shares": {
-        "rigdon": 0.3566,
-        "isaiah_malachi": 0.3101,
-        "spalding": 0.2752,
-        "pratt": 0.0543,
-        "longfellow": 0.0039
+        "isaiah_malachi": 0.3264,
+        "rigdon": 0.3013,
+        "spalding": 0.2594,
+        "cowdery": 0.0711,
+        "pratt": 0.0335,
+        "longfellow": 0.0084
       },
       "published_jockers_2008_benchmark_shares": {
         "rigdon": 0.39,
@@ -228,7 +237,7 @@
         "longfellow": 0.01,
         "barlow": 0.0
       },
-      "mean_max_closed_set_prob": 0.8268
+      "mean_max_closed_set_prob": 0.8258
     },
     "skousen_earliest_text_regimes": {
       "raw": {
@@ -241,20 +250,21 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 199,
+          "n_candidate_chunks": 211,
           "n_bom_chunks": 134,
           "closed_nsc_forced_shares": {
-            "phelps": 0.5597,
-            "cowdery": 0.2313,
-            "pratt": 0.1343,
-            "ethan_smith": 0.0522,
-            "rigdon_early": 0.0224
+            "cowdery": 0.4478,
+            "pratt": 0.2612,
+            "phelps": 0.1269,
+            "ethan_smith": 0.0896,
+            "rigdon_early": 0.0746
           },
           "open_ensc_shares": {
-            "UNKNOWN": 1.0
+            "UNKNOWN": 0.9925,
+            "phelps": 0.0075
           },
-          "open_ensc_unknown_rate": 1.0,
-          "median_min_distance": 576.17
+          "open_ensc_unknown_rate": 0.9925,
+          "median_min_distance": 494.58
         },
         "B_with_js_holograph": {
           "candidate_classes_present": [
@@ -266,21 +276,21 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 202,
+          "n_candidate_chunks": 214,
           "n_bom_chunks": 134,
           "closed_nsc_forced_shares": {
-            "phelps": 0.5149,
-            "cowdery": 0.2239,
-            "pratt": 0.1269,
-            "ethan_smith": 0.0672,
-            "joseph_smith_holograph": 0.0448,
-            "rigdon_early": 0.0224
+            "cowdery": 0.4478,
+            "pratt": 0.2239,
+            "phelps": 0.1194,
+            "joseph_smith_holograph": 0.0896,
+            "ethan_smith": 0.0821,
+            "rigdon_early": 0.0373
           },
           "open_ensc_shares": {
             "UNKNOWN": 1.0
           },
           "open_ensc_unknown_rate": 1.0,
-          "median_min_distance": 563.38
+          "median_min_distance": 503.61
         },
         "C_with_js_holo_and_dictated": {
           "candidate_classes_present": [
@@ -293,22 +303,21 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 253,
+          "n_candidate_chunks": 265,
           "n_bom_chunks": 134,
           "closed_nsc_forced_shares": {
-            "joseph_smith_dictated": 0.6418,
+            "joseph_smith_dictated": 0.6791,
             "cowdery": 0.1194,
             "ethan_smith": 0.097,
-            "pratt": 0.0746,
-            "phelps": 0.0448,
+            "pratt": 0.0821,
             "rigdon_early": 0.0224
           },
           "open_ensc_shares": {
-            "UNKNOWN": 0.6866,
-            "joseph_smith_dictated": 0.3134
+            "UNKNOWN": 0.6418,
+            "joseph_smith_dictated": 0.3582
           },
-          "open_ensc_unknown_rate": 0.6866,
-          "median_min_distance": 364.76
+          "open_ensc_unknown_rate": 0.6418,
+          "median_min_distance": 338.13
         },
         "D_with_pseudo_biblical_controls": {
           "candidate_classes_present": [
@@ -321,21 +330,19 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 491,
+          "n_candidate_chunks": 503,
           "n_bom_chunks": 134,
           "closed_nsc_forced_shares": {
-            "pseudo_biblical": 0.9254,
+            "pseudo_biblical": 0.9627,
             "joseph_smith_holograph": 0.0224,
-            "rigdon_early": 0.0224,
-            "cowdery": 0.0149,
-            "phelps": 0.0149
+            "cowdery": 0.0149
           },
           "open_ensc_shares": {
-            "UNKNOWN": 0.9478,
-            "pseudo_biblical": 0.0522
+            "UNKNOWN": 0.9179,
+            "pseudo_biblical": 0.0821
           },
-          "open_ensc_unknown_rate": 0.9478,
-          "median_min_distance": 491.67
+          "open_ensc_unknown_rate": 0.9179,
+          "median_min_distance": 466.58
         }
       },
       "controlled": {
@@ -348,20 +355,20 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 199,
+          "n_candidate_chunks": 211,
           "n_bom_chunks": 120,
           "closed_nsc_forced_shares": {
-            "phelps": 0.4167,
-            "pratt": 0.25,
-            "cowdery": 0.2083,
-            "ethan_smith": 0.1083,
-            "rigdon_early": 0.0167
+            "cowdery": 0.375,
+            "pratt": 0.3167,
+            "ethan_smith": 0.1667,
+            "phelps": 0.1,
+            "rigdon_early": 0.0417
           },
           "open_ensc_shares": {
             "UNKNOWN": 1.0
           },
           "open_ensc_unknown_rate": 1.0,
-          "median_min_distance": 542.46
+          "median_min_distance": 492.27
         },
         "B_with_js_holograph": {
           "candidate_classes_present": [
@@ -373,21 +380,21 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 202,
+          "n_candidate_chunks": 214,
           "n_bom_chunks": 120,
           "closed_nsc_forced_shares": {
-            "phelps": 0.375,
-            "pratt": 0.2167,
-            "cowdery": 0.2,
-            "ethan_smith": 0.15,
-            "joseph_smith_holograph": 0.0417,
-            "rigdon_early": 0.0167
+            "cowdery": 0.3583,
+            "pratt": 0.275,
+            "ethan_smith": 0.1583,
+            "joseph_smith_holograph": 0.1083,
+            "phelps": 0.075,
+            "rigdon_early": 0.025
           },
           "open_ensc_shares": {
             "UNKNOWN": 1.0
           },
           "open_ensc_unknown_rate": 1.0,
-          "median_min_distance": 547.61
+          "median_min_distance": 502.91
         },
         "C_with_js_holo_and_dictated": {
           "candidate_classes_present": [
@@ -400,21 +407,21 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 253,
+          "n_candidate_chunks": 265,
           "n_bom_chunks": 120,
           "closed_nsc_forced_shares": {
             "joseph_smith_dictated": 0.6333,
-            "ethan_smith": 0.15,
-            "pratt": 0.1083,
+            "ethan_smith": 0.1583,
+            "pratt": 0.1,
             "cowdery": 0.1,
             "rigdon_early": 0.0083
           },
           "open_ensc_shares": {
-            "UNKNOWN": 0.675,
-            "joseph_smith_dictated": 0.325
+            "UNKNOWN": 0.6333,
+            "joseph_smith_dictated": 0.3667
           },
-          "open_ensc_unknown_rate": 0.675,
-          "median_min_distance": 356.04
+          "open_ensc_unknown_rate": 0.6333,
+          "median_min_distance": 329.65
         },
         "D_with_pseudo_biblical_controls": {
           "candidate_classes_present": [
@@ -427,21 +434,20 @@
             "rigdon_early",
             "spalding"
           ],
-          "n_candidate_chunks": 490,
+          "n_candidate_chunks": 502,
           "n_bom_chunks": 120,
           "closed_nsc_forced_shares": {
-            "pseudo_biblical": 0.9333,
-            "phelps": 0.0167,
+            "pseudo_biblical": 0.9583,
             "joseph_smith_holograph": 0.0167,
             "cowdery": 0.0167,
-            "rigdon_early": 0.0167
+            "rigdon_early": 0.0083
           },
           "open_ensc_shares": {
-            "UNKNOWN": 0.925,
-            "pseudo_biblical": 0.075
+            "UNKNOWN": 0.9,
+            "pseudo_biblical": 0.1
           },
-          "open_ensc_unknown_rate": 0.925,
-          "median_min_distance": 466.58
+          "open_ensc_unknown_rate": 0.9,
+          "median_min_distance": 452.68
         }
       }
     }

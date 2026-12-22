@@ -42,7 +42,7 @@ def _rank_candidates_cd(df: pd.DataFrame, bom_cls: str, cand_classes: list[str],
     else:
         n_char = int(feat_type.replace("char", ""))
         X_c, vocab = build_char_ngram_matrix([s.split() for s in cand["tokens_str"]], n=n_char, max_features=450)
-        X_b, _ = build_char_ngram_matrix([s.split() for s in bom["tokens_str"]], vocab=vocab)
+        X_b, _ = build_char_ngram_matrix([s.split() for s in bom["tokens_str"]], n=n_char, vocab=vocab)
 
     cd = CosineDelta().fit(X_c, cand["author_class"].to_numpy())
     D = cd.distance_to_centroids(X_b)

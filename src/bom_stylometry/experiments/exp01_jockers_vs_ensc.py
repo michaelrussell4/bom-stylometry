@@ -38,6 +38,7 @@ def _load_jockers_matrix() -> tuple[pd.DataFrame, pd.DataFrame, list[str]]:
     cand_prefixes = {
         "barlow": "barlow",
         "cowdery": "cowdery",
+        "cowdrey": "cowdery",
         "isaiah": "isaiah_malachi",
         "malachi": "isaiah_malachi",
         "longfellow": "longfellow",
@@ -104,6 +105,8 @@ def _replicate_jockers_nsc() -> dict[str, Any]:
     probs = nsc.predict_proba(X_bom)
     counts = Counter(preds.tolist())
     n_bom = len(preds)
+    assert n_bom == 239, f"Expected 239 BoM chapters in Jockers matrix, got {n_bom}"
+    assert len(cand_df) == 217, f"Expected 217 candidate rows in Jockers matrix, got {len(cand_df)}"
     shares = {k: round(v / max(n_bom, 1), 4) for k, v in counts.most_common()}
 
     return {

@@ -28,11 +28,19 @@ class CosineDelta:
         norms = np.where(norms == 0, 1e-12, norms)
         return Z / norms
 
-    def fit(self, X: np.ndarray, y: np.ndarray, rejection_quantile: float = 0.95) -> "CosineDelta":
+    def fit(
+        self,
+        X: np.ndarray,
+        y: np.ndarray,
+        rejection_quantile: float = 0.95,
+        background_X: np.ndarray | None = None,
+        cutoff_margin: float = 1.12,
+    ) -> "CosineDelta":
         X = np.asarray(X, dtype=np.float64)
         y = np.asarray(y)
-        self.mean_ = X.mean(axis=0)
-        std = X.std(axis=0, ddof=1) if X.shape[0] > 1 else np.ones(X.shape[1])
+        Z_src = X if background_X is None else np.asarray(background_X, dtype=np.float64)
+        self.mean_ = Z_src.mean(axis=0)
+        std = Z_src.std(axis=0, ddof=1) if Z_src.shape[0] > 1 else np.ones(Z_src.shape[1])
         self.std_ = np.where(std == 0, 1e-12, std)
 
         U = self._transform_norm(X)
@@ -50,7 +58,7 @@ class CosineDelta:
 
         # Global open-set cutoff anchored at upper quantile of intra-author distances + small margin
         if all_intra:
-            self.global_cutoff_ = float(np.quantile(all_intra, rejection_quantile)) * 1.12
+            self.global_cutoff_ = float(np.quantile(all_intra, rejection_quantile)) * cutoff_margin
         return self
 
     def pairwise_distances(self, X_a: np.ndarray, X_b: np.ndarray | None = None) -> np.ndarray:

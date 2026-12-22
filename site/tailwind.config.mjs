@@ -4,20 +4,24 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        serif: ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif'],
+        display: ['"Space Grotesk"', 'Inter', 'system-ui', 'sans-serif'],
         sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
-        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'],
       },
       colors: {
-        paper: '#FAF9F6',
-        ink: '#14181F',
-        muted: '#5A6472',
-        rule: '#E4E2DC',
-        accent: {
-          indigo: '#3B4CCA',
-          teal: '#0F766E',
-          amber: '#B45309',
-          crimson: '#9F1239',
+        canvas: '#0B0F17',
+        surface: '#121826',
+        inset: '#172033',
+        borderline: '#222B3D',
+        ink: '#EEF2F7',
+        muted: '#8B99B0',
+        dim: '#5E6B82',
+        lab: {
+          cyan: '#22D3EE',
+          emerald: '#10B981',
+          amber: '#F59E0B',
+          rose: '#F43F5E',
+          violet: '#A78BFA',
         },
       },
     },

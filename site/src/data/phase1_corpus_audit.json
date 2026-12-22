@@ -1,7 +1,7 @@
 {
- "total_docs_cataloged": 590,
- "total_docs_included": 578,
- "total_words_included": 12010448,
+ "total_docs_cataloged": 602,
+ "total_docs_included": 590,
+ "total_words_included": 12035413,
  "by_group": {
   "primary_bom": {
    "docs_total": 1,
@@ -46,9 +46,9 @@
    "max_oov": 0.07531
   },
   "candidate_19c": {
-   "docs_total": 19,
-   "docs_included": 17,
-   "words_included": 399074,
+   "docs_total": 31,
+   "docs_included": 29,
+   "words_included": 424039,
    "max_oov": 0.11222
   },
   "quarantined_periodical": {
@@ -206,9 +206,9 @@
    "mean_oov": 0.0
   },
   "phelps": {
-   "docs_included": 2,
-   "words_included": 3613,
-   "mean_oov": 0.03713
+   "docs_included": 10,
+   "words_included": 18602,
+   "mean_oov": 0.04534
   },
   "pratt": {
    "docs_included": 4,
@@ -226,9 +226,9 @@
    "mean_oov": 0.0
   },
   "rigdon_early": {
-   "docs_included": 1,
-   "words_included": 5531,
-   "mean_oov": 0.0357
+   "docs_included": 5,
+   "words_included": 15507,
+   "mean_oov": 0.03668
   },
   "spalding": {
    "docs_included": 1,
@@ -439,18 +439,18 @@
   }
  },
  "chunk_counts": {
-  "1000_raw": 11874,
-  "1000_controlled": 11810,
-  "2000_raw": 5870,
-  "2000_controlled": 5839,
-  "5000_raw": 2268,
-  "5000_controlled": 2257
+  "1000_raw": 11899,
+  "1000_controlled": 11835,
+  "2000_raw": 5882,
+  "2000_controlled": 5851,
+  "5000_raw": 2273,
+  "5000_controlled": 2262
  },
  "pooled_short_classes": {
   "cowdery": 8,
   "joseph_smith_dictated": 12,
   "joseph_smith_holograph": 11,
-  "phelps": 2,
-  "rigdon_early": 1
+  "phelps": 10,
+  "rigdon_early": 5
  }
 }

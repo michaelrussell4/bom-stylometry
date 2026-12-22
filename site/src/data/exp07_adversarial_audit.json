@@ -35,84 +35,87 @@
      "fed_madison": {
       "n_chunks": 15,
       "forced_assignments": {
-       "ethan_smith": 12,
-       "pratt": 2,
-       "cowdery": 1
+       "ethan_smith": 13,
+       "rigdon_early": 2
       },
-      "mean_max_false_prob": 0.7511
+      "mean_max_false_prob": 0.8049
      },
      "impostor_dickens": {
       "n_chunks": 179,
       "forced_assignments": {
-       "joseph_smith_holograph": 123,
-       "pratt": 54,
-       "cowdery": 2
+       "joseph_smith_holograph": 127,
+       "pratt": 51,
+       "cowdery": 1
       },
-      "mean_max_false_prob": 0.9234
+      "mean_max_false_prob": 0.9235
      },
      "impostor_hawthorne": {
       "n_chunks": 116,
       "forced_assignments": {
-       "pratt": 98,
+       "pratt": 99,
        "spalding": 14,
-       "cowdery": 4
+       "cowdery": 3
       },
-      "mean_max_false_prob": 0.88
+      "mean_max_false_prob": 0.8745
      },
      "impostor_melville": {
       "n_chunks": 108,
       "forced_assignments": {
        "pratt": 91,
        "spalding": 9,
-       "cowdery": 6,
+       "cowdery": 3,
+       "rigdon_early": 3,
        "joseph_smith_holograph": 2
       },
-      "mean_max_false_prob": 0.8643
+      "mean_max_false_prob": 0.8514
      }
     },
     "open_set_ensc_negative_control_rejection": {
      "fed_madison": {
       "n_chunks": 15,
-      "rejected_as_unknown_rate": 0.4,
+      "rejected_as_unknown_rate": 0.1333,
       "assignments": {
-       "ethan_smith": 7,
-       "UNKNOWN": 6,
-       "rigdon_early": 2
+       "ethan_smith": 11,
+       "rigdon_early": 2,
+       "UNKNOWN": 2
       }
      },
      "impostor_dickens": {
       "n_chunks": 179,
-      "rejected_as_unknown_rate": 0.8994,
+      "rejected_as_unknown_rate": 0.7542,
       "assignments": {
-       "UNKNOWN": 161,
-       "joseph_smith_holograph": 11,
-       "pratt": 7
+       "UNKNOWN": 135,
+       "joseph_smith_holograph": 30,
+       "pratt": 14
       }
      },
      "impostor_hawthorne": {
       "n_chunks": 116,
-      "rejected_as_unknown_rate": 0.1466,
+      "rejected_as_unknown_rate": 0.1121,
       "assignments": {
-       "pratt": 64,
-       "spalding": 28,
-       "UNKNOWN": 17,
+       "pratt": 63,
+       "spalding": 32,
+       "UNKNOWN": 13,
        "cowdery": 6,
-       "joseph_smith_holograph": 1
+       "joseph_smith_holograph": 1,
+       "rigdon_early": 1
       }
      },
      "impostor_melville": {
       "n_chunks": 108,
-      "rejected_as_unknown_rate": 0.1759,
+      "rejected_as_unknown_rate": 0.1667,
       "assignments": {
-       "pratt": 58,
-       "UNKNOWN": 19,
-       "cowdery": 15,
-       "spalding": 13,
-       "ethan_smith": 3
+       "pratt": 57,
+       "UNKNOWN": 18,
+       "cowdery": 12,
+       "spalding": 11,
+       "rigdon_early": 5,
+       "ethan_smith": 4,
+       "joseph_smith_holograph": 1
       }
      }
     },
-    "overall_open_set_rejection_rate": 0.4856
+    "overall_open_set_rejection_rate": 0.4019
    },
    "controlled": {
     "federalist_heldout_n_chunks": 19,
@@ -123,109 +126,116 @@
      "fed_madison": {
       "n_chunks": 15,
       "forced_assignments": {
-       "ethan_smith": 12,
-       "pratt": 2,
-       "cowdery": 1
+       "ethan_smith": 13,
+       "rigdon_early": 2
       },
-      "mean_max_false_prob": 0.7511
+      "mean_max_false_prob": 0.8049
      },
      "impostor_dickens": {
       "n_chunks": 179,
       "forced_assignments": {
-       "joseph_smith_holograph": 123,
-       "pratt": 54,
-       "cowdery": 2
+       "joseph_smith_holograph": 127,
+       "pratt": 51,
+       "cowdery": 1
       },
-      "mean_max_false_prob": 0.9234
+      "mean_max_false_prob": 0.9235
      },
      "impostor_hawthorne": {
       "n_chunks": 116,
       "forced_assignments": {
-       "pratt": 98,
+       "pratt": 99,
        "spalding": 14,
-       "cowdery": 4
+       "cowdery": 3
       },
-      "mean_max_false_prob": 0.88
+      "mean_max_false_prob": 0.8745
      },
      "impostor_melville": {
       "n_chunks": 108,
       "forced_assignments": {
        "pratt": 91,
        "spalding": 9,
-       "cowdery": 6,
+       "cowdery": 3,
+       "rigdon_early": 3,
        "joseph_smith_holograph": 2
       },
-      "mean_max_false_prob": 0.8643
+      "mean_max_false_prob": 0.8514
      }
     },
     "open_set_ensc_negative_control_rejection": {
      "fed_madison": {
       "n_chunks": 15,
-      "rejected_as_unknown_rate": 0.4,
+      "rejected_as_unknown_rate": 0.1333,
       "assignments": {
-       "ethan_smith": 7,
-       "UNKNOWN": 6,
-       "rigdon_early": 2
+       "ethan_smith": 11,
+       "rigdon_early": 2,
+       "UNKNOWN": 2
       }
      },
      "impostor_dickens": {
       "n_chunks": 179,
-      "rejected_as_unknown_rate": 0.8994,
+      "rejected_as_unknown_rate": 0.7542,
       "assignments": {
-       "UNKNOWN": 161,
-       "joseph_smith_holograph": 11,
-       "pratt": 7
+       "UNKNOWN": 135,
+       "joseph_smith_holograph": 30,
+       "pratt": 14
       }
      },
      "impostor_hawthorne": {
       "n_chunks": 116,
-      "rejected_as_unknown_rate": 0.1466,
+      "rejected_as_unknown_rate": 0.1121,
       "assignments": {
-       "pratt": 64,
-       "spalding": 28,
-       "UNKNOWN": 17,
+       "pratt": 63,
+       "spalding": 32,
+       "UNKNOWN": 13,
        "cowdery": 6,
-       "joseph_smith_holograph": 1
+       "joseph_smith_holograph": 1,
+       "rigdon_early": 1
       }
      },
      "impostor_melville": {
       "n_chunks": 108,
-      "rejected_as_unknown_rate": 0.1759,
+      "rejected_as_unknown_rate": 0.1667,
       "assignments": {
-       "pratt": 58,
-       "UNKNOWN": 19,
-       "cowdery": 15,
-       "spalding": 13,
-       "ethan_smith": 3
+       "pratt": 57,
+       "UNKNOWN": 18,
+       "cowdery": 12,
+       "spalding": 11,
+       "rigdon_early": 5,
+       "ethan_smith": 4,
+       "joseph_smith_holograph": 1
       }
      }
     },
-    "overall_open_set_rejection_rate": 0.4856
+    "overall_open_set_rejection_rate": 0.4019
    }
   },
   "exp04_open_set_attribution": {
    "raw": {
-    "cosine_delta_fed_accuracy_all": 0.7222,
-    "cosine_delta_fed_false_reject_rate": 0.0,
-    "cosine_delta_oos_rejection_rate": 0.0,
-    "cosine_delta_global_cutoff": 1.1311,
-    "cosine_delta_pos_median_dist": 0.9165,
-    "cosine_delta_oos_median_dist": 1.0,
+    "cosine_delta_fed_accuracy_all": 0.8889,
+    "cosine_delta_fed_false_reject_rate": 0.0556,
+    "cosine_delta_oos_rejection_rate": 1.0,
+    "cosine_delta_global_cutoff": 0.4798,
+    "cosine_delta_pos_median_dist": 0.3258,
+    "cosine_delta_oos_median_dist": 1.146,
     "gi_same_author_mean_score": 0.9639,
     "gi_diff_author_mean_score": 0.9347,
     "gi_oos_mean_score": 0.0118,
+    "gi_pairwise_accuracy": 0.6111,
+    "gi_oos_rejection_rate_at_0_5": 1.0,
     "gi_accuracy_at_0_5": 0.5
    },
    "controlled": {
-    "cosine_delta_fed_accuracy_all": 0.7222,
-    "cosine_delta_fed_false_reject_rate": 0.0,
-    "cosine_delta_oos_rejection_rate": 0.0,
-    "cosine_delta_global_cutoff": 1.1311,
-    "cosine_delta_pos_median_dist": 0.9165,
-    "cosine_delta_oos_median_dist": 1.0,
+    "cosine_delta_fed_accuracy_all": 0.8889,
+    "cosine_delta_fed_false_reject_rate": 0.0556,
+    "cosine_delta_oos_rejection_rate": 1.0,
+    "cosine_delta_global_cutoff": 0.4798,
+    "cosine_delta_pos_median_dist": 0.3258,
+    "cosine_delta_oos_median_dist": 1.146,
     "gi_same_author_mean_score": 0.9639,
     "gi_diff_author_mean_score": 0.9347,
     "gi_oos_mean_score": 0.0118,
+    "gi_pairwise_accuracy": 0.6111,
+    "gi_oos_rejection_rate_at_0_5": 1.0,
     "gi_accuracy_at_0_5": 0.5
    }
   }
@@ -233,200 +243,200 @@
  "primary_results": {
   "chunk_size_sensitivity": {
    "size_1000": {
-    "joseph_smith_dictated": 0.842,
-    "kjv_1769": 0.9373,
-    "cowdery": 1.0015,
-    "ethan_smith": 1.022,
-    "joseph_smith_holograph": 1.0296,
-    "rigdon_early": 1.042,
-    "phelps": 1.0477,
-    "spalding": 1.0658,
-    "pseudo_biblical": 1.0672,
-    "pratt": 1.1142
+    "joseph_smith_dictated": 0.8426,
+    "kjv_1769": 0.936,
+    "rigdon_early": 0.985,
+    "cowdery": 1.0051,
+    "ethan_smith": 1.0245,
+    "joseph_smith_holograph": 1.0302,
+    "pseudo_biblical": 1.066,
+    "spalding": 1.0681,
+    "phelps": 1.0855,
+    "pratt": 1.1182
    },
    "size_2000": {
-    "joseph_smith_dictated": 0.8116,
-    "kjv_1769": 0.9268,
-    "cowdery": 0.9904,
-    "ethan_smith": 1.0269,
-    "joseph_smith_holograph": 1.0319,
-    "rigdon_early": 1.0493,
-    "phelps": 1.0622,
-    "pseudo_biblical": 1.0747,
-    "spalding": 1.0792,
-    "pratt": 1.1312
+    "joseph_smith_dictated": 0.8115,
+    "kjv_1769": 0.9245,
+    "rigdon_early": 0.9888,
+    "cowdery": 0.9928,
+    "ethan_smith": 1.0288,
+    "joseph_smith_holograph": 1.0339,
+    "pseudo_biblical": 1.0757,
+    "spalding": 1.0809,
+    "phelps": 1.085,
+    "pratt": 1.1342
    },
    "size_5000": {
-    "joseph_smith_dictated": 0.7817,
-    "kjv_1769": 0.915,
-    "cowdery": 0.9827,
-    "joseph_smith_holograph": 1.0226,
-    "ethan_smith": 1.0338,
-    "rigdon_early": 1.0639,
-    "pseudo_biblical": 1.0769,
-    "phelps": 1.0793,
-    "spalding": 1.0963,
-    "pratt": 1.1503
+    "joseph_smith_dictated": 0.7813,
+    "kjv_1769": 0.9122,
+    "rigdon_early": 0.985,
+    "cowdery": 0.9856,
+    "joseph_smith_holograph": 1.0254,
+    "ethan_smith": 1.0359,
+    "pseudo_biblical": 1.0789,
+    "phelps": 1.0874,
+    "spalding": 1.0985,
+    "pratt": 1.154
    }
   },
   "chunk_1k_vs_5k_spearman": {
-   "rho": 0.9515,
-   "p": 2e-05
+   "rho": 0.9758,
+   "p": 0.0
   },
   "feature_family_concordance": {
    "mfw_50": {
-    "joseph_smith_dictated": 0.8262,
-    "kjv_1769": 0.8443,
-    "phelps": 1.0177,
-    "ethan_smith": 1.0213,
-    "cowdery": 1.0274,
-    "spalding": 1.0539,
-    "rigdon_early": 1.0639,
-    "joseph_smith_holograph": 1.1206,
-    "pseudo_biblical": 1.1242,
-    "pratt": 1.2163
+    "joseph_smith_dictated": 0.8248,
+    "kjv_1769": 0.8408,
+    "rigdon_early": 1.0044,
+    "ethan_smith": 1.0216,
+    "cowdery": 1.0283,
+    "spalding": 1.0533,
+    "joseph_smith_holograph": 1.1212,
+    "pseudo_biblical": 1.1217,
+    "pratt": 1.2167,
+    "phelps": 1.2408
    },
    "mfw_100": {
-    "joseph_smith_dictated": 0.8192,
-    "kjv_1769": 0.9103,
-    "phelps": 0.9907,
-    "ethan_smith": 0.9996,
-    "rigdon_early": 1.0364,
-    "joseph_smith_holograph": 1.046,
-    "cowdery": 1.0467,
-    "pseudo_biblical": 1.0758,
-    "spalding": 1.0769,
-    "pratt": 1.154
+    "joseph_smith_dictated": 0.8184,
+    "kjv_1769": 0.9068,
+    "ethan_smith": 1.0,
+    "rigdon_early": 1.0312,
+    "joseph_smith_holograph": 1.047,
+    "cowdery": 1.0485,
+    "pseudo_biblical": 1.0739,
+    "spalding": 1.0774,
+    "phelps": 1.138,
+    "pratt": 1.155
    },
    "mfw_200": {
-    "joseph_smith_dictated": 0.8116,
-    "kjv_1769": 0.9268,
-    "cowdery": 0.9904,
-    "ethan_smith": 1.0269,
-    "joseph_smith_holograph": 1.0319,
-    "rigdon_early": 1.0493,
-    "phelps": 1.0622,
-    "pseudo_biblical": 1.0747,
-    "spalding": 1.0792,
-    "pratt": 1.1312
+    "joseph_smith_dictated": 0.8115,
+    "kjv_1769": 0.9245,
+    "rigdon_early": 0.9888,
+    "cowdery": 0.9928,
+    "ethan_smith": 1.0288,
+    "joseph_smith_holograph": 1.0339,
+    "pseudo_biblical": 1.0757,
+    "spalding": 1.0809,
+    "phelps": 1.085,
+    "pratt": 1.1342
    },
    "mfw_300": {
-    "joseph_smith_dictated": 0.8204,
-    "kjv_1769": 0.9334,
-    "cowdery": 1.0117,
-    "phelps": 1.0258,
-    "joseph_smith_holograph": 1.0272,
-    "rigdon_early": 1.0419,
-    "ethan_smith": 1.0482,
-    "pseudo_biblical": 1.0593,
-    "spalding": 1.0759,
-    "pratt": 1.1239
+    "joseph_smith_dictated": 0.8202,
+    "kjv_1769": 0.9324,
+    "rigdon_early": 1.0028,
+    "cowdery": 1.0124,
+    "joseph_smith_holograph": 1.03,
+    "phelps": 1.0426,
+    "ethan_smith": 1.0478,
+    "pseudo_biblical": 1.0603,
+    "spalding": 1.0775,
+    "pratt": 1.1262
    },
    "char_3": {
-    "spalding": 0.895,
-    "ethan_smith": 0.9449,
-    "pratt": 0.9644,
-    "pseudo_biblical": 0.9651,
-    "phelps": 0.9988,
-    "kjv_1769": 1.0555,
-    "joseph_smith_dictated": 1.056,
-    "joseph_smith_holograph": 1.0593,
-    "cowdery": 1.0849,
-    "rigdon_early": 1.0938
+    "joseph_smith_dictated": 0.8342,
+    "kjv_1769": 0.9118,
+    "rigdon_early": 1.0044,
+    "cowdery": 1.0185,
+    "pseudo_biblical": 1.0502,
+    "ethan_smith": 1.0579,
+    "joseph_smith_holograph": 1.0584,
+    "phelps": 1.0944,
+    "spalding": 1.0991,
+    "pratt": 1.1269
    },
    "char_4": {
-    "joseph_smith_dictated": 0.8095,
-    "kjv_1769": 0.9272,
-    "phelps": 0.973,
-    "cowdery": 1.0026,
-    "ethan_smith": 1.0257,
-    "rigdon_early": 1.0312,
-    "joseph_smith_holograph": 1.0434,
-    "pseudo_biblical": 1.0526,
-    "spalding": 1.0862,
-    "pratt": 1.1427
+    "joseph_smith_dictated": 0.8093,
+    "kjv_1769": 0.9245,
+    "rigdon_early": 0.99,
+    "cowdery": 1.0049,
+    "ethan_smith": 1.0277,
+    "joseph_smith_holograph": 1.0447,
+    "pseudo_biblical": 1.0532,
+    "spalding": 1.0882,
+    "phelps": 1.0903,
+    "pratt": 1.1453
    },
    "char_5": {
-    "spalding": 0.5879,
-    "pratt": 0.6435,
-    "pseudo_biblical": 0.6697,
-    "joseph_smith_holograph": 0.7567,
-    "ethan_smith": 0.8735,
-    "phelps": 0.8812,
-    "rigdon_early": 0.9726,
-    "cowdery": 1.033,
-    "joseph_smith_dictated": 1.1283,
-    "kjv_1769": 1.3467
+    "joseph_smith_dictated": 0.7409,
+    "kjv_1769": 0.8852,
+    "rigdon_early": 0.9855,
+    "cowdery": 1.028,
+    "ethan_smith": 1.0551,
+    "joseph_smith_holograph": 1.0608,
+    "pseudo_biblical": 1.1057,
+    "phelps": 1.114,
+    "spalding": 1.1206,
+    "pratt": 1.2068
    }
   },
   "mfw200_vs_char4_spearman": {
-   "rho": 0.8667,
-   "p": 0.00117
+   "rho": 1.0,
+   "p": 0.0
   },
   "top_feature_ablation": {
    "full_mfw200": {
-    "joseph_smith_dictated": 0.8116,
-    "kjv_1769": 0.9268,
-    "cowdery": 0.9904,
-    "ethan_smith": 1.0269,
-    "joseph_smith_holograph": 1.0319,
-    "rigdon_early": 1.0493,
-    "phelps": 1.0622,
-    "pseudo_biblical": 1.0747,
-    "spalding": 1.0792,
-    "pratt": 1.1312
+    "joseph_smith_dictated": 0.8115,
+    "kjv_1769": 0.9245,
+    "rigdon_early": 0.9888,
+    "cowdery": 0.9928,
+    "ethan_smith": 1.0288,
+    "joseph_smith_holograph": 1.0339,
+    "pseudo_biblical": 1.0757,
+    "spalding": 1.0809,
+    "phelps": 1.085,
+    "pratt": 1.1342
    },
    "drop_top5_mfw": {
-    "joseph_smith_dictated": 0.8089,
-    "kjv_1769": 0.9298,
-    "cowdery": 0.9871,
-    "ethan_smith": 1.0239,
-    "joseph_smith_holograph": 1.0309,
-    "rigdon_early": 1.0441,
-    "phelps": 1.065,
-    "pseudo_biblical": 1.0754,
-    "spalding": 1.0811,
-    "pratt": 1.1273
+    "joseph_smith_dictated": 0.8088,
+    "kjv_1769": 0.9275,
+    "rigdon_early": 0.9834,
+    "cowdery": 0.9893,
+    "ethan_smith": 1.0257,
+    "joseph_smith_holograph": 1.0329,
+    "pseudo_biblical": 1.0764,
+    "spalding": 1.0826,
+    "phelps": 1.0866,
+    "pratt": 1.1303
    },
    "drop_top15_mfw": {
-    "joseph_smith_dictated": 0.8188,
-    "kjv_1769": 0.9442,
+    "joseph_smith_dictated": 0.8175,
+    "kjv_1769": 0.9389,
     "cowdery": 0.9864,
-    "ethan_smith": 1.019,
-    "joseph_smith_holograph": 1.0232,
-    "rigdon_early": 1.0339,
-    "spalding": 1.0667,
-    "pseudo_biblical": 1.0735,
-    "phelps": 1.0746,
-    "pratt": 1.1031
+    "rigdon_early": 0.9933,
+    "ethan_smith": 1.0227,
+    "joseph_smith_holograph": 1.0246,
+    "spalding": 1.0671,
+    "pseudo_biblical": 1.0755,
+    "phelps": 1.082,
+    "pratt": 1.1086
    }
   },
   "skousen_vs_1830_sensitivity": {
    "skousen_earliest": {
-    "joseph_smith_dictated": 0.8116,
-    "kjv_1769": 0.9268,
-    "cowdery": 0.9904,
-    "ethan_smith": 1.0269,
-    "joseph_smith_holograph": 1.0319,
-    "rigdon_early": 1.0493,
-    "phelps": 1.0622,
-    "pseudo_biblical": 1.0747,
-    "spalding": 1.0792,
-    "pratt": 1.1312
+    "joseph_smith_dictated": 0.8115,
+    "kjv_1769": 0.9245,
+    "rigdon_early": 0.9888,
+    "cowdery": 0.9928,
+    "ethan_smith": 1.0288,
+    "joseph_smith_holograph": 1.0339,
+    "pseudo_biblical": 1.0757,
+    "spalding": 1.0809,
+    "phelps": 1.085,
+    "pratt": 1.1342
    },
    "ed_1830": {
-    "joseph_smith_dictated": 0.8156,
-    "kjv_1769": 0.9278,
-    "cowdery": 0.9902,
-    "ethan_smith": 1.0262,
-    "joseph_smith_holograph": 1.0351,
-    "rigdon_early": 1.0499,
-    "phelps": 1.0644,
-    "pseudo_biblical": 1.0717,
-    "spalding": 1.0789,
-    "pratt": 1.1303
+    "joseph_smith_dictated": 0.8154,
+    "kjv_1769": 0.9254,
+    "rigdon_early": 0.9898,
+    "cowdery": 0.9926,
+    "ethan_smith": 1.0281,
+    "joseph_smith_holograph": 1.0371,
+    "pseudo_biblical": 1.0727,
+    "spalding": 1.0805,
+    "phelps": 1.0882,
+    "pratt": 1.1333
    },
-   "max_abs_delta": 0.004,
+   "max_abs_delta": 0.0039,
    "spearman_rho": 1.0
   },
   "dictation_shift_calibration": {
@@ -439,8 +449,8 @@
   },
   "ocr_noise_correlation": {
    "n_candidate_docs": 80,
-   "spearman_rho": 0.3458,
-   "spearman_p": 0.00168
+   "spearman_rho": 0.3579,
+   "spearman_p": 0.00112
   },
   "lodo_jackknife_closest_class_counts": {
    "joseph_smith_dictated": 34,

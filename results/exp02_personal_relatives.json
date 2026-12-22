@@ -210,18 +210,18 @@
         }
       },
       "phelps": {
-        "words": 3613,
-        "who_whom_whose": 2,
+        "words": 18602,
+        "who_whom_whose": 15,
         "which": 1,
-        "that": 11,
-        "total": 14,
-        "who_pct": 14.29,
-        "which_pct": 7.14,
-        "that_pct": 78.57,
+        "that": 30,
+        "total": 46,
+        "who_pct": 32.61,
+        "which_pct": 2.17,
+        "that_pct": 65.22,
         "vs_bom_ctrl": {
-          "chi2": 8.61,
-          "p": 0.013514868836512862,
-          "cramers_v": 0.0714
+          "chi2": 32.72,
+          "p": 7.841180246427357e-08,
+          "cramers_v": 0.138
         }
       },
       "pratt": {
@@ -255,18 +255,18 @@
         }
       },
       "rigdon_early": {
-        "words": 5531,
-        "who_whom_whose": 8,
-        "which": 2,
-        "that": 5,
-        "total": 15,
-        "who_pct": 53.33,
-        "which_pct": 13.33,
-        "that_pct": 33.33,
+        "words": 15480,
+        "who_whom_whose": 57,
+        "which": 3,
+        "that": 21,
+        "total": 81,
+        "who_pct": 70.37,
+        "which_pct": 3.7,
+        "that_pct": 25.93,
         "vs_bom_ctrl": {
-          "chi2": 17.78,
-          "p": 0.00013756180680354416,
-          "cramers_v": 0.1026
+          "chi2": 170.26,
+          "p": 1.0691837381631682e-37,
+          "cramers_v": 0.3116
         }
       },
       "spalding": {
@@ -598,18 +598,18 @@
         }
       },
       "phelps": {
-        "words": 3613,
-        "who_whom_whose": 2,
+        "words": 18602,
+        "who_whom_whose": 8,
         "which": 0,
-        "that": 9,
-        "total": 11,
-        "who_pct": 18.18,
+        "that": 19,
+        "total": 27,
+        "who_pct": 29.63,
         "which_pct": 0.0,
-        "that_pct": 81.82,
+        "that_pct": 70.37,
         "vs_bom_ctrl": {
-          "chi2": 7.08,
-          "p": 0.028962160789712862,
-          "cramers_v": 0.0809
+          "chi2": 18.17,
+          "p": 0.0001134075180645991,
+          "cramers_v": 0.1287
         }
       },
       "pratt": {
@@ -643,15 +643,19 @@
         }
       },
       "rigdon_early": {
-        "words": 5531,
-        "who_whom_whose": 4,
+        "words": 15480,
+        "who_whom_whose": 24,
         "which": 1,
-        "that": 3,
-        "total": 8,
-        "who_pct": 50.0,
-        "which_pct": 12.5,
-        "that_pct": 37.5,
-        "vs_bom_ctrl": null
+        "that": 11,
+        "total": 36,
+        "who_pct": 66.67,
+        "which_pct": 2.78,
+        "that_pct": 30.56,
+        "vs_bom_ctrl": {
+          "chi2": 78.47,
+          "p": 9.114643811264231e-18,
+          "cramers_v": 0.2664
+        }
       },
       "spalding": {
         "words": 36472,

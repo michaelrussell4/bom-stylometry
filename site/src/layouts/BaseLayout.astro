@@ -5,64 +5,159 @@ interface Props {
   title: string;
   description?: string;
 }
-const { title, description = 'Independent, open-set computational stylometry and forensic linguistics investigation of the Book of Mormon.' } = Astro.props;
+
+const {
+  title,
+  description = 'Open-set computational stylometry and forensic authorship analysis of the Book of Mormon (Skousen Earliest Text).',
+} = Astro.props;
+
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const nav = [
-  { href: `${base}/`, label: 'Overview' },
-  { href: `${base}/corpus`, label: 'Corpus' },
-  { href: `${base}/replications`, label: 'Replications' },
-  { href: `${base}/attribution`, label: 'Attribution' },
-  { href: `${base}/internal`, label: 'Internal Voices' },
-  { href: `${base}/diachronic`, label: 'Diachronic EME' },
-  { href: `${base}/audit`, label: 'Self-Audit' },
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+
+const navItems = [
+  { href: `${base}/`, label: 'The Bottom Line', sub: 'Executive verdicts', code: '01' },
+  { href: `${base}/suspects`, label: 'Suspects', sub: 'Duel & plausibility', code: '02' },
+  { href: `${base}/voices`, label: 'Internal Voices', sub: 'Genome & distinctness', code: '03' },
+  { href: `${base}/methodology`, label: 'Methodology & Audit', sub: 'Transparency hub', code: '04' },
 ];
-const current = Astro.url.pathname.replace(/\/$/, '') || `${base}`;
+
+function isActive(href: string) {
+  const cleanHref = href.replace(/\/$/, '') || '/';
+  return path === cleanHref;
+}
 ---
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{title} — Book of Mormon Stylometry Lab</title>
+    <title>{title} — BoM Forensic Stylometry Lab</title>
     <meta name="description" content={description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body class="min-h-screen flex flex-col">
-    <header class="sticky top-0 z-40 bg-paper/90 backdrop-blur border-b border-rule">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-        <a href={`${base}/`} class="flex items-center gap-2.5 shrink-0">
-          <span class="w-2.5 h-2.5 rounded-full bg-accent-indigo"></span>
-          <span class="font-serif font-semibold text-base sm:text-lg text-ink">BoM Stylometry Lab</span>
-        </a>
-        <nav class="flex items-center gap-1 overflow-x-auto py-1 text-sm">
-          {nav.map((item) => {
-            const target = item.href.replace(/\/$/, '') || `${base}`;
-            const active = current === target;
+  <body class="bg-canvas text-ink">
+    <div class="flex min-h-screen flex-col lg:flex-row">
+      <!-- Desktop Left Command Rail -->
+      <aside class="hidden lg:flex lg:w-64 lg:flex-col lg:fixed lg:inset-y-0 border-r border-borderline bg-surface/95 backdrop-blur-md z-40">
+        <div class="p-5 border-b border-borderline">
+          <a href={`${base}/`} class="block group">
+            <div class="flex items-center gap-2.5">
+              <div class="w-8 h-8 rounded-lg bg-lab-cyan/15 border border-lab-cyan/40 flex items-center justify-center font-mono text-xs font-semibold text-lab-cyan">
+                FS
+              </div>
+              <div>
+                <div class="font-display font-semibold text-sm text-ink group-hover:text-lab-cyan transition-colors leading-tight">
+                  BoM Stylometry
+                </div>
+                <div class="font-mono text-[10px] text-muted tracking-wider uppercase">Forensic Lab · v2</div>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <nav class="flex-1 p-3 space-y-1 overflow-y-auto">
+          <div class="px-3 pt-2 pb-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-dim">
+            Investigation
+          </div>
+          {navItems.map((item) => {
+            const active = isActive(item.href);
             return (
               <a
                 href={item.href}
-                class={`px-3 py-1.5 rounded-lg whitespace-nowrap transition-colors ${
+                class={`flex items-start gap-3 px-3 py-2.5 rounded-xl border transition-all ${
                   active
-                    ? 'bg-ink text-white font-medium'
-                    : 'text-muted hover:text-ink hover:bg-black/5'
+                    ? 'bg-lab-cyan/10 border-lab-cyan/35 text-ink'
+                    : 'border-transparent text-muted hover:text-ink hover:bg-white/[0.03]'
                 }`}
               >
-                {item.label}
+                <span class={`font-mono text-[11px] mt-0.5 ${active ? 'text-lab-cyan' : 'text-dim'}`}>
+                  {item.code}
+                </span>
+                <div class="leading-tight">
+                  <div class={`text-[13px] font-medium ${active ? 'text-ink' : ''}`}>{item.label}</div>
+                  <div class="text-[11px] text-dim mt-0.5">{item.sub}</div>
+                </div>
               </a>
             );
           })}
         </nav>
-      </div>
-    </header>
 
-    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-      <slot />
-    </main>
+        <div class="p-4 border-t border-borderline space-y-2.5">
+          <div class="bg-inset/80 border border-borderline rounded-xl p-3 space-y-1.5">
+            <div class="flex items-center justify-between text-[10px] font-mono uppercase tracking-wider text-muted">
+              <span>Primary Text</span>
+              <span class="text-lab-emerald">LOCKED</span>
+            </div>
+            <div class="text-xs font-medium text-ink">Skousen Earliest Text (2009)</div>
+            <div class="text-[10px] font-mono text-dim">269k tokens · zero-punct · dual KJV</div>
+          </div>
+          <a
+            href="https://github.com/michaelrussell4/bom-stylometry"
+            target="_blank"
+            rel="noreferrer"
+            class="flex items-center justify-between px-3 py-2 rounded-lg text-[11px] font-mono text-muted hover:text-lab-cyan hover:bg-white/[0.03] border border-borderline transition-colors"
+          >
+            <span>Source & Repro</span>
+            <span>GitHub ↗</span>
+          </a>
+        </div>
+      </aside>
 
-    <footer class="border-t border-rule bg-white/60 mt-12">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-xs text-muted flex flex-col sm:flex-row justify-between gap-2">
-        <p>Independent, open-set forensic linguistics investigation. Primary text: Skousen <em>The Earliest Text</em> (local, gitignored). Zero punctuation features. Zero closed-set attribution claims.</p>
-        <p>Source code &amp; experiment JSONs: <a class="underline hover:text-ink" href="https://github.com/michaelrussell4/bom-stylometry">github.com/michaelrussell4/bom-stylometry</a></p>
+      <!-- Mobile Top Bar -->
+      <header class="lg:hidden sticky top-0 z-40 bg-surface/95 backdrop-blur-md border-b border-borderline">
+        <div class="px-4 py-3 flex items-center justify-between">
+          <a href={`${base}/`} class="flex items-center gap-2">
+            <span class="w-7 h-7 rounded-md bg-lab-cyan/15 border border-lab-cyan/40 flex items-center justify-center font-mono text-[11px] font-semibold text-lab-cyan">
+              FS
+            </span>
+            <span class="font-display font-semibold text-sm text-ink">BoM Stylometry</span>
+          </a>
+          <span class="font-mono text-[10px] px-2 py-0.5 rounded-full bg-lab-emerald/10 border border-lab-emerald/30 text-lab-emerald">
+            v2 · Open-Set
+          </span>
+        </div>
+        <nav class="px-3 pb-2.5 flex gap-1.5 overflow-x-auto">
+          {navItems.map((item) => {
+            const active = isActive(item.href);
+            return (
+              <a
+                href={item.href}
+                class={`px-3 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap border transition-colors ${
+                  active
+                    ? 'bg-lab-cyan/15 border-lab-cyan/40 text-lab-cyan'
+                    : 'bg-inset/50 border-borderline text-muted hover:text-ink'
+                }`}
+              >
+                {item.code} · {item.label}
+              </a>
+            );
+          })}
+        </nav>
+      </header>
+
+      <!-- Main Workspace -->
+      <div class="flex-1 lg:pl-64 flex flex-col min-w-0">
+        <main class="flex-1 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9">
+          <slot />
+        </main>
+
+        <footer class="border-t border-borderline mt-10 py-6 text-[11px] text-muted">
+          <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row gap-3 justify-between">
+            <div class="font-mono">
+              Open-Set Forensic Stylometry · Zero punctuation features · Dual Pipeline (Raw vs. 1769 KJV Masked)
+            </div>
+            <div>
+              No copyrighted text of <em>The Earliest Text</em> is published — aggregate statistics &amp; metadata only.
+            </div>
+          </div>
+        </footer>
       </div>
-    </footer>
+    </div>
   </body>
 </html>

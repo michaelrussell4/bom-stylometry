@@ -40,6 +40,7 @@ def build_site_data() -> None:
         "exp05_orthogonal_segmentation.json",
         "exp06_diachronic_dating.json",
         "exp07_adversarial_audit.json",
+        "exp08_verdicts_voices_creative.json",
     ]
     for fn in exp_files:
         src = RESULTS_DIR / fn
