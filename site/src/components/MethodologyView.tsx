@@ -61,10 +61,10 @@ export default function MethodologyView() {
   return (
     <div className="space-y-8">
       <header className="border-b border-borderline pb-6 space-y-2">
-        <div className="eyebrow">04 · Full Transparency, Baselines &amp; Adversarial Self-Audit</div>
-        <h1 className="text-3xl sm:text-4xl font-bold text-ink">Methodology &amp; Audit Hub</h1>
+        <div className="eyebrow">04 · Full Transparency, Plain-English Glossary &amp; Adversarial Audit</div>
+        <h1 className="text-3xl sm:text-4xl font-bold text-ink">How We Tested It — Methodology &amp; Audit</h1>
         <p className="text-sm text-muted max-w-3xl leading-relaxed">
-          Every assumption, preprocessing rule, OCR statistic, published baseline replication, and adversarial sensitivity test — including the 3 code bugs caught and patched during our V1 → V2 audit.
+          Start with the 30-second plain-English guide below, or dive into every preprocessing rule, baseline replication, adversarial sensitivity check, and all {manifest.length} documents in our library — including the 3 code bugs we found and fixed in V2.
         </p>
       </header>
 
@@ -94,6 +94,28 @@ export default function MethodologyView() {
       {/* TAB 1: Protocol & Hygiene */}
       {tab === 'protocol' && (
         <div className="space-y-6">
+          <div className="panel border-lab-cyan/25 bg-lab-cyan/[0.025] space-y-4">
+            <div>
+              <div className="eyebrow">30-Second Plain-English Guide</div>
+              <h2 className="text-xl font-semibold text-ink mt-0.5">What each statistical test actually measures</h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+              {[
+                ['Style Distance (Cosine Delta)', 'Compares how often two texts use the top 200 everyday words (like "the", "of", "unto", "which"). Zero means identical habits; under ~0.44 is typical for two essays by the same author, and ~1.05 is typical for two unrelated novelists.'],
+                ['General Impostors Test', 'Runs 80 random head-to-head rounds asking: "Is this suspect closer to the Book of Mormon than a bunch of random unrelated books?" A score near 1.0 means consistently closest; near 0.0 means it loses almost every round.'],
+                ['Pipeline A vs. B (KJV Masking)', 'Pipeline A keeps the raw word stream (punctuation stripped). Pipeline B also removes direct King James Bible quotes and repeated "and it came to pass" formulas so shared scripture text cannot artificially inflate similarity.'],
+                ['Signature Words (Monroe Log-Odds)', 'Finds everyday function and discourse words that strongly favor one author over another while adjusting for sample size. We exclude character and place names so story topic never masquerades as writing style.'],
+                ['Leave-One-Block-Out Test', 'Hides one ~1,600-word passage at a time and checks whether the computer can guess which internal narrator wrote it based on the rest. Comparing against Dickens’s Bleak House tells us how seriously to take that score.'],
+                ['Perplexity (Historical Era Test)', 'Measures how "surprised" a 3-word language model trained on each 20-year slice of historical English is by a book. Lower perplexity means phrasing feels more familiar — though Bible imitations can confuse era with style.'],
+              ].map(([title, desc]) => (
+                <div key={title} className="panel-inset p-3.5 space-y-1">
+                  <div className="font-mono text-[11px] font-semibold text-lab-cyan">{title}</div>
+                  <p className="text-muted leading-relaxed">{desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="panel">
               <div className="kpi-label">Hygiene Unit Tests</div>

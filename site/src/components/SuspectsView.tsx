@@ -290,15 +290,29 @@ export default function SuspectsView() {
       {/* Header */}
       <header className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 border-b border-borderline pb-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="eyebrow">02 · Open-Set Candidate &amp; Suspect Diagnostics</div>
-          <h1 className="text-3xl sm:text-4xl font-bold text-ink">Suspect Inspector</h1>
+          <div className="eyebrow">02 · Testing Every Candidate</div>
+          <h1 className="text-3xl sm:text-4xl font-bold text-ink">Who Wrote It? — Suspect Inspector</h1>
           <p className="text-sm text-muted leading-relaxed">
-            Pick any historical suspect or baseline to inspect their 6-test forensic profile, exact Monroe et al. (2008)
-            <strong className="text-ink font-medium"> signature word duel</strong> against the Book of Mormon, and how adding pseudo-biblical controls reshapes every result.
+            Could Sidney Rigdon, Solomon Spalding, Ethan Smith, Oliver Cowdery, or Joseph Smith have written the Book of Mormon?
+            Click any name below to see their test scores and the exact everyday words that separate their writing from the book.
           </p>
         </div>
         <PipelineToggle pipeline={pipe} onChange={setPipe} />
       </header>
+
+      {/* 3-Step Mini Reading Guide */}
+      <section className="grid grid-cols-1 md:grid-cols-3 gap-3">
+        {[
+          ['1. Pick a suspect', 'Start with Sidney Rigdon or Solomon Spalding, then try Joseph Smith writing alone vs. dictating revelations.'],
+          ['2. Check the distance & impostor test', 'Same-author pairs usually score under 0.44 on Style Distance and above 0.80 when tested against random impostors.'],
+          ['3. Watch the word duel', 'Even without character names, real authors share unconscious function words (as, has, unto, ye, which). Big bars = big mismatch.'],
+        ].map(([title, desc]) => (
+          <div key={title} className="panel-inset p-3.5 space-y-1">
+            <div className="font-mono text-[11px] font-semibold text-lab-cyan">{title}</div>
+            <p className="text-xs text-muted leading-relaxed">{desc}</p>
+          </div>
+        ))}
+      </section>
 
       {/* Interactive Suspect Pill Bar */}
       <section className="panel space-y-5">
@@ -336,36 +350,36 @@ export default function SuspectsView() {
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
                 <div className="panel-inset p-3">
-                  <div className="kpi-label">MFW-200 Δ</div>
+                  <div className="kpi-label">Style Distance</div>
                   <div className="font-mono text-lg font-semibold text-ink mt-1">{fmtNum(activeRow.cosine_delta_mfw200, 3)}</div>
-                  <div className="text-[10px] font-mono text-dim">Fed p95={fmtNum(yard.same_author_p95, 2)}</div>
+                  <div className="text-[10px] text-dim">Same author usually &lt; {fmtNum(yard.same_author_p95, 2)}</div>
                 </div>
                 <div className="panel-inset p-3">
-                  <div className="kpi-label">Char-4 Δ</div>
+                  <div className="kpi-label">Letter-Chunk Check</div>
                   <div className="font-mono text-lg font-semibold text-ink mt-1">{fmtNum(activeRow.cosine_delta_char4, 3)}</div>
-                  <div className="text-[10px] font-mono text-dim">Sub-word check</div>
+                  <div className="text-[10px] text-dim">4-letter patterns (confirms word score)</div>
                 </div>
                 <div className="panel-inset p-3">
-                  <div className="kpi-label">GI (+PB)</div>
-                  <div className="font-mono text-lg font-semibold text-lab-cyan mt-1">{fmtNum(activeRow.gi_score_with_pb, 2)}</div>
-                  <div className="text-[10px] font-mono text-dim">No PB: {fmtNum(activeRow.gi_score_no_pb, 2)}</div>
+                  <div className="kpi-label">Impostor Test</div>
+                  <div className="font-mono text-lg font-semibold text-lab-cyan mt-1">{fmtNum(activeRow.gi_score_with_pb, 2)} / 1</div>
+                  <div className="text-[10px] text-dim">No Bible ctrl: {fmtNum(activeRow.gi_score_no_pb, 2)}</div>
                 </div>
                 <div className="panel-inset p-3">
-                  <div className="kpi-label">ENSC Accept</div>
+                  <div className="kpi-label">Open-Set Match</div>
                   <div className="font-mono text-lg font-semibold text-ink mt-1">{fmtPct(activeRow.ensc_accept_rate, 1)}</div>
-                  <div className="text-[10px] font-mono text-dim">Open-set rate</div>
+                  <div className="text-[10px] text-dim">% of chapters not flagged &ldquo;unknown&rdquo;</div>
                 </div>
                 <div className="panel-inset p-3">
-                  <div className="kpi-label">Pers. which</div>
+                  <div className="kpi-label">Old &ldquo;Which&rdquo; Habit</div>
                   <div className="font-mono text-lg font-semibold text-ink mt-1">
                     {activeRow.personal_which_pct != null ? `${activeRow.personal_which_pct.toFixed(1)}%` : '—'}
                   </div>
-                  <div className="text-[10px] font-mono text-dim">BoM={p8?.bom_personal_which_strict_pct}%</div>
+                  <div className="text-[10px] text-dim">BoM uses {p8?.bom_personal_which_strict_pct}%</div>
                 </div>
                 <div className="panel-inset p-3">
-                  <div className="kpi-label">Sample Size</div>
+                  <div className="kpi-label">Text Sample</div>
                   <div className="font-mono text-lg font-semibold text-ink mt-1">{(activeRow.word_count / 1000).toFixed(1)}k</div>
-                  <div className="text-[10px] font-mono text-dim">{activeRow.n_docs} docs · {activeRow.n_chunks_2k} ch</div>
+                  <div className="text-[10px] text-dim">{activeRow.n_docs} docs · {activeRow.n_chunks_2k} chunks</div>
                 </div>
               </div>
               <div className="text-[11px] font-mono text-dim">
@@ -375,11 +389,13 @@ export default function SuspectsView() {
 
             <div className="xl:col-span-7 space-y-2">
               <div className="flex items-center justify-between">
-                <div className="eyebrow">Signature Words Duel (Monroe et al. 2008 Log-Odds)</div>
-                <div className="text-[10px] font-mono text-dim">Proper nouns excluded</div>
+                <div className="eyebrow">Signature Word Duel (Monroe Log-Odds)</div>
+                <div className="text-[10px] font-mono text-dim">Character &amp; place names excluded</div>
               </div>
-              <p className="text-xs text-muted">
-                Function and discourse words that most starkly separate <strong className="text-lab-rose">{CLASS_LABELS[selected]}</strong> (right, rose) from <strong className="text-lab-cyan">Skousen&apos;s Book of Mormon</strong> (left, cyan).
+              <p className="text-xs text-muted leading-relaxed">
+                <strong className="text-ink">How to read the word duel:</strong> We stripped out story names (like <em className="text-ink">Nephi</em> and <em className="text-ink">Zarahemla</em>) so we only compare writing habits.
+                Words pointing <strong className="text-lab-rose">right (rose)</strong> are strongly overused by <strong className="text-ink">{CLASS_LABELS[selected]}</strong>;
+                words pointing <strong className="text-lab-cyan">left (cyan)</strong> are strongly overused by the Book of Mormon.
               </p>
               <EChart option={sigOption} height={360} />
             </div>
@@ -391,10 +407,10 @@ export default function SuspectsView() {
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="panel space-y-3">
           <div>
-            <div className="eyebrow">Würzburg Cosine Delta · MFW-200</div>
-            <h3 className="text-lg font-semibold text-ink mt-0.5">Distance vs. Calibrated Author Yardsticks</h3>
-            <p className="text-xs text-muted mt-1">
-              Dashed emerald line = Federalist same-author 95th percentile (<span className="font-mono text-lab-emerald">{fmtNum(yard.same_author_p95)}</span>). Dashed rose = median unrelated 19c novelist (<span className="font-mono text-lab-rose">{fmtNum(yard.diff_author_oos_p50)}</span>).
+            <div className="eyebrow">Style Distance · Top 200 Everyday Words</div>
+            <h3 className="text-lg font-semibold text-ink mt-0.5">Distance vs. Real-World Author Benchmarks</h3>
+            <p className="text-xs text-muted mt-1 leading-relaxed">
+              <strong className="text-ink">What this shows:</strong> Two essays by the same author (Federalist Papers) usually land left of the green line (<span className="font-mono text-lab-emerald">{fmtNum(yard.same_author_p95)}</span>). Unrelated 19th-century novelists land near the red line (<span className="font-mono text-lab-rose">{fmtNum(yard.diff_author_oos_p50)}</span>). Shorter bars = closer match.
             </p>
           </div>
           <EChart option={distOption} height={340} />
@@ -402,10 +418,10 @@ export default function SuspectsView() {
 
         <div className="panel space-y-3">
           <div>
-            <div className="eyebrow">General Impostors (Koppel &amp; Winter 2014)</div>
-            <h3 className="text-lg font-semibold text-ink mt-0.5">The Pseudo-Biblical Register Stress Test</h3>
-            <p className="text-xs text-muted mt-1">
-              Compare GI scores <strong className="text-ink">without</strong> (slate) vs. <strong className="text-lab-cyan">with</strong> (cyan) pseudo-biblical controls in the impostor pool. Sharp drops expose biblical-pastiche confounding.
+            <div className="eyebrow">General Impostors Stress Test</div>
+            <h3 className="text-lg font-semibold text-ink mt-0.5">Why Older Studies Got Fooled by Bible Style</h3>
+            <p className="text-xs text-muted mt-1 leading-relaxed">
+              <strong className="text-ink">What this shows:</strong> Slate bars compare suspects only to regular novels; <strong className="text-lab-cyan">cyan bars</strong> add Bible-style imitations to the lineup. When a bar shrinks, the test was picking up shared <em className="text-ink">biblical tone</em> rather than a true author match.
             </p>
           </div>
           <EChart option={giCompareOption} height={340} />
@@ -416,9 +432,11 @@ export default function SuspectsView() {
       <section className="panel space-y-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div>
-            <div className="eyebrow">Stylistic Space Projection · MFW-200</div>
-            <h3 className="text-xl font-semibold text-ink mt-0.5">Interactive 2D PCA Map</h3>
-            <p className="text-xs text-muted mt-1">Use quick presets to isolate suspects, add biblical register controls, or compare Joseph Smith writing vs. dictating.</p>
+            <div className="eyebrow">Stylistic Map · A 2D Shadow of 200 Everyday Word Habits</div>
+            <h3 className="text-xl font-semibold text-ink mt-0.5">Who actually clusters near the Book of Mormon?</h3>
+            <p className="text-xs text-muted mt-1 leading-relaxed max-w-2xl">
+              Each dot is a 2,000-word chunk. Texts that share similar word habits sit close together. Try the presets to see how <strong className="text-ink">Bible-style imitations</strong> and <strong className="text-ink">dictated D&amp;C</strong> sit much closer than Spalding, Rigdon, or Ethan Smith.
+            </p>
           </div>
           <div className="flex flex-wrap gap-1.5">
             {(Object.keys(PRESET_GROUPS) as PcaPreset[]).map((k) => (
@@ -444,10 +462,10 @@ export default function SuspectsView() {
       <section className="panel space-y-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
-            <div className="eyebrow">Bayesian Hierarchical Sensitivity Sweep</div>
-            <h3 className="text-xl font-semibold text-ink mt-0.5">How much does the &ldquo;Unknown Author&rdquo; prior control the verdict?</h3>
-            <p className="text-xs text-muted mt-1">
-              Slide P(UNKNOWN) to verify how posterior probability shifts between forcing a 19c suspect vs. allowing an out-of-set author.
+            <div className="eyebrow">Bayesian Prior Sensitivity · Why &ldquo;99% Probability&rdquo; Claims Mislead</div>
+            <h3 className="text-xl font-semibold text-ink mt-0.5">What happens when we allow the real author to be &ldquo;Someone Else&rdquo;?</h3>
+            <p className="text-xs text-muted mt-1 leading-relaxed max-w-2xl">
+              Old &ldquo;forced-choice&rdquo; studies forced probabilities among a short suspect list to add up to 100% — guaranteeing a fake winner. Drag this slider to change how likely we think it is that the true author is missing from our suspect list.
             </p>
           </div>
           <div className="panel-inset px-4 py-2.5 flex items-center gap-4 min-w-[260px]">

@@ -15,10 +15,10 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
 const navItems = [
-  { href: `${base}/`, label: 'The Bottom Line', sub: 'Executive verdicts', code: '01' },
-  { href: `${base}/suspects`, label: 'Suspects', sub: 'Duel & plausibility', code: '02' },
-  { href: `${base}/voices`, label: 'Internal Voices', sub: 'Genome & distinctness', code: '03' },
-  { href: `${base}/methodology`, label: 'Methodology & Audit', sub: 'Transparency hub', code: '04' },
+  { href: `${base}/`, label: 'The Bottom Line', sub: 'Plain-English conclusions', code: '01' },
+  { href: `${base}/suspects`, label: 'Who Wrote It?', sub: 'Testing every suspect', code: '02' },
+  { href: `${base}/voices`, label: 'One Author or Many?', sub: 'Voices inside the book', code: '03' },
+  { href: `${base}/methodology`, label: 'How We Tested It', sub: 'Methodology & full audit', code: '04' },
 ];
 
 function isActive(href: string) {
@@ -34,6 +34,7 @@ function isActive(href: string) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title} — BoM Forensic Stylometry Lab</title>
     <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

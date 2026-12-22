@@ -20,14 +20,14 @@ export const CLASS_LABELS: Record<string, string> = {
 
 export const VERDICT_META: Record<string, { label: string; short: string; badgeClass: string; color: string }> = {
   IMPLAUSIBLE: {
-    label: 'Implausible (Sole Author)',
-    short: 'IMPLAUSIBLE',
+    label: 'Ruled Out (as sole author)',
+    short: 'RULED OUT',
     badgeClass: 'badge-rose',
     color: '#F43F5E',
   },
   REGISTER_CONFOUNDED: {
-    label: 'Register Confounded',
-    short: 'REGISTER CONFOUND',
+    label: 'Style Overlap (Confounds)',
+    short: 'STYLE OVERLAP',
     badgeClass: 'badge-amber',
     color: '#F59E0B',
   },
@@ -38,8 +38,8 @@ export const VERDICT_META: Record<string, { label: string; short: string; badgeC
     color: '#22D3EE',
   },
   WEAK_OR_CONFOUNDED: {
-    label: 'Weak / Ambiguous',
-    short: 'WEAK / AMBIGUOUS',
+    label: 'Weak / Confounded',
+    short: 'WEAK / CONFOUNDED',
     badgeClass: 'badge-violet',
     color: '#A78BFA',
   },

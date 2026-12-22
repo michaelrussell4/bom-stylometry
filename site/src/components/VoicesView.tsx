@@ -420,10 +420,10 @@ export default function VoicesView() {
     <div className="space-y-8">
       <header className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4 border-b border-borderline pb-6">
         <div className="space-y-2 max-w-3xl">
-          <div className="eyebrow">03 · Internal Structure, Genome Strip &amp; Historical Register</div>
-          <h1 className="text-3xl sm:text-4xl font-bold text-ink">Internal Voices &amp; Stylometric Genome</h1>
+          <div className="eyebrow">03 · Inside the Text</div>
+          <h1 className="text-3xl sm:text-4xl font-bold text-ink">One Author or Many? — Voices Inside the Book</h1>
           <p className="text-sm text-muted leading-relaxed">
-            Inspect every single chapter of the Book of Mormon in both <strong className="text-ink">1829 dictation order</strong> and <strong className="text-ink">canonical order</strong>, test whether claimed internal authors are statistically distinct, and compare their separation against known single- and multi-author controls.
+            Do Nephi, Jacob, Alma, Mormon, Moroni, and God actually write differently — and does the style shift with the story&apos;s <strong className="text-ink">claimed narrator</strong> or with <strong className="text-ink">when Joseph Smith dictated it in 1829</strong>?
           </p>
         </div>
         <PipelineToggle pipeline={pipe} onChange={setPipe} />
@@ -433,11 +433,14 @@ export default function VoicesView() {
       <section className="panel space-y-4">
         <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
           <div>
-            <div className="eyebrow">Flagship Visualization · All 239 Chapters</div>
+            <div className="eyebrow">Flagship Visualization · All 239 Chapters Side by Side</div>
             <h2 className="text-xl sm:text-2xl font-semibold text-ink mt-0.5">
               Stylometric Genome Strip
             </h2>
-            <p className="text-xs text-muted mt-1">{METRIC_META[metric].desc}. Hover any bar to inspect chapter narrator, window, KJV %, and external distances.</p>
+            <p className="text-xs text-muted mt-1 leading-relaxed max-w-3xl">
+              <strong className="text-ink">What to look for:</strong> Every vertical stripe is one chapter. Keep <strong>therefore vs. wherefore</strong> selected and switch between <strong>1829 Dictation Order</strong> (starting at Mosiah) and <strong>Canonical Order</strong> (starting at 1 Nephi).
+              Watch the sudden jump from <span className="text-lab-cyan font-medium">cyan (therefore)</span> to <span className="text-lab-amber font-medium">amber (wherefore)</span> right where the Small Plates begin — a break that matches <em>both</em> the 1829 dictation sequence and the book&apos;s claimed change in ancient plates.
+            </p>
           </div>
           <div className="flex flex-wrap gap-2">
             <div className="inline-flex bg-inset border border-borderline rounded-xl p-1 text-[11px] font-mono">
@@ -509,22 +512,23 @@ export default function VoicesView() {
       <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div className="panel space-y-3">
           <div>
-            <div className="eyebrow">Pairwise Voice Separation · MFW-150</div>
-            <h3 className="text-lg font-semibold text-ink mt-0.5">6×6 Voice Distinctness Matrix (Cosine Delta)</h3>
-            <p className="text-xs text-muted mt-1">Higher values (violet/rose) mean more distinct vocabularies between claimed narrators. Hover any cell for PERMANOVA R² &amp; p-value.</p>
+            <div className="eyebrow">Pairwise Comparison</div>
+            <h3 className="text-lg font-semibold text-ink mt-0.5">6×6 Voice Distinctness Matrix</h3>
+            <p className="text-xs text-muted mt-1 leading-relaxed">
+              <strong className="text-ink">What this shows:</strong> Darker cells mean two voices sound alike; bright violet/rose cells mean they use noticeably different word habits. Hover any cell for exact statistics.
+            </p>
           </div>
           <EChart option={distHeatmapOption} height={350} />
         </div>
 
         <div className="panel space-y-3">
           <div>
-            <div className="eyebrow">Leave-One-Block-Out Cross-Validation</div>
+            <div className="eyebrow">Blind Guessing Test (Leave-One-Block-Out)</div>
             <h3 className="text-lg font-semibold text-ink mt-0.5">
-              Voice Confusion Matrix · {fmtPct(lobo.lobo_accuracy)} Accuracy
+              Can a Computer Tell the Voices Apart? · {fmtPct(lobo.lobo_accuracy)} Right
             </h3>
-            <p className="text-xs text-muted mt-1">
-              Macro F1 = <span className="font-mono text-lab-emerald">{fmtNum(lobo.lobo_macro_f1, 3)}</span> vs. majority-class chance{' '}
-              <span className="font-mono text-ink">{fmtPct(lobo.majority_chance_baseline)}</span> across {lobo.n_blocks} non-overlapping blocks (~1,600w each).
+            <p className="text-xs text-muted mt-1 leading-relaxed">
+              <strong className="text-ink">What this shows:</strong> We hid one ~1,600-word passage at a time and asked the model who spoke it. Bright squares along the diagonal mean correct guesses — beating random majority-class guessing (<span className="font-mono text-ink">{fmtPct(lobo.majority_chance_baseline)}</span>) by roughly 2× across {lobo.n_blocks} blocks.
             </p>
           </div>
           <EChart option={loboMatrixOption} height={350} />
@@ -536,9 +540,9 @@ export default function VoicesView() {
         <div className="panel space-y-3">
           <div>
             <div className="eyebrow">Crucial Reality Check</div>
-            <h3 className="text-lg font-semibold text-ink mt-0.5">Calibration Yardstick: Why Separation ≠ Proof</h3>
-            <p className="text-xs text-muted mt-1">
-              Even a <strong className="text-lab-amber">single author</strong> switching narrators (<em>Bleak House</em>) or adopting archaic pastiche (Twain) produces high LOBO accuracy and silhouette separation.
+            <h3 className="text-lg font-semibold text-ink mt-0.5">Why Separate Voices Don&apos;t Automatically Prove Multiple Authors</h3>
+            <p className="text-xs text-muted mt-1 leading-relaxed">
+              <strong className="text-ink">What this shows:</strong> Before drawing conclusions, we ran the exact same test on books where we <em>know</em> the answer. One author switching narrators (Dickens&apos;s <em className="text-ink">Bleak House</em>) scores <strong className="text-lab-cyan">even higher</strong> than the Book of Mormon — so distinct voices are consistent with multiple authors <em>or</em> a single writer shifting style/genre.
             </p>
           </div>
           <EChart option={yardstickOption} height={300} />
@@ -547,8 +551,8 @@ export default function VoicesView() {
         <div className="panel space-y-3">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
-              <div className="eyebrow">Voice Signature Words (Monroe Log-Odds)</div>
-              <h3 className="text-lg font-semibold text-ink mt-0.5">What defines {selectedVoice}&apos;s style?</h3>
+              <div className="eyebrow">Favorite Words by Narrator</div>
+              <h3 className="text-lg font-semibold text-ink mt-0.5">What words define {selectedVoice}&apos;s voice?</h3>
             </div>
             <div className="flex flex-wrap gap-1">
               {voicesList.map((vn) => (
@@ -574,9 +578,11 @@ export default function VoicesView() {
       {/* Iconic Passages Deep-Dive */}
       <section className="panel space-y-4">
         <div>
-          <div className="eyebrow">Creative Forensics · Landmark Sections</div>
+          <div className="eyebrow">Famous Sections · Spot Check</div>
           <h2 className="text-xl sm:text-2xl font-semibold text-ink mt-0.5">Iconic Passages Explorer</h2>
-          <p className="text-xs text-muted mt-1">Spot-check famous sections across KJV overlap, personal <code>which</code> rate, <code>therefore</code> %, closest external neighbor, and open-set ENSC status.</p>
+          <p className="text-xs text-muted mt-1 leading-relaxed max-w-3xl">
+            Click a famous section to see how much King James Bible text it quotes, how often it uses the old-fashioned personal <code>which</code>, whether it favors <code>therefore</code> or <code>wherefore</code>, and which outside text it most resembles.
+          </p>
         </div>
 
         <div className="flex flex-wrap gap-2">
@@ -643,10 +649,10 @@ export default function VoicesView() {
       {/* Diachronic EME Perplexity Curve */}
       <section id="diachronic" className="panel space-y-3 scroll-mt-6">
         <div>
-          <div className="eyebrow">Diachronic Language-Model Dating · 1500–1799 TCP</div>
-          <h2 className="text-xl sm:text-2xl font-semibold text-ink mt-0.5">Where does the Book of Mormon fit across 300 years of English?</h2>
-          <p className="text-xs text-muted mt-1">
-            Interpolated Witten-Bell 3-gram perplexity on matched <span className="font-mono text-ink">160,000</span>-word budgets (3 seeds/bin). Notice how KJV and BoM move in near-lockstep — peaking around <span className="font-mono text-ink">1700–1719</span> in TCP, yet both achieve their absolute lowest perplexity on 1740–1863 pseudo-biblical controls.
+          <div className="eyebrow">Historical Era Check · 1500–1855</div>
+          <h2 className="text-xl sm:text-2xl font-semibold text-ink mt-0.5">What era of English does the Book of Mormon sound like?</h2>
+          <p className="text-xs text-muted mt-1 leading-relaxed max-w-3xl">
+            <strong className="text-ink">How to read this chart:</strong> We trained a simple 3-word language model on each 20-year slice of English (<span className="font-mono text-ink">160,000</span> words each, 3 random samples) and measured how &ldquo;surprised&rdquo; it was by each book. <strong className="text-ink">Lower lines mean a better match.</strong> Notice that the Book of Mormon (cyan) and the King James Bible (amber) dip together around <span className="font-mono text-ink">1700–1719</span> — and <em>both</em> score even lower on 1740–1863 Bible-style imitations on the far right, showing how strongly scripture style drives the curve.
           </p>
         </div>
         <EChart option={pplOption} height={350} />
