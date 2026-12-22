@@ -274,7 +274,7 @@ export default function VoicesView() {
       grid: { top: 14, right: 20, bottom: 48, left: 72 },
       xAxis: { type: 'category', data: cls, name: 'Predicted', nameLocation: 'middle', nameGap: 30, nameTextStyle: { color: LAB_THEME.dim, fontSize: 10 }, axisLabel: { color: '#CBD5E1', fontSize: 11 } },
       yAxis: { type: 'category', data: cls, name: 'True', nameLocation: 'middle', nameGap: 54, nameTextStyle: { color: LAB_THEME.dim, fontSize: 10 }, axisLabel: { color: '#CBD5E1', fontSize: 11 } },
-      visualMap: { min: 0, max: 1, show: false, inRange: { color: ['#121826', '#0E7490', '#10B981'] } },
+      visualMap: { min: 0, max: 1, dimension: 2, show: false, inRange: { color: ['#121826', '#0E7490', '#10B981'] } },
       series: [
         {
           type: 'heatmap',

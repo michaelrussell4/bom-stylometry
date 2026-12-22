@@ -55,7 +55,7 @@ export default function MethodologyView() {
   const ocrCorr = e7?.ocr_noise_correlation ?? {};
   const lodoCounts = e7?.lodo_jackknife_closest_class_counts ?? {};
 
-  const e2Strict = (exp02.primary_results as any)?.strict_human_antecedents ?? {};
+  const e2Strict = (exp02.primary_results as any)?.strict_antecedents ?? {};
   const e3Ctrl = (exp03.primary_results as any)?.controlled?.large_vs_small_therefore_wherefore ?? {};
 
   return (
@@ -124,9 +124,9 @@ export default function MethodologyView() {
             </div>
             <div className="panel">
               <div className="kpi-label">Skousen OCR Audit</div>
-              <div className="kpi-value text-ink mt-1">{(skAudit as any)?.total_tokens?.toLocaleString() ?? '269,228'}</div>
+              <div className="kpi-value text-ink mt-1">{(skAudit as any)?.skousen_total_words?.toLocaleString() ?? '—'}</div>
               <div className="text-xs text-muted mt-1">
-                OOV {(((skAudit as any)?.oov_rate ?? 0.00678) * 100).toFixed(2)}% · {(((skAudit as any)?.verse_match_rate ?? 0.9962) * 100).toFixed(1)}% verse align
+                OOV {(((skAudit as any)?.ocr_metrics?.oov_rate ?? 0) * 100).toFixed(2)}% · {(skAudit as any)?.ocr_pages_processed ?? '—'} body pages
               </div>
             </div>
             <div className="panel">
@@ -189,12 +189,12 @@ export default function MethodologyView() {
               <div className="eyebrow">Carmack (2021) Benchmark</div>
               <h3 className="text-lg font-semibold text-ink">Strict Personal Relative &ldquo;which&rdquo; Rates</h3>
               <div className="space-y-2 text-xs">
-                {['bom_earliest_ctrl', 'bom_1830_ctrl', 'kjv_1769', 'pseudo_biblical', 'joseph_smith_dictated', 'joseph_smith_holograph', 'rigdon_early', 'spalding', 'ethan_smith', 'impostors_19c'].map((k) => {
+                {['bom_earliest_ctrl', 'bom_1830_ctrl', 'kjv_1769', 'tcp_1550_1599', 'tcp_1600_1649', 'pseudo_biblical_all', 'joseph_smith_dictated', 'tcp_1750_1799', 'joseph_smith_holograph', 'rigdon_early', 'spalding', 'ethan_smith', 'impostors_19c_prose'].map((k) => {
                   const row = e2Strict[k];
                   if (!row) return null;
                   return (
                     <div key={k} className="flex items-center justify-between gap-3">
-                      <span className="text-muted w-44 truncate">{CLASS_LABELS[k] ?? k}</span>
+                      <span className="text-muted w-44 truncate" title={CLASS_LABELS[k] ?? k}>{CLASS_LABELS[k] ?? k}</span>
                       <div className="flex-1 h-2 bg-inset rounded-full overflow-hidden">
                         <div className="h-full bg-lab-amber rounded-full" style={{ width: `${Math.min(100, row.which_pct * 2.2)}%` }} />
                       </div>
