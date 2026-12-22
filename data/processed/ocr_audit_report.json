@@ -1,0 +1,5902 @@
+{
+  "primary_bom__bom_earliest_text__1829__skousen_earliest_text": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 269267,
+    "checked_tokens_len3plus": 217888,
+    "oov_count": 813,
+    "oov_rate": 0.00373
+  },
+  "sensitivity_bom__bom_1830__1830__first_edition_1830": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 268392,
+    "checked_tokens_len3plus": 216984,
+    "oov_count": 638,
+    "oov_rate": 0.00294
+  },
+  "kjv_1769__kjv__1611__old_testament_genesis": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 38574,
+    "checked_tokens_len3plus": 31587,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_exodus": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 32774,
+    "checked_tokens_len3plus": 26778,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_leviticus": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24621,
+    "checked_tokens_len3plus": 19369,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_numbers": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 32980,
+    "checked_tokens_len3plus": 26980,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_deuteronomy": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 28418,
+    "checked_tokens_len3plus": 23534,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_joshua": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 18992,
+    "checked_tokens_len3plus": 15745,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_judges": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19071,
+    "checked_tokens_len3plus": 15655,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_ruth": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2592,
+    "checked_tokens_len3plus": 2104,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_1_samuel": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 25195,
+    "checked_tokens_len3plus": 20602,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_2_samuel": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20771,
+    "checked_tokens_len3plus": 16975,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_1_kings": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24645,
+    "checked_tokens_len3plus": 20178,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_2_kings": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23644,
+    "checked_tokens_len3plus": 19113,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_1_chronicles": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20489,
+    "checked_tokens_len3plus": 17265,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_2_chronicles": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 26156,
+    "checked_tokens_len3plus": 21662,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_ezra": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7466,
+    "checked_tokens_len3plus": 6059,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_nehemiah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10517,
+    "checked_tokens_len3plus": 8747,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_esther": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5715,
+    "checked_tokens_len3plus": 4738,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_job": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 18125,
+    "checked_tokens_len3plus": 14204,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_psalms": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 42728,
+    "checked_tokens_len3plus": 33909,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_proverbs": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15076,
+    "checked_tokens_len3plus": 11735,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_ecclesiastes": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5590,
+    "checked_tokens_len3plus": 4331,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_solomon_s_song": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2670,
+    "checked_tokens_len3plus": 1988,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_isaiah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 37088,
+    "checked_tokens_len3plus": 29635,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_jeremiah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 42768,
+    "checked_tokens_len3plus": 34649,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_lamentations": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3413,
+    "checked_tokens_len3plus": 2710,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_ezekiel": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 39451,
+    "checked_tokens_len3plus": 32143,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_daniel": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11645,
+    "checked_tokens_len3plus": 9543,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_hosea": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5185,
+    "checked_tokens_len3plus": 4123,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_joel": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2034,
+    "checked_tokens_len3plus": 1681,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_amos": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4231,
+    "checked_tokens_len3plus": 3408,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_obadiah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 670,
+    "checked_tokens_len3plus": 548,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_jonah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1323,
+    "checked_tokens_len3plus": 1064,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_micah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3158,
+    "checked_tokens_len3plus": 2512,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_nahum": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1285,
+    "checked_tokens_len3plus": 1087,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_habakkuk": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1478,
+    "checked_tokens_len3plus": 1229,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_zephaniah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1621,
+    "checked_tokens_len3plus": 1316,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_haggai": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1134,
+    "checked_tokens_len3plus": 899,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_zechariah": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6448,
+    "checked_tokens_len3plus": 5157,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__old_testament_malachi": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1784,
+    "checked_tokens_len3plus": 1405,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_matthew": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23744,
+    "checked_tokens_len3plus": 19361,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_mark": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15204,
+    "checked_tokens_len3plus": 12514,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_luke": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 26012,
+    "checked_tokens_len3plus": 21063,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_john": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19136,
+    "checked_tokens_len3plus": 15317,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_acts": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24324,
+    "checked_tokens_len3plus": 20040,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_romans": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9438,
+    "checked_tokens_len3plus": 7357,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_1_corinthians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9490,
+    "checked_tokens_len3plus": 7215,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_2_corinthians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6078,
+    "checked_tokens_len3plus": 4482,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_galatians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3093,
+    "checked_tokens_len3plus": 2331,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_ephesians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3025,
+    "checked_tokens_len3plus": 2349,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_philippians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2186,
+    "checked_tokens_len3plus": 1643,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_colossians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1981,
+    "checked_tokens_len3plus": 1528,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_1_thessalonians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1840,
+    "checked_tokens_len3plus": 1442,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_2_thessalonians": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1023,
+    "checked_tokens_len3plus": 821,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_1_timothy": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2248,
+    "checked_tokens_len3plus": 1827,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_2_timothy": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1669,
+    "checked_tokens_len3plus": 1321,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_titus": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 898,
+    "checked_tokens_len3plus": 724,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_philemon": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 431,
+    "checked_tokens_len3plus": 328,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_hebrews": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6901,
+    "checked_tokens_len3plus": 5469,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_james": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2305,
+    "checked_tokens_len3plus": 1806,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_1_peter": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2481,
+    "checked_tokens_len3plus": 1924,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_2_peter": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1555,
+    "checked_tokens_len3plus": 1267,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_1_john": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2520,
+    "checked_tokens_len3plus": 1915,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_2_john": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 299,
+    "checked_tokens_len3plus": 240,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_3_john": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 295,
+    "checked_tokens_len3plus": 233,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_jude": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 609,
+    "checked_tokens_len3plus": 526,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "kjv_1769__kjv__1611__new_testament_revelation": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12003,
+    "checked_tokens_len3plus": 9961,
+    "oov_count": 0,
+    "oov_rate": 0.0
+  },
+  "pseudo_biblical__pb_a_chronicle_of_the_chiefs__1830__a_chronicle_of_the_chiefs_of_muttonville_white_griswold_1830": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 964,
+    "checked_tokens_len3plus": 807,
+    "oov_count": 47,
+    "oov_rate": 0.05824
+  },
+  "pseudo_biblical__pb_chapter_37th__1782__chapter_37th_1782": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 665,
+    "checked_tokens_len3plus": 532,
+    "oov_count": 41,
+    "oov_rate": 0.07707
+  },
+  "pseudo_biblical__pb_chronicles_of_andrew__1815__chronicles_of_andrew_jesse_denson_1815": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 1,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 1,
+    "total_alpha_tokens": 8288,
+    "checked_tokens_len3plus": 6792,
+    "oov_count": 507,
+    "oov_rate": 0.07465
+  },
+  "pseudo_biblical__pb_chronicles_of_nathan_ben___1758__chronicles_of_nathan_ben_saddi_1758": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3165,
+    "checked_tokens_len3plus": 2518,
+    "oov_count": 128,
+    "oov_rate": 0.05083
+  },
+  "pseudo_biblical__pb_history_of_anti__1811__history_of_anti_christ_elias_smith_1811": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 6,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 1,
+    "total_alpha_tokens": 15773,
+    "checked_tokens_len3plus": 12823,
+    "oov_count": 427,
+    "oov_rate": 0.0333
+  },
+  "pseudo_biblical__pb_parable_against_persecuti__1755__parable_against_persecution_benjamin_franklin_1755": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 429,
+    "checked_tokens_len3plus": 373,
+    "oov_count": 11,
+    "oov_rate": 0.02949
+  },
+  "pseudo_biblical__pb_reformer_chronicles__1832__reformer_chronicles_1832": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 720,
+    "checked_tokens_len3plus": 593,
+    "oov_count": 53,
+    "oov_rate": 0.08938
+  },
+  "pseudo_biblical__pb_the_american_revolution__1802__the_american_revolution_richard_snowden_1802": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 6,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 51036,
+    "checked_tokens_len3plus": 41928,
+    "oov_count": 1564,
+    "oov_rate": 0.0373
+  },
+  "pseudo_biblical__pb_the_book_of_america__1766__the_book_of_america_1766": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2718,
+    "checked_tokens_len3plus": 2252,
+    "oov_count": 69,
+    "oov_rate": 0.03064
+  },
+  "pseudo_biblical__pb_the_chronicle_of_the_king__1744__the_chronicle_of_the_kings_of_england_1st_book_robert_dodsle": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8537,
+    "checked_tokens_len3plus": 7052,
+    "oov_count": 368,
+    "oov_rate": 0.05218
+  },
+  "pseudo_biblical__pb_the_chronicle_of_the_king__1744__the_chronicle_of_the_kings_of_england_2nd_book_robert_dodsle": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 1,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 28,
+    "total_alpha_tokens": 8225,
+    "checked_tokens_len3plus": 6696,
+    "oov_count": 357,
+    "oov_rate": 0.05332
+  },
+  "pseudo_biblical__pb_the_conquest_of_canaan__1785__the_conquest_of_canaan_timothy_dwight_1785": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 24,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 1,
+    "total_alpha_tokens": 84462,
+    "checked_tokens_len3plus": 69479,
+    "oov_count": 5482,
+    "oov_rate": 0.0789
+  },
+  "pseudo_biblical__pb_the_epistles_of_ignatius___1827__the_epistles_of_ignatius_and_polycarp_1827": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 57,
+    "hyphen_eol_repairs": 262,
+    "removed_header_lines": 112,
+    "total_alpha_tokens": 49032,
+    "checked_tokens_len3plus": 36782,
+    "oov_count": 6672,
+    "oov_rate": 0.18139
+  },
+  "pseudo_biblical__pb_the_fall_of_samuel_the_sq__1763__the_fall_of_samuel_the_squomicutite_1763": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 732,
+    "checked_tokens_len3plus": 615,
+    "oov_count": 53,
+    "oov_rate": 0.08618
+  },
+  "pseudo_biblical__pb_the_first_book_of_napoleo__1809__the_first_book_of_napoleon_1809": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 4,
+    "hyphen_eol_repairs": 370,
+    "removed_header_lines": 451,
+    "total_alpha_tokens": 20966,
+    "checked_tokens_len3plus": 17357,
+    "oov_count": 877,
+    "oov_rate": 0.05053
+  },
+  "pseudo_biblical__pb_the_first_book_of_the_ame__1775__the_first_book_of_the_american_chronicles_john_leacock_1775": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 2,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14708,
+    "checked_tokens_len3plus": 12175,
+    "oov_count": 714,
+    "oov_rate": 0.05864
+  },
+  "pseudo_biblical__pb_the_first_book_of_the_chr__1812__the_first_book_of_the_chronicles_of_john_1812": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 867,
+    "checked_tokens_len3plus": 718,
+    "oov_count": 49,
+    "oov_rate": 0.06825
+  },
+  "pseudo_biblical__pb_the_french_gasconade_defe__1743__the_french_gasconade_defeated_1743": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 953,
+    "checked_tokens_len3plus": 790,
+    "oov_count": 37,
+    "oov_rate": 0.04684
+  },
+  "pseudo_biblical__pb_the_late_war__1816__the_late_war_gilbert_hunt_1816": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 3,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 298,
+    "total_alpha_tokens": 49353,
+    "checked_tokens_len3plus": 40900,
+    "oov_count": 2794,
+    "oov_rate": 0.06831
+  },
+  "pseudo_biblical__pb_true_relation_of_the_holy__1806__true_relation_of_the_holy_war_1806": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 33,
+    "hyphen_eol_repairs": 1081,
+    "removed_header_lines": 235,
+    "total_alpha_tokens": 108468,
+    "checked_tokens_len3plus": 84946,
+    "oov_count": 6257,
+    "oov_rate": 0.07366
+  },
+  "pseudo_biblical__stewart_shaker__1843__holy_sacred_divine_roll": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 8,
+    "hyphen_eol_repairs": 1648,
+    "removed_header_lines": 361,
+    "total_alpha_tokens": 175774,
+    "checked_tokens_len3plus": 137532,
+    "oov_count": 4750,
+    "oov_rate": 0.03454
+  },
+  "pseudo_biblical__oconnor__1822__chronicles_of_eri": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 1,
+    "total_alpha_tokens": 505,
+    "checked_tokens_len3plus": 392,
+    "oov_count": 56,
+    "oov_rate": 0.14286
+  },
+  "pseudo_biblical__white_richard__1863__new_gospel_of_peace": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 2,
+    "hyphen_eol_repairs": 577,
+    "removed_header_lines": 183,
+    "total_alpha_tokens": 60713,
+    "checked_tokens_len3plus": 50111,
+    "oov_count": 4397,
+    "oov_rate": 0.08775
+  },
+  "pseudo_biblical__ilive_jasher__1751__book_of_jasher_ilive": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 7,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 6,
+    "total_alpha_tokens": 35225,
+    "checked_tokens_len3plus": 28319,
+    "oov_count": 1140,
+    "oov_rate": 0.04026
+  },
+  "candidate_js__joseph_smith__1832__history_circa_summer_1832_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 327,
+    "checked_tokens_len3plus": 256,
+    "oov_count": 22,
+    "oov_rate": 0.08594
+  },
+  "candidate_js_mixed__joseph_smith__1832__history_circa_summer_1832_mixed": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1058,
+    "checked_tokens_len3plus": 786,
+    "oov_count": 70,
+    "oov_rate": 0.08906
+  },
+  "candidate_js_dictated__joseph_smith__1832__history_circa_summer_1832_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 628,
+    "checked_tokens_len3plus": 480,
+    "oov_count": 19,
+    "oov_rate": 0.03958
+  },
+  "candidate_js__joseph_smith__1832__journal_1832_1834_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1257,
+    "checked_tokens_len3plus": 955,
+    "oov_count": 60,
+    "oov_rate": 0.06283
+  },
+  "candidate_js_mixed__joseph_smith__1832__journal_1832_1834_mixed": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1692,
+    "checked_tokens_len3plus": 1273,
+    "oov_count": 102,
+    "oov_rate": 0.08013
+  },
+  "candidate_js_dictated__joseph_smith__1832__journal_1832_1834_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4868,
+    "checked_tokens_len3plus": 3798,
+    "oov_count": 188,
+    "oov_rate": 0.0495
+  },
+  "candidate_js_dictated__joseph_smith__1834__letter_to_edward_partridge_and_others_30_march_1834_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3143,
+    "checked_tokens_len3plus": 2381,
+    "oov_count": 81,
+    "oov_rate": 0.03402
+  },
+  "candidate_js__joseph_smith__1838__letter_to_emma_smith_12_november_1838_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 519,
+    "checked_tokens_len3plus": 377,
+    "oov_count": 30,
+    "oov_rate": 0.07958
+  },
+  "candidate_js__joseph_smith__1832__letter_to_emma_smith_13_october_1832_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 873,
+    "checked_tokens_len3plus": 669,
+    "oov_count": 57,
+    "oov_rate": 0.0852
+  },
+  "candidate_js__joseph_smith__1834__letter_to_emma_smith_18_may_1834_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 306,
+    "checked_tokens_len3plus": 206,
+    "oov_count": 19,
+    "oov_rate": 0.09223
+  },
+  "candidate_js__joseph_smith__1839__letter_to_emma_smith_21_march_1839_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 587,
+    "checked_tokens_len3plus": 393,
+    "oov_count": 39,
+    "oov_rate": 0.09924
+  },
+  "candidate_js__joseph_smith__1839__letter_to_emma_smith_4_april_1839_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 998,
+    "checked_tokens_len3plus": 719,
+    "oov_count": 69,
+    "oov_rate": 0.09597
+  },
+  "candidate_js_dictated__joseph_smith__1834__letter_to_emma_smith_4_june_1834_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1339,
+    "checked_tokens_len3plus": 1010,
+    "oov_count": 38,
+    "oov_rate": 0.03762
+  },
+  "candidate_js__joseph_smith__1838__letter_to_emma_smith_4_november_1838_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 570,
+    "checked_tokens_len3plus": 404,
+    "oov_count": 43,
+    "oov_rate": 0.10644
+  },
+  "candidate_js__joseph_smith__1832__letter_to_emma_smith_6_june_1832_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 626,
+    "checked_tokens_len3plus": 439,
+    "oov_count": 40,
+    "oov_rate": 0.09112
+  },
+  "candidate_js__joseph_smith__1839__letter_to_emma_smith_9_november_1839_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 310,
+    "checked_tokens_len3plus": 216,
+    "oov_count": 23,
+    "oov_rate": 0.10648
+  },
+  "candidate_js_dictated__joseph_smith__1833__letter_to_noah_c_saxton_4_january_1833_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1741,
+    "checked_tokens_len3plus": 1405,
+    "oov_count": 67,
+    "oov_rate": 0.04769
+  },
+  "candidate_js_dictated__joseph_smith__1829__letter_to_oliver_cowdery_22_october_1829_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 338,
+    "checked_tokens_len3plus": 256,
+    "oov_count": 12,
+    "oov_rate": 0.04688
+  },
+  "candidate_js_dictated__joseph_smith__1836__letter_to_oliver_cowdery_circa_9_april_1836_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2244,
+    "checked_tokens_len3plus": 1761,
+    "oov_count": 42,
+    "oov_rate": 0.02385
+  },
+  "candidate_js_dictated__joseph_smith__1833__letter_to_silas_smith_26_september_1833_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1544,
+    "checked_tokens_len3plus": 1202,
+    "oov_count": 18,
+    "oov_rate": 0.01498
+  },
+  "candidate_js_dictated__joseph_smith__1833__letter_to_william_w_phelps_11_january_1833_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 724,
+    "checked_tokens_len3plus": 536,
+    "oov_count": 24,
+    "oov_rate": 0.04478
+  },
+  "candidate_js__joseph_smith__1832__letter_to_william_w_phelps_27_november_1832_holo": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 393,
+    "checked_tokens_len3plus": 302,
+    "oov_count": 23,
+    "oov_rate": 0.07616
+  },
+  "candidate_js_mixed__joseph_smith__1832__letter_to_william_w_phelps_27_november_1832_mixed": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 374,
+    "checked_tokens_len3plus": 291,
+    "oov_count": 39,
+    "oov_rate": 0.13402
+  },
+  "candidate_js_dictated__joseph_smith__1832__letter_to_william_w_phelps_27_november_1832_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 315,
+    "checked_tokens_len3plus": 239,
+    "oov_count": 18,
+    "oov_rate": 0.07531
+  },
+  "candidate_js_mixed__joseph_smith__1832__letter_to_william_w_phelps_31_july_1832_mixed": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 352,
+    "checked_tokens_len3plus": 257,
+    "oov_count": 22,
+    "oov_rate": 0.0856
+  },
+  "candidate_js_dictated__joseph_smith__1832__letter_to_william_w_phelps_31_july_1832_dict": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2296,
+    "checked_tokens_len3plus": 1779,
+    "oov_count": 130,
+    "oov_rate": 0.07307
+  },
+  "candidate_js_dictated__joseph_smith__1833__dc_sections_1_108_dictated": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 83219,
+    "checked_tokens_len3plus": 65521,
+    "oov_count": 1070,
+    "oov_rate": 0.01633
+  },
+  "candidate_19c__pratt__1855__key_to_the_science_of_theology": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 40069,
+    "checked_tokens_len3plus": 32131,
+    "oov_count": 1590,
+    "oov_rate": 0.04948
+  },
+  "candidate_19c__pratt__1837__voice_of_warning": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 56278,
+    "checked_tokens_len3plus": 45266,
+    "oov_count": 828,
+    "oov_rate": 0.01829
+  },
+  "candidate_19c__pratt__1874__autobiography_ppp": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 158749,
+    "checked_tokens_len3plus": 123552,
+    "oov_count": 7293,
+    "oov_rate": 0.05903
+  },
+  "candidate_19c__pratt__1840__millennium_and_treatise": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24282,
+    "checked_tokens_len3plus": 19960,
+    "oov_count": 815,
+    "oov_rate": 0.04083
+  },
+  "candidate_19c__spalding__1812__manuscript_story_oberlin_ia": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 15,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 5,
+    "total_alpha_tokens": 36480,
+    "checked_tokens_len3plus": 29290,
+    "oov_count": 3287,
+    "oov_rate": 0.11222
+  },
+  "candidate_19c__ethan_smith__1823__view_of_the_hebrews_1823": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 4,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 53675,
+    "checked_tokens_len3plus": 42773,
+    "oov_count": 2501,
+    "oov_rate": 0.05847
+  },
+  "candidate_19c__ethan_smith__1825__view_of_the_hebrews_1825": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 38,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 7,
+    "total_alpha_tokens": 104807,
+    "checked_tokens_len3plus": 82843,
+    "oov_count": 8702,
+    "oov_rate": 0.10504
+  },
+  "candidate_19c__cowdery__1834__letter_1_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1735,
+    "checked_tokens_len3plus": 1362,
+    "oov_count": 44,
+    "oov_rate": 0.03231
+  },
+  "candidate_19c__cowdery__1834__letter_2_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3171,
+    "checked_tokens_len3plus": 2480,
+    "oov_count": 78,
+    "oov_rate": 0.03145
+  },
+  "candidate_19c__cowdery__1834__letter_3_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1291,
+    "checked_tokens_len3plus": 993,
+    "oov_count": 56,
+    "oov_rate": 0.05639
+  },
+  "candidate_19c__cowdery__1835__letter_4_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2024,
+    "checked_tokens_len3plus": 1542,
+    "oov_count": 34,
+    "oov_rate": 0.02205
+  },
+  "candidate_19c__cowdery__1835__letter_5_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1945,
+    "checked_tokens_len3plus": 1537,
+    "oov_count": 22,
+    "oov_rate": 0.01431
+  },
+  "candidate_19c__cowdery__1835__letter_6_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3035,
+    "checked_tokens_len3plus": 2403,
+    "oov_count": 33,
+    "oov_rate": 0.01373
+  },
+  "candidate_19c__cowdery__1835__letter_7_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2853,
+    "checked_tokens_len3plus": 2242,
+    "oov_count": 71,
+    "oov_rate": 0.03167
+  },
+  "candidate_19c__cowdery__1835__letter_8_to_phelps": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5121,
+    "checked_tokens_len3plus": 4045,
+    "oov_count": 112,
+    "oov_rate": 0.02769
+  },
+  "candidate_19c__phelps__1835__ma_v1n7_letter_cowdery": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1154,
+    "checked_tokens_len3plus": 891,
+    "oov_count": 37,
+    "oov_rate": 0.04153
+  },
+  "candidate_19c__rigdon_early__1838__oration_4th_july_1838": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5551,
+    "checked_tokens_len3plus": 4258,
+    "oov_count": 152,
+    "oov_rate": 0.0357
+  },
+  "candidate_19c__cowdery__1834__cowdery_letter_1_epub": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1897,
+    "checked_tokens_len3plus": 1490,
+    "oov_count": 81,
+    "oov_rate": 0.05436
+  },
+  "candidate_19c__phelps__1835__phelps_ma_sep1835_epub": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2462,
+    "checked_tokens_len3plus": 1894,
+    "oov_count": 62,
+    "oov_rate": 0.03273
+  },
+  "quarantined_periodical__mixed_editors__1833__evening_and_morning_star_raw_ia": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 5,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 2,
+    "total_alpha_tokens": 14646,
+    "checked_tokens_len3plus": 11331,
+    "oov_count": 788,
+    "oov_rate": 0.06954
+  },
+  "control_single_author_multivoice__dickens__1853__bleak_house_esther_narrator": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 205431,
+    "checked_tokens_len3plus": 150858,
+    "oov_count": 7027,
+    "oov_rate": 0.04658
+  },
+  "control_single_author_multivoice__dickens__1853__bleak_house_3rd_person": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 155807,
+    "checked_tokens_len3plus": 116644,
+    "oov_count": 9544,
+    "oov_rate": 0.08182
+  },
+  "control_federalist__fed_hamilton__1788__fed_01": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1629,
+    "checked_tokens_len3plus": 1228,
+    "oov_count": 51,
+    "oov_rate": 0.04153
+  },
+  "control_federalist__fed_jay__1788__fed_02": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1689,
+    "checked_tokens_len3plus": 1341,
+    "oov_count": 38,
+    "oov_rate": 0.02834
+  },
+  "control_federalist__fed_jay__1788__fed_03": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1467,
+    "checked_tokens_len3plus": 1144,
+    "oov_count": 39,
+    "oov_rate": 0.03409
+  },
+  "control_federalist__fed_jay__1788__fed_04": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1663,
+    "checked_tokens_len3plus": 1320,
+    "oov_count": 33,
+    "oov_rate": 0.025
+  },
+  "control_federalist__fed_jay__1788__fed_05": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1365,
+    "checked_tokens_len3plus": 1114,
+    "oov_count": 19,
+    "oov_rate": 0.01706
+  },
+  "control_federalist__fed_hamilton__1788__fed_06": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2239,
+    "checked_tokens_len3plus": 1758,
+    "oov_count": 117,
+    "oov_rate": 0.06655
+  },
+  "control_federalist__fed_hamilton__1788__fed_07": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2329,
+    "checked_tokens_len3plus": 1780,
+    "oov_count": 98,
+    "oov_rate": 0.05506
+  },
+  "control_federalist__fed_hamilton__1788__fed_08": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2075,
+    "checked_tokens_len3plus": 1586,
+    "oov_count": 64,
+    "oov_rate": 0.04035
+  },
+  "control_federalist__fed_hamilton__1788__fed_09": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2012,
+    "checked_tokens_len3plus": 1517,
+    "oov_count": 62,
+    "oov_rate": 0.04087
+  },
+  "control_federalist__fed_madison__1788__fed_10": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3030,
+    "checked_tokens_len3plus": 2323,
+    "oov_count": 89,
+    "oov_rate": 0.03831
+  },
+  "control_federalist__fed_hamilton__1788__fed_11": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2529,
+    "checked_tokens_len3plus": 1920,
+    "oov_count": 134,
+    "oov_rate": 0.06979
+  },
+  "control_federalist__fed_hamilton__1788__fed_12": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2186,
+    "checked_tokens_len3plus": 1666,
+    "oov_count": 115,
+    "oov_rate": 0.06903
+  },
+  "control_federalist__fed_hamilton__1788__fed_13": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 987,
+    "checked_tokens_len3plus": 752,
+    "oov_count": 38,
+    "oov_rate": 0.05053
+  },
+  "control_federalist__fed_madison__1788__fed_14": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2178,
+    "checked_tokens_len3plus": 1679,
+    "oov_count": 76,
+    "oov_rate": 0.04527
+  },
+  "control_federalist__fed_hamilton__1788__fed_15": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3110,
+    "checked_tokens_len3plus": 2323,
+    "oov_count": 164,
+    "oov_rate": 0.0706
+  },
+  "control_federalist__fed_hamilton__1788__fed_16": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2069,
+    "checked_tokens_len3plus": 1544,
+    "oov_count": 114,
+    "oov_rate": 0.07383
+  },
+  "control_federalist__fed_hamilton__1788__fed_17": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1596,
+    "checked_tokens_len3plus": 1257,
+    "oov_count": 92,
+    "oov_rate": 0.07319
+  },
+  "control_federalist__fed_joint__1788__fed_18": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2138,
+    "checked_tokens_len3plus": 1737,
+    "oov_count": 156,
+    "oov_rate": 0.08981
+  },
+  "control_federalist__fed_joint__1788__fed_19": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2078,
+    "checked_tokens_len3plus": 1672,
+    "oov_count": 176,
+    "oov_rate": 0.10526
+  },
+  "control_federalist__fed_joint__1788__fed_20": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1552,
+    "checked_tokens_len3plus": 1247,
+    "oov_count": 122,
+    "oov_rate": 0.09783
+  },
+  "control_federalist__fed_hamilton__1788__fed_21": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2017,
+    "checked_tokens_len3plus": 1488,
+    "oov_count": 122,
+    "oov_rate": 0.08199
+  },
+  "control_federalist__fed_hamilton__1788__fed_22": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3576,
+    "checked_tokens_len3plus": 2685,
+    "oov_count": 210,
+    "oov_rate": 0.07821
+  },
+  "control_federalist__fed_hamilton__1788__fed_23": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1832,
+    "checked_tokens_len3plus": 1401,
+    "oov_count": 88,
+    "oov_rate": 0.06281
+  },
+  "control_federalist__fed_hamilton__1788__fed_24": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2026,
+    "checked_tokens_len3plus": 1494,
+    "oov_count": 89,
+    "oov_rate": 0.05957
+  },
+  "control_federalist__fed_hamilton__1788__fed_25": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2013,
+    "checked_tokens_len3plus": 1499,
+    "oov_count": 87,
+    "oov_rate": 0.05804
+  },
+  "control_federalist__fed_hamilton__1788__fed_26": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2406,
+    "checked_tokens_len3plus": 1770,
+    "oov_count": 98,
+    "oov_rate": 0.05537
+  },
+  "control_federalist__fed_hamilton__1788__fed_27": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1484,
+    "checked_tokens_len3plus": 1123,
+    "oov_count": 62,
+    "oov_rate": 0.05521
+  },
+  "control_federalist__fed_hamilton__1788__fed_28": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1632,
+    "checked_tokens_len3plus": 1250,
+    "oov_count": 77,
+    "oov_rate": 0.0616
+  },
+  "control_federalist__fed_hamilton__1788__fed_29": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2261,
+    "checked_tokens_len3plus": 1654,
+    "oov_count": 128,
+    "oov_rate": 0.07739
+  },
+  "control_federalist__fed_hamilton__1788__fed_30": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1989,
+    "checked_tokens_len3plus": 1519,
+    "oov_count": 101,
+    "oov_rate": 0.06649
+  },
+  "control_federalist__fed_hamilton__1788__fed_31": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1758,
+    "checked_tokens_len3plus": 1324,
+    "oov_count": 104,
+    "oov_rate": 0.07855
+  },
+  "control_federalist__fed_hamilton__1788__fed_32": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1510,
+    "checked_tokens_len3plus": 1140,
+    "oov_count": 120,
+    "oov_rate": 0.10526
+  },
+  "control_federalist__fed_hamilton__1788__fed_33": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1711,
+    "checked_tokens_len3plus": 1301,
+    "oov_count": 91,
+    "oov_rate": 0.06995
+  },
+  "control_federalist__fed_hamilton__1788__fed_34": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2237,
+    "checked_tokens_len3plus": 1689,
+    "oov_count": 94,
+    "oov_rate": 0.05565
+  },
+  "control_federalist__fed_hamilton__1788__fed_35": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2278,
+    "checked_tokens_len3plus": 1731,
+    "oov_count": 92,
+    "oov_rate": 0.05315
+  },
+  "control_federalist__fed_hamilton__1788__fed_36": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2990,
+    "checked_tokens_len3plus": 2237,
+    "oov_count": 101,
+    "oov_rate": 0.04515
+  },
+  "control_federalist__fed_madison__1788__fed_37": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2738,
+    "checked_tokens_len3plus": 2125,
+    "oov_count": 160,
+    "oov_rate": 0.07529
+  },
+  "control_federalist__fed_madison__1788__fed_38": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3351,
+    "checked_tokens_len3plus": 2549,
+    "oov_count": 186,
+    "oov_rate": 0.07297
+  },
+  "control_federalist__fed_madison__1788__fed_39": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2631,
+    "checked_tokens_len3plus": 1955,
+    "oov_count": 123,
+    "oov_rate": 0.06292
+  },
+  "control_federalist__fed_madison__1788__fed_40": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3053,
+    "checked_tokens_len3plus": 2337,
+    "oov_count": 162,
+    "oov_rate": 0.06932
+  },
+  "control_federalist__fed_madison__1788__fed_41": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3568,
+    "checked_tokens_len3plus": 2751,
+    "oov_count": 145,
+    "oov_rate": 0.05271
+  },
+  "control_federalist__fed_madison__1788__fed_42": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2800,
+    "checked_tokens_len3plus": 2158,
+    "oov_count": 186,
+    "oov_rate": 0.08619
+  },
+  "control_federalist__fed_madison__1788__fed_43": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3456,
+    "checked_tokens_len3plus": 2607,
+    "oov_count": 178,
+    "oov_rate": 0.06828
+  },
+  "control_federalist__fed_madison__1788__fed_44": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2922,
+    "checked_tokens_len3plus": 2279,
+    "oov_count": 181,
+    "oov_rate": 0.07942
+  },
+  "control_federalist__fed_madison__1788__fed_45": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2147,
+    "checked_tokens_len3plus": 1692,
+    "oov_count": 99,
+    "oov_rate": 0.05851
+  },
+  "control_federalist__fed_madison__1788__fed_46": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2641,
+    "checked_tokens_len3plus": 2067,
+    "oov_count": 102,
+    "oov_rate": 0.04935
+  },
+  "control_federalist__fed_madison__1788__fed_47": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2772,
+    "checked_tokens_len3plus": 2151,
+    "oov_count": 218,
+    "oov_rate": 0.10135
+  },
+  "control_federalist__fed_madison__1788__fed_48": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1895,
+    "checked_tokens_len3plus": 1451,
+    "oov_count": 110,
+    "oov_rate": 0.07581
+  },
+  "control_federalist__fed_disputed__1788__fed_49": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1683,
+    "checked_tokens_len3plus": 1266,
+    "oov_count": 83,
+    "oov_rate": 0.06556
+  },
+  "control_federalist__fed_disputed__1788__fed_50": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1125,
+    "checked_tokens_len3plus": 876,
+    "oov_count": 61,
+    "oov_rate": 0.06963
+  },
+  "control_federalist__fed_disputed__1788__fed_51": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1947,
+    "checked_tokens_len3plus": 1464,
+    "oov_count": 91,
+    "oov_rate": 0.06216
+  },
+  "control_federalist__fed_disputed__1788__fed_52": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1866,
+    "checked_tokens_len3plus": 1422,
+    "oov_count": 87,
+    "oov_rate": 0.06118
+  },
+  "control_federalist__fed_disputed__1788__fed_53": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2190,
+    "checked_tokens_len3plus": 1681,
+    "oov_count": 101,
+    "oov_rate": 0.06008
+  },
+  "control_federalist__fed_disputed__1788__fed_54": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2021,
+    "checked_tokens_len3plus": 1513,
+    "oov_count": 76,
+    "oov_rate": 0.05023
+  },
+  "control_federalist__fed_disputed__1788__fed_55": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2068,
+    "checked_tokens_len3plus": 1574,
+    "oov_count": 80,
+    "oov_rate": 0.05083
+  },
+  "control_federalist__fed_disputed__1788__fed_56": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1680,
+    "checked_tokens_len3plus": 1307,
+    "oov_count": 49,
+    "oov_rate": 0.03749
+  },
+  "control_federalist__fed_disputed__1788__fed_57": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2246,
+    "checked_tokens_len3plus": 1698,
+    "oov_count": 104,
+    "oov_rate": 0.06125
+  },
+  "control_federalist__fed_disputed__1788__fed_58": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2114,
+    "checked_tokens_len3plus": 1619,
+    "oov_count": 83,
+    "oov_rate": 0.05127
+  },
+  "control_federalist__fed_hamilton__1788__fed_59": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1936,
+    "checked_tokens_len3plus": 1433,
+    "oov_count": 99,
+    "oov_rate": 0.06909
+  },
+  "control_federalist__fed_hamilton__1788__fed_60": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2280,
+    "checked_tokens_len3plus": 1653,
+    "oov_count": 117,
+    "oov_rate": 0.07078
+  },
+  "control_federalist__fed_hamilton__1788__fed_61": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1549,
+    "checked_tokens_len3plus": 1151,
+    "oov_count": 69,
+    "oov_rate": 0.05995
+  },
+  "control_federalist__fed_disputed__1788__fed_62": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2406,
+    "checked_tokens_len3plus": 1795,
+    "oov_count": 91,
+    "oov_rate": 0.0507
+  },
+  "control_federalist__fed_disputed__1788__fed_63": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3059,
+    "checked_tokens_len3plus": 2340,
+    "oov_count": 139,
+    "oov_rate": 0.0594
+  },
+  "control_federalist__fed_jay__1788__fed_64": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2327,
+    "checked_tokens_len3plus": 1804,
+    "oov_count": 89,
+    "oov_rate": 0.04933
+  },
+  "control_federalist__fed_hamilton__1788__fed_65": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2040,
+    "checked_tokens_len3plus": 1525,
+    "oov_count": 104,
+    "oov_rate": 0.0682
+  },
+  "control_federalist__fed_hamilton__1788__fed_66": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2292,
+    "checked_tokens_len3plus": 1704,
+    "oov_count": 129,
+    "oov_rate": 0.0757
+  },
+  "control_federalist__fed_hamilton__1788__fed_67": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1666,
+    "checked_tokens_len3plus": 1274,
+    "oov_count": 155,
+    "oov_rate": 0.12166
+  },
+  "control_federalist__fed_hamilton__1788__fed_68": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1539,
+    "checked_tokens_len3plus": 1153,
+    "oov_count": 58,
+    "oov_rate": 0.0503
+  },
+  "control_federalist__fed_hamilton__1788__fed_69": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3009,
+    "checked_tokens_len3plus": 2257,
+    "oov_count": 154,
+    "oov_rate": 0.06823
+  },
+  "control_federalist__fed_hamilton__1788__fed_70": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3370,
+    "checked_tokens_len3plus": 2560,
+    "oov_count": 169,
+    "oov_rate": 0.06602
+  },
+  "control_federalist__fed_hamilton__1788__fed_71": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1769,
+    "checked_tokens_len3plus": 1313,
+    "oov_count": 65,
+    "oov_rate": 0.0495
+  },
+  "control_federalist__fed_hamilton__1788__fed_72": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2068,
+    "checked_tokens_len3plus": 1542,
+    "oov_count": 95,
+    "oov_rate": 0.06161
+  },
+  "control_federalist__fed_hamilton__1788__fed_73": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2393,
+    "checked_tokens_len3plus": 1800,
+    "oov_count": 124,
+    "oov_rate": 0.06889
+  },
+  "control_federalist__fed_hamilton__1788__fed_74": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1033,
+    "checked_tokens_len3plus": 763,
+    "oov_count": 59,
+    "oov_rate": 0.07733
+  },
+  "control_federalist__fed_hamilton__1788__fed_75": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1966,
+    "checked_tokens_len3plus": 1466,
+    "oov_count": 87,
+    "oov_rate": 0.05935
+  },
+  "control_federalist__fed_hamilton__1788__fed_76": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1955,
+    "checked_tokens_len3plus": 1446,
+    "oov_count": 96,
+    "oov_rate": 0.06639
+  },
+  "control_federalist__fed_hamilton__1788__fed_77": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2016,
+    "checked_tokens_len3plus": 1476,
+    "oov_count": 124,
+    "oov_rate": 0.08401
+  },
+  "control_federalist__fed_hamilton__1788__fed_78": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3079,
+    "checked_tokens_len3plus": 2307,
+    "oov_count": 148,
+    "oov_rate": 0.06415
+  },
+  "control_federalist__fed_hamilton__1788__fed_79": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1050,
+    "checked_tokens_len3plus": 798,
+    "oov_count": 63,
+    "oov_rate": 0.07895
+  },
+  "control_federalist__fed_hamilton__1788__fed_80": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2475,
+    "checked_tokens_len3plus": 1894,
+    "oov_count": 140,
+    "oov_rate": 0.07392
+  },
+  "control_federalist__fed_hamilton__1788__fed_81": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 3942,
+    "checked_tokens_len3plus": 2901,
+    "oov_count": 232,
+    "oov_rate": 0.07997
+  },
+  "control_federalist__fed_hamilton__1788__fed_82": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 1558,
+    "checked_tokens_len3plus": 1189,
+    "oov_count": 95,
+    "oov_rate": 0.0799
+  },
+  "control_federalist__fed_hamilton__1788__fed_83": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5867,
+    "checked_tokens_len3plus": 4315,
+    "oov_count": 259,
+    "oov_rate": 0.06002
+  },
+  "control_federalist__fed_hamilton__1788__fed_84": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4230,
+    "checked_tokens_len3plus": 3176,
+    "oov_count": 184,
+    "oov_rate": 0.05793
+  },
+  "control_federalist__fed_hamilton__1788__fed_85": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 2875,
+    "checked_tokens_len3plus": 2132,
+    "oov_count": 157,
+    "oov_rate": 0.07364
+  },
+  "control_twain_modern__twain__1869__innocents_abroad": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 197838,
+    "checked_tokens_len3plus": 155315,
+    "oov_count": 11658,
+    "oov_rate": 0.07506
+  },
+  "control_twain_modern__twain__1876__tom_sawyer": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 74525,
+    "checked_tokens_len3plus": 58094,
+    "oov_count": 2953,
+    "oov_rate": 0.05083
+  },
+  "control_twain_pastiche__twain__1881__prince_and_the_pauper": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 71838,
+    "checked_tokens_len3plus": 57396,
+    "oov_count": 3028,
+    "oov_rate": 0.05276
+  },
+  "impostor__cooper__1823__the_pioneers": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 175309,
+    "checked_tokens_len3plus": 137157,
+    "oov_count": 7662,
+    "oov_rate": 0.05586
+  },
+  "impostor__cooper__1826__last_of_the_mohicans": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 149448,
+    "checked_tokens_len3plus": 119727,
+    "oov_count": 5705,
+    "oov_rate": 0.04765
+  },
+  "impostor__dickens__1850__david_copperfield": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 363953,
+    "checked_tokens_len3plus": 266118,
+    "oov_count": 16397,
+    "oov_rate": 0.06162
+  },
+  "impostor__emerson__1841__essays_first_series": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 75030,
+    "checked_tokens_len3plus": 57775,
+    "oov_count": 3927,
+    "oov_rate": 0.06797
+  },
+  "impostor__hawthorne__1837__twice_told_tales": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 150294,
+    "checked_tokens_len3plus": 120282,
+    "oov_count": 7760,
+    "oov_rate": 0.06452
+  },
+  "impostor__hawthorne__1850__scarlet_letter": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 85934,
+    "checked_tokens_len3plus": 68158,
+    "oov_count": 3645,
+    "oov_rate": 0.05348
+  },
+  "impostor__irving__1809__history_of_new_york": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 121805,
+    "checked_tokens_len3plus": 97162,
+    "oov_count": 9791,
+    "oov_rate": 0.10077
+  },
+  "impostor__irving__1819__sketch_book": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 130397,
+    "checked_tokens_len3plus": 103263,
+    "oov_count": 8680,
+    "oov_rate": 0.08406
+  },
+  "impostor__longfellow__1839__hyperion": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 800,
+    "checked_tokens_len3plus": 560,
+    "oov_count": 335,
+    "oov_rate": 0.59821
+  },
+  "impostor__longfellow__1849__kavanagh": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 42917,
+    "checked_tokens_len3plus": 33083,
+    "oov_count": 3188,
+    "oov_rate": 0.09636
+  },
+  "impostor__melville__1851__moby_dick": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 219197,
+    "checked_tokens_len3plus": 174281,
+    "oov_count": 16342,
+    "oov_rate": 0.09377
+  },
+  "diachronic_tcp__eebo_tcp__1515__a00005": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41591,
+    "checked_tokens_len3plus": 31659,
+    "oov_count": 16418,
+    "oov_rate": 0.51859
+  },
+  "diachronic_tcp__eebo_tcp__1519__a00325": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10110,
+    "checked_tokens_len3plus": 8401,
+    "oov_count": 7430,
+    "oov_rate": 0.88442
+  },
+  "diachronic_tcp__eebo_tcp__1509__a00766": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6745,
+    "checked_tokens_len3plus": 4857,
+    "oov_count": 2649,
+    "oov_rate": 0.5454
+  },
+  "diachronic_tcp__eebo_tcp__1509__a00779": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6794,
+    "checked_tokens_len3plus": 5025,
+    "oov_count": 2715,
+    "oov_rate": 0.5403
+  },
+  "diachronic_tcp__eebo_tcp__1510__a01945": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16249,
+    "checked_tokens_len3plus": 12330,
+    "oov_count": 6025,
+    "oov_rate": 0.48865
+  },
+  "diachronic_tcp__eebo_tcp__1506__a01994": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6825,
+    "checked_tokens_len3plus": 4909,
+    "oov_count": 2699,
+    "oov_rate": 0.54981
+  },
+  "diachronic_tcp__eebo_tcp__1506__a02248": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15696,
+    "checked_tokens_len3plus": 12269,
+    "oov_count": 6010,
+    "oov_rate": 0.48985
+  },
+  "diachronic_tcp__eebo_tcp__1504__a02813": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14620,
+    "checked_tokens_len3plus": 11321,
+    "oov_count": 5410,
+    "oov_rate": 0.47787
+  },
+  "diachronic_tcp__eebo_tcp__1508__a03484": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19392,
+    "checked_tokens_len3plus": 13866,
+    "oov_count": 9039,
+    "oov_rate": 0.65188
+  },
+  "diachronic_tcp__eebo_tcp__1511__a03486": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 21124,
+    "checked_tokens_len3plus": 14915,
+    "oov_count": 9781,
+    "oov_rate": 0.65578
+  },
+  "diachronic_tcp__eebo_tcp__1518__a03728": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7846,
+    "checked_tokens_len3plus": 6235,
+    "oov_count": 3162,
+    "oov_rate": 0.50714
+  },
+  "diachronic_tcp__eebo_tcp__1507__a03936": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 40255,
+    "checked_tokens_len3plus": 27888,
+    "oov_count": 15037,
+    "oov_rate": 0.53919
+  },
+  "diachronic_tcp__eebo_tcp__1500__a04024": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10303,
+    "checked_tokens_len3plus": 7656,
+    "oov_count": 5154,
+    "oov_rate": 0.6732
+  },
+  "diachronic_tcp__eebo_tcp__1510__a04397": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17017,
+    "checked_tokens_len3plus": 13183,
+    "oov_count": 6158,
+    "oov_rate": 0.46712
+  },
+  "diachronic_tcp__eebo_tcp__1507__a08229": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15553,
+    "checked_tokens_len3plus": 10749,
+    "oov_count": 5390,
+    "oov_rate": 0.50144
+  },
+  "diachronic_tcp__eebo_tcp__1511__a09844": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41398,
+    "checked_tokens_len3plus": 31014,
+    "oov_count": 15856,
+    "oov_rate": 0.51125
+  },
+  "diachronic_tcp__eebo_tcp__1506__a11030": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41768,
+    "checked_tokens_len3plus": 28370,
+    "oov_count": 15053,
+    "oov_rate": 0.5306
+  },
+  "diachronic_tcp__eebo_tcp__1503__a21509": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 42311,
+    "checked_tokens_len3plus": 29325,
+    "oov_count": 16697,
+    "oov_rate": 0.56938
+  },
+  "diachronic_tcp__eebo_tcp__1502__a23592": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 40998,
+    "checked_tokens_len3plus": 31363,
+    "oov_count": 16180,
+    "oov_rate": 0.51589
+  },
+  "diachronic_tcp__eebo_tcp__1528__a00007": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 39224,
+    "checked_tokens_len3plus": 28573,
+    "oov_count": 14791,
+    "oov_rate": 0.51766
+  },
+  "diachronic_tcp__eebo_tcp__1531__a00358": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5898,
+    "checked_tokens_len3plus": 4420,
+    "oov_count": 1985,
+    "oov_rate": 0.4491
+  },
+  "diachronic_tcp__eebo_tcp__1526__a00361": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8631,
+    "checked_tokens_len3plus": 6517,
+    "oov_count": 2884,
+    "oov_rate": 0.44253
+  },
+  "diachronic_tcp__eebo_tcp__1529__a00378": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 36722,
+    "checked_tokens_len3plus": 26392,
+    "oov_count": 11242,
+    "oov_rate": 0.42596
+  },
+  "diachronic_tcp__eebo_tcp__1535__a00381": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 30684,
+    "checked_tokens_len3plus": 22576,
+    "oov_count": 10630,
+    "oov_rate": 0.47085
+  },
+  "diachronic_tcp__eebo_tcp__1534__a00386": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7627,
+    "checked_tokens_len3plus": 5473,
+    "oov_count": 2532,
+    "oov_rate": 0.46263
+  },
+  "diachronic_tcp__eebo_tcp__1533__a00392": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7182,
+    "checked_tokens_len3plus": 5413,
+    "oov_count": 2727,
+    "oov_rate": 0.50379
+  },
+  "diachronic_tcp__eebo_tcp__1536__a00393": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8782,
+    "checked_tokens_len3plus": 6630,
+    "oov_count": 3122,
+    "oov_rate": 0.47089
+  },
+  "diachronic_tcp__eebo_tcp__1533__a00525": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43030,
+    "checked_tokens_len3plus": 33052,
+    "oov_count": 17399,
+    "oov_rate": 0.52641
+  },
+  "diachronic_tcp__eebo_tcp__1526__a00769": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14612,
+    "checked_tokens_len3plus": 11001,
+    "oov_count": 4758,
+    "oov_rate": 0.43251
+  },
+  "diachronic_tcp__eebo_tcp__1521__a00771": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12125,
+    "checked_tokens_len3plus": 8279,
+    "oov_count": 4632,
+    "oov_rate": 0.55949
+  },
+  "diachronic_tcp__eebo_tcp__1532__a00789": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14893,
+    "checked_tokens_len3plus": 11527,
+    "oov_count": 5395,
+    "oov_rate": 0.46803
+  },
+  "diachronic_tcp__eebo_tcp__1531__a01273": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 39996,
+    "checked_tokens_len3plus": 29169,
+    "oov_count": 12237,
+    "oov_rate": 0.41952
+  },
+  "diachronic_tcp__eebo_tcp__1534__a01469": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12714,
+    "checked_tokens_len3plus": 9696,
+    "oov_count": 4884,
+    "oov_rate": 0.50371
+  },
+  "diachronic_tcp__eebo_tcp__1534__a02601": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4436,
+    "checked_tokens_len3plus": 3422,
+    "oov_count": 1420,
+    "oov_rate": 0.41496
+  },
+  "diachronic_tcp__eebo_tcp__1531__a04582": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41128,
+    "checked_tokens_len3plus": 30262,
+    "oov_count": 13462,
+    "oov_rate": 0.44485
+  },
+  "diachronic_tcp__eebo_tcp__1536__a05035": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20835,
+    "checked_tokens_len3plus": 15384,
+    "oov_count": 7479,
+    "oov_rate": 0.48615
+  },
+  "diachronic_tcp__eebo_tcp__1537__a05152": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7941,
+    "checked_tokens_len3plus": 5938,
+    "oov_count": 2580,
+    "oov_rate": 0.43449
+  },
+  "diachronic_tcp__eebo_tcp__1538__a06330": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 25576,
+    "checked_tokens_len3plus": 20586,
+    "oov_count": 10525,
+    "oov_rate": 0.51127
+  },
+  "diachronic_tcp__eebo_tcp__1533__a06467": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10406,
+    "checked_tokens_len3plus": 7694,
+    "oov_count": 3448,
+    "oov_rate": 0.44814
+  },
+  "diachronic_tcp__eebo_tcp__1535__a07260": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8462,
+    "checked_tokens_len3plus": 6584,
+    "oov_count": 2968,
+    "oov_rate": 0.45079
+  },
+  "diachronic_tcp__eebo_tcp__1533__a07704": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10786,
+    "checked_tokens_len3plus": 7893,
+    "oov_count": 3966,
+    "oov_rate": 0.50247
+  },
+  "diachronic_tcp__eebo_tcp__1533__a08050": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5313,
+    "checked_tokens_len3plus": 3826,
+    "oov_count": 1920,
+    "oov_rate": 0.50183
+  },
+  "diachronic_tcp__eebo_tcp__1529__a08234": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13227,
+    "checked_tokens_len3plus": 9235,
+    "oov_count": 4427,
+    "oov_rate": 0.47937
+  },
+  "diachronic_tcp__eebo_tcp__1537__a08560": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8807,
+    "checked_tokens_len3plus": 6767,
+    "oov_count": 3207,
+    "oov_rate": 0.47392
+  },
+  "diachronic_tcp__eebo_tcp__1535__a08865": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8239,
+    "checked_tokens_len3plus": 5993,
+    "oov_count": 2515,
+    "oov_rate": 0.41966
+  },
+  "diachronic_tcp__eebo_tcp__1539__a10392": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43891,
+    "checked_tokens_len3plus": 35475,
+    "oov_count": 13610,
+    "oov_rate": 0.38365
+  },
+  "diachronic_tcp__eebo_tcp__1535__a11297": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17655,
+    "checked_tokens_len3plus": 12828,
+    "oov_count": 5556,
+    "oov_rate": 0.43312
+  },
+  "diachronic_tcp__eebo_tcp__1532__a11324": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16244,
+    "checked_tokens_len3plus": 12379,
+    "oov_count": 5504,
+    "oov_rate": 0.44462
+  },
+  "diachronic_tcp__eebo_tcp__1550__a00336": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7828,
+    "checked_tokens_len3plus": 5768,
+    "oov_count": 2707,
+    "oov_rate": 0.46931
+  },
+  "diachronic_tcp__eebo_tcp__1547__a00376": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4997,
+    "checked_tokens_len3plus": 3771,
+    "oov_count": 1792,
+    "oov_rate": 0.47521
+  },
+  "diachronic_tcp__eebo_tcp__1555__a00609": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7237,
+    "checked_tokens_len3plus": 5573,
+    "oov_count": 2599,
+    "oov_rate": 0.46636
+  },
+  "diachronic_tcp__eebo_tcp__1557__a00616": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44760,
+    "checked_tokens_len3plus": 35655,
+    "oov_count": 16051,
+    "oov_rate": 0.45018
+  },
+  "diachronic_tcp__eebo_tcp__1547__a01657": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12358,
+    "checked_tokens_len3plus": 9965,
+    "oov_count": 4169,
+    "oov_rate": 0.41836
+  },
+  "diachronic_tcp__eebo_tcp__1548__a01664": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23280,
+    "checked_tokens_len3plus": 16497,
+    "oov_count": 7993,
+    "oov_rate": 0.48451
+  },
+  "diachronic_tcp__eebo_tcp__1559__a01765": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8459,
+    "checked_tokens_len3plus": 6369,
+    "oov_count": 2365,
+    "oov_rate": 0.37133
+  },
+  "diachronic_tcp__eebo_tcp__1552__a01767": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6709,
+    "checked_tokens_len3plus": 4966,
+    "oov_count": 2027,
+    "oov_rate": 0.40818
+  },
+  "diachronic_tcp__eebo_tcp__1550__a01831": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43849,
+    "checked_tokens_len3plus": 32004,
+    "oov_count": 15197,
+    "oov_rate": 0.47485
+  },
+  "diachronic_tcp__eebo_tcp__1548__a02300": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 26901,
+    "checked_tokens_len3plus": 19674,
+    "oov_count": 7217,
+    "oov_rate": 0.36683
+  },
+  "diachronic_tcp__eebo_tcp__1547__a02399": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41119,
+    "checked_tokens_len3plus": 30807,
+    "oov_count": 14028,
+    "oov_rate": 0.45535
+  },
+  "diachronic_tcp__eebo_tcp__1557__a02426": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44747,
+    "checked_tokens_len3plus": 33762,
+    "oov_count": 12399,
+    "oov_rate": 0.36725
+  },
+  "diachronic_tcp__eebo_tcp__1550__a02621": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43694,
+    "checked_tokens_len3plus": 32300,
+    "oov_count": 17047,
+    "oov_rate": 0.52777
+  },
+  "diachronic_tcp__eebo_tcp__1544__a02788": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12511,
+    "checked_tokens_len3plus": 9603,
+    "oov_count": 4897,
+    "oov_rate": 0.50994
+  },
+  "diachronic_tcp__eebo_tcp__1548__a02882": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13927,
+    "checked_tokens_len3plus": 10450,
+    "oov_count": 4337,
+    "oov_rate": 0.41502
+  },
+  "diachronic_tcp__eebo_tcp__1549__a02883": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11831,
+    "checked_tokens_len3plus": 8735,
+    "oov_count": 3093,
+    "oov_rate": 0.35409
+  },
+  "diachronic_tcp__eebo_tcp__1545__a02886": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41261,
+    "checked_tokens_len3plus": 31733,
+    "oov_count": 15318,
+    "oov_rate": 0.48272
+  },
+  "diachronic_tcp__eebo_tcp__1553__a03083": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4357,
+    "checked_tokens_len3plus": 3447,
+    "oov_count": 1785,
+    "oov_rate": 0.51784
+  },
+  "diachronic_tcp__eebo_tcp__1554__a03440": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8483,
+    "checked_tokens_len3plus": 6511,
+    "oov_count": 2357,
+    "oov_rate": 0.362
+  },
+  "diachronic_tcp__eebo_tcp__1547__a03519": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43545,
+    "checked_tokens_len3plus": 33483,
+    "oov_count": 13275,
+    "oov_rate": 0.39647
+  },
+  "diachronic_tcp__eebo_tcp__1549__a03622": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 39074,
+    "checked_tokens_len3plus": 29751,
+    "oov_count": 12983,
+    "oov_rate": 0.43639
+  },
+  "diachronic_tcp__eebo_tcp__1550__a03896": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13788,
+    "checked_tokens_len3plus": 10359,
+    "oov_count": 4603,
+    "oov_rate": 0.44435
+  },
+  "diachronic_tcp__eebo_tcp__1542__a04512": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13291,
+    "checked_tokens_len3plus": 10639,
+    "oov_count": 4383,
+    "oov_rate": 0.41197
+  },
+  "diachronic_tcp__eebo_tcp__1558__a04666": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43960,
+    "checked_tokens_len3plus": 35029,
+    "oov_count": 11985,
+    "oov_rate": 0.34215
+  },
+  "diachronic_tcp__eebo_tcp__1545__a04696": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41656,
+    "checked_tokens_len3plus": 32243,
+    "oov_count": 13466,
+    "oov_rate": 0.41764
+  },
+  "diachronic_tcp__eebo_tcp__1554__a04917": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14233,
+    "checked_tokens_len3plus": 11261,
+    "oov_count": 4201,
+    "oov_rate": 0.37306
+  },
+  "diachronic_tcp__eebo_tcp__1556__a04924": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17437,
+    "checked_tokens_len3plus": 13151,
+    "oov_count": 5187,
+    "oov_rate": 0.39442
+  },
+  "diachronic_tcp__eebo_tcp__1572__a00364": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11459,
+    "checked_tokens_len3plus": 8766,
+    "oov_count": 2865,
+    "oov_rate": 0.32683
+  },
+  "diachronic_tcp__eebo_tcp__1579__a00400": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 30612,
+    "checked_tokens_len3plus": 25046,
+    "oov_count": 7347,
+    "oov_rate": 0.29334
+  },
+  "diachronic_tcp__eebo_tcp__1564__a00446": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 36073,
+    "checked_tokens_len3plus": 28938,
+    "oov_count": 12329,
+    "oov_rate": 0.42605
+  },
+  "diachronic_tcp__eebo_tcp__1567__a00498": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 18002,
+    "checked_tokens_len3plus": 14037,
+    "oov_count": 4767,
+    "oov_rate": 0.3396
+  },
+  "diachronic_tcp__eebo_tcp__1572__a00662": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45622,
+    "checked_tokens_len3plus": 33948,
+    "oov_count": 11649,
+    "oov_rate": 0.34314
+  },
+  "diachronic_tcp__eebo_tcp__1572__a00687": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7029,
+    "checked_tokens_len3plus": 5407,
+    "oov_count": 2849,
+    "oov_rate": 0.52691
+  },
+  "diachronic_tcp__eebo_tcp__1577__a00808": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24251,
+    "checked_tokens_len3plus": 18906,
+    "oov_count": 6124,
+    "oov_rate": 0.32392
+  },
+  "diachronic_tcp__eebo_tcp__1574__a01300": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9972,
+    "checked_tokens_len3plus": 7582,
+    "oov_count": 1973,
+    "oov_rate": 0.26022
+  },
+  "diachronic_tcp__eebo_tcp__1571__a01327": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13160,
+    "checked_tokens_len3plus": 9811,
+    "oov_count": 2652,
+    "oov_rate": 0.27031
+  },
+  "diachronic_tcp__eebo_tcp__1577__a01331": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12985,
+    "checked_tokens_len3plus": 10296,
+    "oov_count": 3301,
+    "oov_rate": 0.32061
+  },
+  "diachronic_tcp__eebo_tcp__1577__a01335": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44245,
+    "checked_tokens_len3plus": 34591,
+    "oov_count": 9888,
+    "oov_rate": 0.28585
+  },
+  "diachronic_tcp__eebo_tcp__1577__a01336": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 38017,
+    "checked_tokens_len3plus": 29746,
+    "oov_count": 8512,
+    "oov_rate": 0.28616
+  },
+  "diachronic_tcp__eebo_tcp__1575__a01354": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19496,
+    "checked_tokens_len3plus": 16149,
+    "oov_count": 6147,
+    "oov_rate": 0.38064
+  },
+  "diachronic_tcp__eebo_tcp__1570__a01365": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14112,
+    "checked_tokens_len3plus": 10899,
+    "oov_count": 4459,
+    "oov_rate": 0.40912
+  },
+  "diachronic_tcp__eebo_tcp__1573__a01513": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45461,
+    "checked_tokens_len3plus": 34666,
+    "oov_count": 11995,
+    "oov_rate": 0.34602
+  },
+  "diachronic_tcp__eebo_tcp__1577__a01666": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 31297,
+    "checked_tokens_len3plus": 24830,
+    "oov_count": 7800,
+    "oov_rate": 0.31414
+  },
+  "diachronic_tcp__eebo_tcp__1576__a01749": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10402,
+    "checked_tokens_len3plus": 8025,
+    "oov_count": 2633,
+    "oov_rate": 0.3281
+  },
+  "diachronic_tcp__eebo_tcp__1570__a01792": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11166,
+    "checked_tokens_len3plus": 8991,
+    "oov_count": 2493,
+    "oov_rate": 0.27728
+  },
+  "diachronic_tcp__eebo_tcp__1573__a01843": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6131,
+    "checked_tokens_len3plus": 4710,
+    "oov_count": 1571,
+    "oov_rate": 0.33355
+  },
+  "diachronic_tcp__eebo_tcp__1579__a01953": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12486,
+    "checked_tokens_len3plus": 10054,
+    "oov_count": 3558,
+    "oov_rate": 0.35389
+  },
+  "diachronic_tcp__eebo_tcp__1570__a01987": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10245,
+    "checked_tokens_len3plus": 7843,
+    "oov_count": 3062,
+    "oov_rate": 0.39041
+  },
+  "diachronic_tcp__eebo_tcp__1571__a02008": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6706,
+    "checked_tokens_len3plus": 4874,
+    "oov_count": 2288,
+    "oov_rate": 0.46943
+  },
+  "diachronic_tcp__eebo_tcp__1577__a02027": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43711,
+    "checked_tokens_len3plus": 33946,
+    "oov_count": 13058,
+    "oov_rate": 0.38467
+  },
+  "diachronic_tcp__eebo_tcp__1570__a02229": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19922,
+    "checked_tokens_len3plus": 15178,
+    "oov_count": 5535,
+    "oov_rate": 0.36467
+  },
+  "diachronic_tcp__eebo_tcp__1564__a02242": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10453,
+    "checked_tokens_len3plus": 8027,
+    "oov_count": 2635,
+    "oov_rate": 0.32827
+  },
+  "diachronic_tcp__eebo_tcp__1569__a02288": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12907,
+    "checked_tokens_len3plus": 10242,
+    "oov_count": 3697,
+    "oov_rate": 0.36096
+  },
+  "diachronic_tcp__eebo_tcp__1590__a00009": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5426,
+    "checked_tokens_len3plus": 4337,
+    "oov_count": 1087,
+    "oov_rate": 0.25063
+  },
+  "diachronic_tcp__eebo_tcp__1588__a00249": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20860,
+    "checked_tokens_len3plus": 16186,
+    "oov_count": 5482,
+    "oov_rate": 0.33869
+  },
+  "diachronic_tcp__eebo_tcp__1593__a00259": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6840,
+    "checked_tokens_len3plus": 5554,
+    "oov_count": 1159,
+    "oov_rate": 0.20868
+  },
+  "diachronic_tcp__eebo_tcp__1589__a00271": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9823,
+    "checked_tokens_len3plus": 7976,
+    "oov_count": 2797,
+    "oov_rate": 0.35068
+  },
+  "diachronic_tcp__eebo_tcp__1599__a00546": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 22569,
+    "checked_tokens_len3plus": 17133,
+    "oov_count": 4840,
+    "oov_rate": 0.2825
+  },
+  "diachronic_tcp__eebo_tcp__1599__a00565": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13931,
+    "checked_tokens_len3plus": 10967,
+    "oov_count": 3293,
+    "oov_rate": 0.30026
+  },
+  "diachronic_tcp__eebo_tcp__1589__a00617": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45206,
+    "checked_tokens_len3plus": 35847,
+    "oov_count": 9021,
+    "oov_rate": 0.25165
+  },
+  "diachronic_tcp__eebo_tcp__1590__a00627": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44922,
+    "checked_tokens_len3plus": 36131,
+    "oov_count": 9942,
+    "oov_rate": 0.27517
+  },
+  "diachronic_tcp__eebo_tcp__1584__a00630": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 33652,
+    "checked_tokens_len3plus": 25814,
+    "oov_count": 8207,
+    "oov_rate": 0.31793
+  },
+  "diachronic_tcp__eebo_tcp__1588__a00634": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8730,
+    "checked_tokens_len3plus": 6706,
+    "oov_count": 2136,
+    "oov_rate": 0.31852
+  },
+  "diachronic_tcp__eebo_tcp__1592__a00635": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 42700,
+    "checked_tokens_len3plus": 32801,
+    "oov_count": 6944,
+    "oov_rate": 0.2117
+  },
+  "diachronic_tcp__eebo_tcp__1586__a00639": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8840,
+    "checked_tokens_len3plus": 6869,
+    "oov_count": 1886,
+    "oov_rate": 0.27457
+  },
+  "diachronic_tcp__eebo_tcp__1590__a00641": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4893,
+    "checked_tokens_len3plus": 3975,
+    "oov_count": 1022,
+    "oov_rate": 0.25711
+  },
+  "diachronic_tcp__eebo_tcp__1581__a00714": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 31877,
+    "checked_tokens_len3plus": 25279,
+    "oov_count": 8335,
+    "oov_rate": 0.32972
+  },
+  "diachronic_tcp__eebo_tcp__1590__a00748": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14722,
+    "checked_tokens_len3plus": 11870,
+    "oov_count": 3069,
+    "oov_rate": 0.25855
+  },
+  "diachronic_tcp__eebo_tcp__1592__a00800": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14180,
+    "checked_tokens_len3plus": 10973,
+    "oov_count": 3287,
+    "oov_rate": 0.29955
+  },
+  "diachronic_tcp__eebo_tcp__1591__a00801": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15814,
+    "checked_tokens_len3plus": 11757,
+    "oov_count": 3148,
+    "oov_rate": 0.26776
+  },
+  "diachronic_tcp__eebo_tcp__1591__a00819": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7939,
+    "checked_tokens_len3plus": 6073,
+    "oov_count": 1560,
+    "oov_rate": 0.25687
+  },
+  "diachronic_tcp__eebo_tcp__1583__a00924": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4476,
+    "checked_tokens_len3plus": 3752,
+    "oov_count": 1120,
+    "oov_rate": 0.29851
+  },
+  "diachronic_tcp__eebo_tcp__1580__a00931": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19254,
+    "checked_tokens_len3plus": 14754,
+    "oov_count": 4081,
+    "oov_rate": 0.2766
+  },
+  "diachronic_tcp__eebo_tcp__1581__a01100": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17326,
+    "checked_tokens_len3plus": 12788,
+    "oov_count": 6194,
+    "oov_rate": 0.48436
+  },
+  "diachronic_tcp__eebo_tcp__1589__a01258": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 36647,
+    "checked_tokens_len3plus": 28562,
+    "oov_count": 6901,
+    "oov_rate": 0.24161
+  },
+  "diachronic_tcp__eebo_tcp__1583__a01299": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44834,
+    "checked_tokens_len3plus": 34165,
+    "oov_count": 10302,
+    "oov_rate": 0.30154
+  },
+  "diachronic_tcp__eebo_tcp__1583__a01309": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43754,
+    "checked_tokens_len3plus": 33775,
+    "oov_count": 9716,
+    "oov_rate": 0.28767
+  },
+  "diachronic_tcp__eebo_tcp__1580__a01312": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11852,
+    "checked_tokens_len3plus": 8866,
+    "oov_count": 2384,
+    "oov_rate": 0.26889
+  },
+  "diachronic_tcp__eebo_tcp__1581__a01332": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24859,
+    "checked_tokens_len3plus": 18834,
+    "oov_count": 5117,
+    "oov_rate": 0.27169
+  },
+  "diachronic_tcp__eebo_tcp__1614__a00123": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 39687,
+    "checked_tokens_len3plus": 31041,
+    "oov_count": 7389,
+    "oov_rate": 0.23804
+  },
+  "diachronic_tcp__eebo_tcp__1605__a00307": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9105,
+    "checked_tokens_len3plus": 7142,
+    "oov_count": 2357,
+    "oov_rate": 0.33002
+  },
+  "diachronic_tcp__eebo_tcp__1616__a00406": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44914,
+    "checked_tokens_len3plus": 36322,
+    "oov_count": 9526,
+    "oov_rate": 0.26227
+  },
+  "diachronic_tcp__eebo_tcp__1614__a00409": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7956,
+    "checked_tokens_len3plus": 6342,
+    "oov_count": 1707,
+    "oov_rate": 0.26916
+  },
+  "diachronic_tcp__eebo_tcp__1603__a00415": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43174,
+    "checked_tokens_len3plus": 33247,
+    "oov_count": 7728,
+    "oov_rate": 0.23244
+  },
+  "diachronic_tcp__eebo_tcp__1615__a00448": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43819,
+    "checked_tokens_len3plus": 34224,
+    "oov_count": 7866,
+    "oov_rate": 0.22984
+  },
+  "diachronic_tcp__eebo_tcp__1618__a00461": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16433,
+    "checked_tokens_len3plus": 13128,
+    "oov_count": 3630,
+    "oov_rate": 0.27651
+  },
+  "diachronic_tcp__eebo_tcp__1614__a00514": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19952,
+    "checked_tokens_len3plus": 16026,
+    "oov_count": 4470,
+    "oov_rate": 0.27892
+  },
+  "diachronic_tcp__eebo_tcp__1604__a00515": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7611,
+    "checked_tokens_len3plus": 6058,
+    "oov_count": 1396,
+    "oov_rate": 0.23044
+  },
+  "diachronic_tcp__eebo_tcp__1606__a00527": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12256,
+    "checked_tokens_len3plus": 9685,
+    "oov_count": 3252,
+    "oov_rate": 0.33578
+  },
+  "diachronic_tcp__eebo_tcp__1608__a00554": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15334,
+    "checked_tokens_len3plus": 12105,
+    "oov_count": 2657,
+    "oov_rate": 0.2195
+  },
+  "diachronic_tcp__eebo_tcp__1615__a00564": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 21378,
+    "checked_tokens_len3plus": 16536,
+    "oov_count": 4428,
+    "oov_rate": 0.26778
+  },
+  "diachronic_tcp__eebo_tcp__1616__a00574": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15200,
+    "checked_tokens_len3plus": 12056,
+    "oov_count": 3225,
+    "oov_rate": 0.2675
+  },
+  "diachronic_tcp__eebo_tcp__1618__a00579": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 38064,
+    "checked_tokens_len3plus": 29876,
+    "oov_count": 7015,
+    "oov_rate": 0.2348
+  },
+  "diachronic_tcp__eebo_tcp__1604__a00668": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6129,
+    "checked_tokens_len3plus": 4674,
+    "oov_count": 1196,
+    "oov_rate": 0.25588
+  },
+  "diachronic_tcp__eebo_tcp__1616__a00669": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8493,
+    "checked_tokens_len3plus": 6592,
+    "oov_count": 1589,
+    "oov_rate": 0.24105
+  },
+  "diachronic_tcp__eebo_tcp__1617__a00670": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44557,
+    "checked_tokens_len3plus": 34994,
+    "oov_count": 8804,
+    "oov_rate": 0.25159
+  },
+  "diachronic_tcp__eebo_tcp__1611__a00671": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10963,
+    "checked_tokens_len3plus": 8325,
+    "oov_count": 2322,
+    "oov_rate": 0.27892
+  },
+  "diachronic_tcp__eebo_tcp__1604__a00726": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7469,
+    "checked_tokens_len3plus": 5829,
+    "oov_count": 1600,
+    "oov_rate": 0.27449
+  },
+  "diachronic_tcp__eebo_tcp__1604__a00753": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45483,
+    "checked_tokens_len3plus": 35441,
+    "oov_count": 8346,
+    "oov_rate": 0.23549
+  },
+  "diachronic_tcp__eebo_tcp__1616__a00777": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24193,
+    "checked_tokens_len3plus": 18826,
+    "oov_count": 5493,
+    "oov_rate": 0.29178
+  },
+  "diachronic_tcp__eebo_tcp__1605__a00796": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 30642,
+    "checked_tokens_len3plus": 23652,
+    "oov_count": 7164,
+    "oov_rate": 0.30289
+  },
+  "diachronic_tcp__eebo_tcp__1614__a00888": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10590,
+    "checked_tokens_len3plus": 8491,
+    "oov_count": 2504,
+    "oov_rate": 0.2949
+  },
+  "diachronic_tcp__eebo_tcp__1602__a00908": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44301,
+    "checked_tokens_len3plus": 34400,
+    "oov_count": 9863,
+    "oov_rate": 0.28672
+  },
+  "diachronic_tcp__eebo_tcp__1616__a00993": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7393,
+    "checked_tokens_len3plus": 5825,
+    "oov_count": 1532,
+    "oov_rate": 0.263
+  },
+  "diachronic_tcp__eebo_tcp__1623__a00003": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13286,
+    "checked_tokens_len3plus": 10562,
+    "oov_count": 2692,
+    "oov_rate": 0.25488
+  },
+  "diachronic_tcp__eebo_tcp__1631__a00166": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 21397,
+    "checked_tokens_len3plus": 15751,
+    "oov_count": 4393,
+    "oov_rate": 0.2789
+  },
+  "diachronic_tcp__eebo_tcp__1639__a00291": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13663,
+    "checked_tokens_len3plus": 10579,
+    "oov_count": 2854,
+    "oov_rate": 0.26978
+  },
+  "diachronic_tcp__eebo_tcp__1639__a00426": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20769,
+    "checked_tokens_len3plus": 16067,
+    "oov_count": 2215,
+    "oov_rate": 0.13786
+  },
+  "diachronic_tcp__eebo_tcp__1636__a00459": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20341,
+    "checked_tokens_len3plus": 15815,
+    "oov_count": 3012,
+    "oov_rate": 0.19045
+  },
+  "diachronic_tcp__eebo_tcp__1623__a00463": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13310,
+    "checked_tokens_len3plus": 10574,
+    "oov_count": 2693,
+    "oov_rate": 0.25468
+  },
+  "diachronic_tcp__eebo_tcp__1635__a00510": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7181,
+    "checked_tokens_len3plus": 5557,
+    "oov_count": 1108,
+    "oov_rate": 0.19939
+  },
+  "diachronic_tcp__eebo_tcp__1632__a00537": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 18820,
+    "checked_tokens_len3plus": 14846,
+    "oov_count": 4296,
+    "oov_rate": 0.28937
+  },
+  "diachronic_tcp__eebo_tcp__1623__a00541": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14539,
+    "checked_tokens_len3plus": 11258,
+    "oov_count": 2481,
+    "oov_rate": 0.22038
+  },
+  "diachronic_tcp__eebo_tcp__1633__a00549": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 15544,
+    "checked_tokens_len3plus": 11981,
+    "oov_count": 3005,
+    "oov_rate": 0.25081
+  },
+  "diachronic_tcp__eebo_tcp__1626__a00581": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8336,
+    "checked_tokens_len3plus": 6479,
+    "oov_count": 1790,
+    "oov_rate": 0.27628
+  },
+  "diachronic_tcp__eebo_tcp__1630__a00583": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6938,
+    "checked_tokens_len3plus": 5552,
+    "oov_count": 1537,
+    "oov_rate": 0.27684
+  },
+  "diachronic_tcp__eebo_tcp__1630__a00584": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6185,
+    "checked_tokens_len3plus": 4892,
+    "oov_count": 1322,
+    "oov_rate": 0.27024
+  },
+  "diachronic_tcp__eebo_tcp__1635__a00586": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7912,
+    "checked_tokens_len3plus": 6293,
+    "oov_count": 1689,
+    "oov_rate": 0.26839
+  },
+  "diachronic_tcp__eebo_tcp__1636__a00593": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44908,
+    "checked_tokens_len3plus": 35821,
+    "oov_count": 5966,
+    "oov_rate": 0.16655
+  },
+  "diachronic_tcp__eebo_tcp__1630__a00597": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44490,
+    "checked_tokens_len3plus": 34713,
+    "oov_count": 8642,
+    "oov_rate": 0.24896
+  },
+  "diachronic_tcp__eebo_tcp__1638__a00604": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44668,
+    "checked_tokens_len3plus": 34225,
+    "oov_count": 7580,
+    "oov_rate": 0.22148
+  },
+  "diachronic_tcp__eebo_tcp__1632__a00605": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7998,
+    "checked_tokens_len3plus": 6201,
+    "oov_count": 1460,
+    "oov_rate": 0.23545
+  },
+  "diachronic_tcp__eebo_tcp__1636__a00607": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7428,
+    "checked_tokens_len3plus": 5857,
+    "oov_count": 1665,
+    "oov_rate": 0.28428
+  },
+  "diachronic_tcp__eebo_tcp__1629__a00608": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8528,
+    "checked_tokens_len3plus": 6603,
+    "oov_count": 1669,
+    "oov_rate": 0.25276
+  },
+  "diachronic_tcp__eebo_tcp__1633__a00665": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44851,
+    "checked_tokens_len3plus": 35332,
+    "oov_count": 6844,
+    "oov_rate": 0.19371
+  },
+  "diachronic_tcp__eebo_tcp__1626__a00683": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4754,
+    "checked_tokens_len3plus": 3832,
+    "oov_count": 927,
+    "oov_rate": 0.24191
+  },
+  "diachronic_tcp__eebo_tcp__1628__a00733": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8375,
+    "checked_tokens_len3plus": 6513,
+    "oov_count": 1871,
+    "oov_rate": 0.28727
+  },
+  "diachronic_tcp__eebo_tcp__1621__a00746": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41624,
+    "checked_tokens_len3plus": 33231,
+    "oov_count": 6821,
+    "oov_rate": 0.20526
+  },
+  "diachronic_tcp__eebo_tcp__1626__a00756": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 38692,
+    "checked_tokens_len3plus": 29999,
+    "oov_count": 8239,
+    "oov_rate": 0.27464
+  },
+  "diachronic_tcp__eebo_tcp__1637__a00816": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 18797,
+    "checked_tokens_len3plus": 14809,
+    "oov_count": 2374,
+    "oov_rate": 0.16031
+  },
+  "diachronic_tcp__eebo_tcp__1631__a00818": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16874,
+    "checked_tokens_len3plus": 13516,
+    "oov_count": 3038,
+    "oov_rate": 0.22477
+  },
+  "diachronic_tcp__eebo_tcp__1632__a00980": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44347,
+    "checked_tokens_len3plus": 34890,
+    "oov_count": 6040,
+    "oov_rate": 0.17312
+  },
+  "diachronic_tcp__eebo_tcp__1623__a01012": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19473,
+    "checked_tokens_len3plus": 15632,
+    "oov_count": 4219,
+    "oov_rate": 0.2699
+  },
+  "diachronic_tcp__eebo_tcp__1629__a01020": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44738,
+    "checked_tokens_len3plus": 35748,
+    "oov_count": 9456,
+    "oov_rate": 0.26452
+  },
+  "diachronic_tcp__eebo_tcp__1640__a00289": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14875,
+    "checked_tokens_len3plus": 11544,
+    "oov_count": 1688,
+    "oov_rate": 0.14622
+  },
+  "diachronic_tcp__eebo_tcp__1640__a00643": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44638,
+    "checked_tokens_len3plus": 32878,
+    "oov_count": 3354,
+    "oov_rate": 0.10201
+  },
+  "diachronic_tcp__eebo_tcp__1640__a00695": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44662,
+    "checked_tokens_len3plus": 34870,
+    "oov_count": 8915,
+    "oov_rate": 0.25566
+  },
+  "diachronic_tcp__eebo_tcp__1640__a00765": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 18887,
+    "checked_tokens_len3plus": 14370,
+    "oov_count": 3700,
+    "oov_rate": 0.25748
+  },
+  "diachronic_tcp__eebo_tcp__1640__a00926": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5294,
+    "checked_tokens_len3plus": 4151,
+    "oov_count": 909,
+    "oov_rate": 0.21898
+  },
+  "diachronic_tcp__eebo_tcp__1640__a01059": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45789,
+    "checked_tokens_len3plus": 35805,
+    "oov_count": 7904,
+    "oov_rate": 0.22075
+  },
+  "diachronic_tcp__eebo_tcp__1640__a01344": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 41808,
+    "checked_tokens_len3plus": 33240,
+    "oov_count": 5883,
+    "oov_rate": 0.17699
+  },
+  "diachronic_tcp__eebo_tcp__1640__a01531": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11938,
+    "checked_tokens_len3plus": 9002,
+    "oov_count": 1135,
+    "oov_rate": 0.12608
+  },
+  "diachronic_tcp__eebo_tcp__1640__a01891": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 35142,
+    "checked_tokens_len3plus": 26978,
+    "oov_count": 3772,
+    "oov_rate": 0.13982
+  },
+  "diachronic_tcp__eebo_tcp__1640__a02199": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 21132,
+    "checked_tokens_len3plus": 16347,
+    "oov_count": 3755,
+    "oov_rate": 0.22971
+  },
+  "diachronic_tcp__eebo_tcp__1640__a02259": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7160,
+    "checked_tokens_len3plus": 5706,
+    "oov_count": 769,
+    "oov_rate": 0.13477
+  },
+  "diachronic_tcp__eebo_tcp__1640__a02260": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 40543,
+    "checked_tokens_len3plus": 32054,
+    "oov_count": 5486,
+    "oov_rate": 0.17115
+  },
+  "diachronic_tcp__eebo_tcp__1640__a02755": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 18397,
+    "checked_tokens_len3plus": 14773,
+    "oov_count": 3474,
+    "oov_rate": 0.23516
+  },
+  "diachronic_tcp__eebo_tcp__1640__a03196": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43352,
+    "checked_tokens_len3plus": 35877,
+    "oov_count": 7286,
+    "oov_rate": 0.20308
+  },
+  "diachronic_tcp__eebo_tcp__1640__a03346": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7879,
+    "checked_tokens_len3plus": 6117,
+    "oov_count": 1400,
+    "oov_rate": 0.22887
+  },
+  "diachronic_tcp__eebo_tcp__1640__a03347": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6900,
+    "checked_tokens_len3plus": 5455,
+    "oov_count": 1130,
+    "oov_rate": 0.20715
+  },
+  "diachronic_tcp__eebo_tcp__1640__a03599": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44306,
+    "checked_tokens_len3plus": 34038,
+    "oov_count": 5204,
+    "oov_rate": 0.15289
+  },
+  "diachronic_tcp__eebo_tcp__1640__a03603": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44411,
+    "checked_tokens_len3plus": 34589,
+    "oov_count": 5207,
+    "oov_rate": 0.15054
+  },
+  "diachronic_tcp__eebo_tcp__1640__a03735": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17393,
+    "checked_tokens_len3plus": 13285,
+    "oov_count": 1458,
+    "oov_rate": 0.10975
+  },
+  "diachronic_tcp__eebo_tcp__1640__a03966": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 26407,
+    "checked_tokens_len3plus": 20184,
+    "oov_count": 3937,
+    "oov_rate": 0.19506
+  },
+  "diachronic_tcp__eebo_tcp__1640__a04365": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 21369,
+    "checked_tokens_len3plus": 16564,
+    "oov_count": 4464,
+    "oov_rate": 0.2695
+  },
+  "diachronic_tcp__eebo_tcp__1640__a04831": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19799,
+    "checked_tokens_len3plus": 15291,
+    "oov_count": 3008,
+    "oov_rate": 0.19672
+  },
+  "diachronic_tcp__eebo_tcp__1640__a04838": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9938,
+    "checked_tokens_len3plus": 7893,
+    "oov_count": 1667,
+    "oov_rate": 0.2112
+  },
+  "diachronic_tcp__eebo_tcp__1640__a04986": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44853,
+    "checked_tokens_len3plus": 35137,
+    "oov_count": 5723,
+    "oov_rate": 0.16288
+  },
+  "diachronic_tcp__eebo_tcp__1640__a05465": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14061,
+    "checked_tokens_len3plus": 10632,
+    "oov_count": 1938,
+    "oov_rate": 0.18228
+  },
+  "diachronic_tcp__eebo_tcp__1660__a11197": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9651,
+    "checked_tokens_len3plus": 7328,
+    "oov_count": 497,
+    "oov_rate": 0.06782
+  },
+  "diachronic_tcp__eebo_tcp__1672__a23622": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44832,
+    "checked_tokens_len3plus": 34636,
+    "oov_count": 2618,
+    "oov_rate": 0.07559
+  },
+  "diachronic_tcp__eebo_tcp__1675__a23626": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 34823,
+    "checked_tokens_len3plus": 26204,
+    "oov_count": 2272,
+    "oov_rate": 0.0867
+  },
+  "diachronic_tcp__eebo_tcp__1679__a23635": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8791,
+    "checked_tokens_len3plus": 6773,
+    "oov_count": 533,
+    "oov_rate": 0.07869
+  },
+  "diachronic_tcp__eebo_tcp__1679__a23637": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 21188,
+    "checked_tokens_len3plus": 16340,
+    "oov_count": 948,
+    "oov_rate": 0.05802
+  },
+  "diachronic_tcp__eebo_tcp__1672__a23642": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5260,
+    "checked_tokens_len3plus": 4039,
+    "oov_count": 238,
+    "oov_rate": 0.05893
+  },
+  "diachronic_tcp__eebo_tcp__1676__a23649": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44593,
+    "checked_tokens_len3plus": 33875,
+    "oov_count": 1357,
+    "oov_rate": 0.04006
+  },
+  "diachronic_tcp__eebo_tcp__1676__a23656": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 22038,
+    "checked_tokens_len3plus": 16027,
+    "oov_count": 1405,
+    "oov_rate": 0.08766
+  },
+  "diachronic_tcp__eebo_tcp__1678__a23659": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44468,
+    "checked_tokens_len3plus": 32572,
+    "oov_count": 2687,
+    "oov_rate": 0.08249
+  },
+  "diachronic_tcp__eebo_tcp__1674__a23660": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 32513,
+    "checked_tokens_len3plus": 24948,
+    "oov_count": 1562,
+    "oov_rate": 0.06261
+  },
+  "diachronic_tcp__eebo_tcp__1679__a23661": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44561,
+    "checked_tokens_len3plus": 34025,
+    "oov_count": 2319,
+    "oov_rate": 0.06816
+  },
+  "diachronic_tcp__eebo_tcp__1673__a23663": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43863,
+    "checked_tokens_len3plus": 33030,
+    "oov_count": 2755,
+    "oov_rate": 0.08341
+  },
+  "diachronic_tcp__eebo_tcp__1660__a23672": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 26695,
+    "checked_tokens_len3plus": 20549,
+    "oov_count": 2420,
+    "oov_rate": 0.11777
+  },
+  "diachronic_tcp__eebo_tcp__1665__a23681": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5407,
+    "checked_tokens_len3plus": 4152,
+    "oov_count": 329,
+    "oov_rate": 0.07924
+  },
+  "diachronic_tcp__eebo_tcp__1677__a23713": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20436,
+    "checked_tokens_len3plus": 15872,
+    "oov_count": 1917,
+    "oov_rate": 0.12078
+  },
+  "diachronic_tcp__eebo_tcp__1673__a23715": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11545,
+    "checked_tokens_len3plus": 8948,
+    "oov_count": 776,
+    "oov_rate": 0.08672
+  },
+  "diachronic_tcp__eebo_tcp__1669__a23716": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45053,
+    "checked_tokens_len3plus": 34939,
+    "oov_count": 3235,
+    "oov_rate": 0.09259
+  },
+  "diachronic_tcp__eebo_tcp__1678__a23752": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44654,
+    "checked_tokens_len3plus": 34102,
+    "oov_count": 4384,
+    "oov_rate": 0.12856
+  },
+  "diachronic_tcp__eebo_tcp__1660__a23767": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10710,
+    "checked_tokens_len3plus": 8333,
+    "oov_count": 763,
+    "oov_rate": 0.09156
+  },
+  "diachronic_tcp__eebo_tcp__1662__a23768": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9437,
+    "checked_tokens_len3plus": 7355,
+    "oov_count": 662,
+    "oov_rate": 0.09001
+  },
+  "diachronic_tcp__eebo_tcp__1663__a23769": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7793,
+    "checked_tokens_len3plus": 5956,
+    "oov_count": 527,
+    "oov_rate": 0.08848
+  },
+  "diachronic_tcp__eebo_tcp__1666__a23770": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8294,
+    "checked_tokens_len3plus": 6424,
+    "oov_count": 535,
+    "oov_rate": 0.08328
+  },
+  "diachronic_tcp__eebo_tcp__1667__a23771": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9469,
+    "checked_tokens_len3plus": 7283,
+    "oov_count": 671,
+    "oov_rate": 0.09213
+  },
+  "diachronic_tcp__eebo_tcp__1671__a23806": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 43172,
+    "checked_tokens_len3plus": 33782,
+    "oov_count": 3837,
+    "oov_rate": 0.11358
+  },
+  "diachronic_tcp__eebo_tcp__1663__a23817": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8407,
+    "checked_tokens_len3plus": 6594,
+    "oov_count": 629,
+    "oov_rate": 0.09539
+  },
+  "diachronic_tcp__eebo_tcp__1695__a23601": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17796,
+    "checked_tokens_len3plus": 13658,
+    "oov_count": 945,
+    "oov_rate": 0.06919
+  },
+  "diachronic_tcp__eebo_tcp__1681__a23606": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44367,
+    "checked_tokens_len3plus": 34500,
+    "oov_count": 2536,
+    "oov_rate": 0.07351
+  },
+  "diachronic_tcp__eebo_tcp__1692__a23610": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4313,
+    "checked_tokens_len3plus": 3296,
+    "oov_count": 386,
+    "oov_rate": 0.11711
+  },
+  "diachronic_tcp__eebo_tcp__1699__a23627": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 42296,
+    "checked_tokens_len3plus": 31928,
+    "oov_count": 5713,
+    "oov_rate": 0.17893
+  },
+  "diachronic_tcp__eebo_tcp__1683__a23632": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9272,
+    "checked_tokens_len3plus": 6663,
+    "oov_count": 472,
+    "oov_rate": 0.07084
+  },
+  "diachronic_tcp__eebo_tcp__1690__a23636": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 33868,
+    "checked_tokens_len3plus": 24826,
+    "oov_count": 2602,
+    "oov_rate": 0.10481
+  },
+  "diachronic_tcp__eebo_tcp__1682__a23640": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9101,
+    "checked_tokens_len3plus": 6951,
+    "oov_count": 708,
+    "oov_rate": 0.10186
+  },
+  "diachronic_tcp__eebo_tcp__1680__a23666": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 32512,
+    "checked_tokens_len3plus": 24953,
+    "oov_count": 1564,
+    "oov_rate": 0.06268
+  },
+  "diachronic_tcp__eebo_tcp__1697__a23675": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44304,
+    "checked_tokens_len3plus": 33550,
+    "oov_count": 1865,
+    "oov_rate": 0.05559
+  },
+  "diachronic_tcp__eebo_tcp__1697__a23678": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6581,
+    "checked_tokens_len3plus": 5069,
+    "oov_count": 321,
+    "oov_rate": 0.06333
+  },
+  "diachronic_tcp__eebo_tcp__1681__a23679": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4510,
+    "checked_tokens_len3plus": 3460,
+    "oov_count": 293,
+    "oov_rate": 0.08468
+  },
+  "diachronic_tcp__eebo_tcp__1685__a23682": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8604,
+    "checked_tokens_len3plus": 6540,
+    "oov_count": 636,
+    "oov_rate": 0.09725
+  },
+  "diachronic_tcp__eebo_tcp__1684__a23717": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45282,
+    "checked_tokens_len3plus": 34517,
+    "oov_count": 2775,
+    "oov_rate": 0.0804
+  },
+  "diachronic_tcp__eebo_tcp__1694__a23734": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44226,
+    "checked_tokens_len3plus": 34367,
+    "oov_count": 3257,
+    "oov_rate": 0.09477
+  },
+  "diachronic_tcp__eebo_tcp__1694__a23773": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 31185,
+    "checked_tokens_len3plus": 24150,
+    "oov_count": 2712,
+    "oov_rate": 0.1123
+  },
+  "diachronic_tcp__eebo_tcp__1680__a23810": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5583,
+    "checked_tokens_len3plus": 4338,
+    "oov_count": 867,
+    "oov_rate": 0.19986
+  },
+  "diachronic_tcp__eebo_tcp__1699__a23821": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 22797,
+    "checked_tokens_len3plus": 16980,
+    "oov_count": 1380,
+    "oov_rate": 0.08127
+  },
+  "diachronic_tcp__eebo_tcp__1695__a23822": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16922,
+    "checked_tokens_len3plus": 12733,
+    "oov_count": 1672,
+    "oov_rate": 0.13131
+  },
+  "diachronic_tcp__eebo_tcp__1691__a23823": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 37785,
+    "checked_tokens_len3plus": 28405,
+    "oov_count": 1917,
+    "oov_rate": 0.06749
+  },
+  "diachronic_tcp__eebo_tcp__1699__a23828": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44134,
+    "checked_tokens_len3plus": 33511,
+    "oov_count": 3384,
+    "oov_rate": 0.10098
+  },
+  "diachronic_tcp__eebo_tcp__1693__a23829": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9051,
+    "checked_tokens_len3plus": 6890,
+    "oov_count": 670,
+    "oov_rate": 0.09724
+  },
+  "diachronic_tcp__eebo_tcp__1688__a23831": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 34177,
+    "checked_tokens_len3plus": 26140,
+    "oov_count": 2075,
+    "oov_rate": 0.07938
+  },
+  "diachronic_tcp__eebo_tcp__1692__a23834": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44653,
+    "checked_tokens_len3plus": 34070,
+    "oov_count": 5924,
+    "oov_rate": 0.17388
+  },
+  "diachronic_tcp__eebo_tcp__1699__a23973": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5185,
+    "checked_tokens_len3plus": 4096,
+    "oov_count": 340,
+    "oov_rate": 0.08301
+  },
+  "diachronic_tcp__eebo_tcp__1684__a23984": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10496,
+    "checked_tokens_len3plus": 8094,
+    "oov_count": 1509,
+    "oov_rate": 0.18643
+  },
+  "diachronic_tcp__eebo_tcp__1690__a24241": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9515,
+    "checked_tokens_len3plus": 7322,
+    "oov_count": 1013,
+    "oov_rate": 0.13835
+  },
+  "diachronic_tcp__evans_tcp__1700__n00750": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7852,
+    "checked_tokens_len3plus": 5911,
+    "oov_count": 466,
+    "oov_rate": 0.07884
+  },
+  "diachronic_tcp__evans_tcp__1700__n00768": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5597,
+    "checked_tokens_len3plus": 4236,
+    "oov_count": 334,
+    "oov_rate": 0.07885
+  },
+  "diachronic_tcp__evans_tcp__1700__n00773": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12183,
+    "checked_tokens_len3plus": 9226,
+    "oov_count": 733,
+    "oov_rate": 0.07945
+  },
+  "diachronic_tcp__evans_tcp__1700__n00782": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5463,
+    "checked_tokens_len3plus": 4231,
+    "oov_count": 658,
+    "oov_rate": 0.15552
+  },
+  "diachronic_tcp__evans_tcp__1700__n00787": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44324,
+    "checked_tokens_len3plus": 31283,
+    "oov_count": 3283,
+    "oov_rate": 0.10495
+  },
+  "diachronic_tcp__evans_tcp__1700__n00795": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5463,
+    "checked_tokens_len3plus": 4255,
+    "oov_count": 457,
+    "oov_rate": 0.1074
+  },
+  "diachronic_tcp__evans_tcp__1700__n00801": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 12872,
+    "checked_tokens_len3plus": 9396,
+    "oov_count": 670,
+    "oov_rate": 0.07131
+  },
+  "diachronic_tcp__evans_tcp__1701__n00809": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5788,
+    "checked_tokens_len3plus": 4647,
+    "oov_count": 241,
+    "oov_rate": 0.05186
+  },
+  "diachronic_tcp__evans_tcp__1701__n00863": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4496,
+    "checked_tokens_len3plus": 3350,
+    "oov_count": 393,
+    "oov_rate": 0.11731
+  },
+  "diachronic_tcp__evans_tcp__1702__n00869": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7366,
+    "checked_tokens_len3plus": 5757,
+    "oov_count": 545,
+    "oov_rate": 0.09467
+  },
+  "diachronic_tcp__evans_tcp__1702__n00896": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 21479,
+    "checked_tokens_len3plus": 16356,
+    "oov_count": 1190,
+    "oov_rate": 0.07276
+  },
+  "diachronic_tcp__evans_tcp__1703__n00968": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6195,
+    "checked_tokens_len3plus": 4843,
+    "oov_count": 342,
+    "oov_rate": 0.07062
+  },
+  "diachronic_tcp__evans_tcp__1703__n00989": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17676,
+    "checked_tokens_len3plus": 13482,
+    "oov_count": 884,
+    "oov_rate": 0.06557
+  },
+  "diachronic_tcp__evans_tcp__1710__n01237": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11267,
+    "checked_tokens_len3plus": 8652,
+    "oov_count": 683,
+    "oov_rate": 0.07894
+  },
+  "diachronic_tcp__evans_tcp__1714__n01402": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8364,
+    "checked_tokens_len3plus": 6493,
+    "oov_count": 431,
+    "oov_rate": 0.06638
+  },
+  "diachronic_tcp__evans_tcp__1716__n01545": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23095,
+    "checked_tokens_len3plus": 17696,
+    "oov_count": 1104,
+    "oov_rate": 0.06239
+  },
+  "diachronic_tcp__evans_tcp__1719__n01732": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 25701,
+    "checked_tokens_len3plus": 19390,
+    "oov_count": 1307,
+    "oov_rate": 0.06741
+  },
+  "diachronic_tcp__evans_tcp__1719__n01827": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 19797,
+    "checked_tokens_len3plus": 15437,
+    "oov_count": 1671,
+    "oov_rate": 0.10825
+  },
+  "diachronic_tcp__evans_tcp__1703__n15311": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8251,
+    "checked_tokens_len3plus": 6341,
+    "oov_count": 448,
+    "oov_rate": 0.07065
+  },
+  "diachronic_tcp__evans_tcp__1720__n01814": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16351,
+    "checked_tokens_len3plus": 12493,
+    "oov_count": 725,
+    "oov_rate": 0.05803
+  },
+  "diachronic_tcp__evans_tcp__1720__n01835": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20210,
+    "checked_tokens_len3plus": 15284,
+    "oov_count": 878,
+    "oov_rate": 0.05745
+  },
+  "diachronic_tcp__evans_tcp__1722__n02044": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6100,
+    "checked_tokens_len3plus": 4578,
+    "oov_count": 427,
+    "oov_rate": 0.09327
+  },
+  "diachronic_tcp__evans_tcp__1723__n02155": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4159,
+    "checked_tokens_len3plus": 3166,
+    "oov_count": 163,
+    "oov_rate": 0.05148
+  },
+  "diachronic_tcp__evans_tcp__1725__n02274": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9231,
+    "checked_tokens_len3plus": 7085,
+    "oov_count": 539,
+    "oov_rate": 0.07608
+  },
+  "diachronic_tcp__evans_tcp__1726__n02364": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6167,
+    "checked_tokens_len3plus": 4505,
+    "oov_count": 327,
+    "oov_rate": 0.07259
+  },
+  "diachronic_tcp__evans_tcp__1727__n02470": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6757,
+    "checked_tokens_len3plus": 4763,
+    "oov_count": 276,
+    "oov_rate": 0.05795
+  },
+  "diachronic_tcp__evans_tcp__1726__n02485": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8758,
+    "checked_tokens_len3plus": 6684,
+    "oov_count": 455,
+    "oov_rate": 0.06807
+  },
+  "diachronic_tcp__evans_tcp__1727__n02545": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16416,
+    "checked_tokens_len3plus": 11636,
+    "oov_count": 1136,
+    "oov_rate": 0.09763
+  },
+  "diachronic_tcp__evans_tcp__1729__n02838": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9892,
+    "checked_tokens_len3plus": 7617,
+    "oov_count": 544,
+    "oov_rate": 0.07142
+  },
+  "diachronic_tcp__evans_tcp__1731__n02999": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9994,
+    "checked_tokens_len3plus": 7769,
+    "oov_count": 367,
+    "oov_rate": 0.04724
+  },
+  "diachronic_tcp__evans_tcp__1735__n03254": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6898,
+    "checked_tokens_len3plus": 5430,
+    "oov_count": 424,
+    "oov_rate": 0.07808
+  },
+  "diachronic_tcp__evans_tcp__1737__n03376": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23779,
+    "checked_tokens_len3plus": 18754,
+    "oov_count": 828,
+    "oov_rate": 0.04415
+  },
+  "diachronic_tcp__evans_tcp__1737__n03437": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6958,
+    "checked_tokens_len3plus": 5292,
+    "oov_count": 410,
+    "oov_rate": 0.07748
+  },
+  "diachronic_tcp__evans_tcp__1738__n03453": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9901,
+    "checked_tokens_len3plus": 7585,
+    "oov_count": 583,
+    "oov_rate": 0.07686
+  },
+  "diachronic_tcp__evans_tcp__1739__n03681": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11773,
+    "checked_tokens_len3plus": 8996,
+    "oov_count": 626,
+    "oov_rate": 0.06959
+  },
+  "diachronic_tcp__evans_tcp__1720__n04177": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 46093,
+    "checked_tokens_len3plus": 35117,
+    "oov_count": 2505,
+    "oov_rate": 0.07133
+  },
+  "diachronic_tcp__evans_tcp__1733__n07583": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24606,
+    "checked_tokens_len3plus": 19082,
+    "oov_count": 2352,
+    "oov_rate": 0.12326
+  },
+  "diachronic_tcp__evans_tcp__1740__n03683": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9529,
+    "checked_tokens_len3plus": 7339,
+    "oov_count": 371,
+    "oov_rate": 0.05055
+  },
+  "diachronic_tcp__evans_tcp__1742__n03997": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23090,
+    "checked_tokens_len3plus": 17554,
+    "oov_count": 1464,
+    "oov_rate": 0.0834
+  },
+  "diachronic_tcp__evans_tcp__1742__n04107": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 46124,
+    "checked_tokens_len3plus": 35280,
+    "oov_count": 4063,
+    "oov_rate": 0.11516
+  },
+  "diachronic_tcp__evans_tcp__1743__n04182": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 46765,
+    "checked_tokens_len3plus": 35157,
+    "oov_count": 2602,
+    "oov_rate": 0.07401
+  },
+  "diachronic_tcp__evans_tcp__1743__n04240": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 20792,
+    "checked_tokens_len3plus": 15626,
+    "oov_count": 1387,
+    "oov_rate": 0.08876
+  },
+  "diachronic_tcp__evans_tcp__1743__n04335": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 17348,
+    "checked_tokens_len3plus": 13169,
+    "oov_count": 1120,
+    "oov_rate": 0.08505
+  },
+  "diachronic_tcp__evans_tcp__1746__n04608": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4954,
+    "checked_tokens_len3plus": 3880,
+    "oov_count": 380,
+    "oov_rate": 0.09794
+  },
+  "diachronic_tcp__evans_tcp__1746__n04630": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 38001,
+    "checked_tokens_len3plus": 28538,
+    "oov_count": 1870,
+    "oov_rate": 0.06553
+  },
+  "diachronic_tcp__evans_tcp__1745__n04651": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8546,
+    "checked_tokens_len3plus": 6670,
+    "oov_count": 323,
+    "oov_rate": 0.04843
+  },
+  "diachronic_tcp__evans_tcp__1746__n04960": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11903,
+    "checked_tokens_len3plus": 9217,
+    "oov_count": 785,
+    "oov_rate": 0.08517
+  },
+  "diachronic_tcp__evans_tcp__1747__n05030": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 44963,
+    "checked_tokens_len3plus": 34921,
+    "oov_count": 5604,
+    "oov_rate": 0.16048
+  },
+  "diachronic_tcp__evans_tcp__1749__n05090": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 9049,
+    "checked_tokens_len3plus": 6739,
+    "oov_count": 665,
+    "oov_rate": 0.09868
+  },
+  "diachronic_tcp__evans_tcp__1749__n05134": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6834,
+    "checked_tokens_len3plus": 5051,
+    "oov_count": 307,
+    "oov_rate": 0.06078
+  },
+  "diachronic_tcp__evans_tcp__1750__n05179": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 11077,
+    "checked_tokens_len3plus": 8437,
+    "oov_count": 632,
+    "oov_rate": 0.07491
+  },
+  "diachronic_tcp__evans_tcp__1752__n05401": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45435,
+    "checked_tokens_len3plus": 32102,
+    "oov_count": 2397,
+    "oov_rate": 0.07467
+  },
+  "diachronic_tcp__evans_tcp__1754__n05775": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8019,
+    "checked_tokens_len3plus": 5962,
+    "oov_count": 463,
+    "oov_rate": 0.07766
+  },
+  "diachronic_tcp__evans_tcp__1755__n05794": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16876,
+    "checked_tokens_len3plus": 13006,
+    "oov_count": 1184,
+    "oov_rate": 0.09103
+  },
+  "diachronic_tcp__evans_tcp__1751__n08827": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23797,
+    "checked_tokens_len3plus": 17391,
+    "oov_count": 758,
+    "oov_rate": 0.04359
+  },
+  "diachronic_tcp__ecco_tcp__1772__k019955_000": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 14494,
+    "checked_tokens_len3plus": 12051,
+    "oov_count": 1360,
+    "oov_rate": 0.11285
+  },
+  "diachronic_tcp__evans_tcp__1766__n08249": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7782,
+    "checked_tokens_len3plus": 6173,
+    "oov_count": 281,
+    "oov_rate": 0.04552
+  },
+  "diachronic_tcp__evans_tcp__1767__n08284": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 32906,
+    "checked_tokens_len3plus": 24890,
+    "oov_count": 2236,
+    "oov_rate": 0.08984
+  },
+  "diachronic_tcp__evans_tcp__1769__n09163": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 7824,
+    "checked_tokens_len3plus": 6014,
+    "oov_count": 363,
+    "oov_rate": 0.06036
+  },
+  "diachronic_tcp__evans_tcp__1771__n09743": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5692,
+    "checked_tokens_len3plus": 4674,
+    "oov_count": 564,
+    "oov_rate": 0.12067
+  },
+  "diachronic_tcp__evans_tcp__1773__n10204": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4818,
+    "checked_tokens_len3plus": 3713,
+    "oov_count": 442,
+    "oov_rate": 0.11904
+  },
+  "diachronic_tcp__evans_tcp__1773__n10282": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4836,
+    "checked_tokens_len3plus": 3867,
+    "oov_count": 436,
+    "oov_rate": 0.11275
+  },
+  "diachronic_tcp__evans_tcp__1774__n10432": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 16958,
+    "checked_tokens_len3plus": 13131,
+    "oov_count": 1099,
+    "oov_rate": 0.0837
+  },
+  "diachronic_tcp__evans_tcp__1774__n10500": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 13696,
+    "checked_tokens_len3plus": 10472,
+    "oov_count": 859,
+    "oov_rate": 0.08203
+  },
+  "diachronic_tcp__evans_tcp__1774__n10741": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 23587,
+    "checked_tokens_len3plus": 18333,
+    "oov_count": 1450,
+    "oov_rate": 0.07909
+  },
+  "diachronic_tcp__evans_tcp__1775__n10944": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 24217,
+    "checked_tokens_len3plus": 18437,
+    "oov_count": 1544,
+    "oov_rate": 0.08374
+  },
+  "diachronic_tcp__evans_tcp__1768__n11269": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 46288,
+    "checked_tokens_len3plus": 36762,
+    "oov_count": 3904,
+    "oov_rate": 0.1062
+  },
+  "diachronic_tcp__evans_tcp__1776__n11659": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4127,
+    "checked_tokens_len3plus": 3233,
+    "oov_count": 150,
+    "oov_rate": 0.0464
+  },
+  "diachronic_tcp__evans_tcp__1776__n11953": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 34174,
+    "checked_tokens_len3plus": 26888,
+    "oov_count": 3712,
+    "oov_rate": 0.13805
+  },
+  "diachronic_tcp__evans_tcp__1776__n12075": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 8278,
+    "checked_tokens_len3plus": 6381,
+    "oov_count": 641,
+    "oov_rate": 0.10045
+  },
+  "diachronic_tcp__evans_tcp__1779__n13970": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45583,
+    "checked_tokens_len3plus": 34014,
+    "oov_count": 3155,
+    "oov_rate": 0.09276
+  },
+  "diachronic_tcp__evans_tcp__1777__n16158": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5127,
+    "checked_tokens_len3plus": 3932,
+    "oov_count": 368,
+    "oov_rate": 0.09359
+  },
+  "diachronic_tcp__evans_tcp__1775__n18558": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 46735,
+    "checked_tokens_len3plus": 37273,
+    "oov_count": 3987,
+    "oov_rate": 0.10697
+  },
+  "diachronic_tcp__evans_tcp__1779__n28404": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 28018,
+    "checked_tokens_len3plus": 20800,
+    "oov_count": 2260,
+    "oov_rate": 0.10865
+  },
+  "diachronic_tcp__evans_tcp__1784__n14564": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 22664,
+    "checked_tokens_len3plus": 17940,
+    "oov_count": 1781,
+    "oov_rate": 0.09928
+  },
+  "diachronic_tcp__evans_tcp__1786__n15514": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5104,
+    "checked_tokens_len3plus": 4069,
+    "oov_count": 321,
+    "oov_rate": 0.07889
+  },
+  "diachronic_tcp__evans_tcp__1787__n16227": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6363,
+    "checked_tokens_len3plus": 4976,
+    "oov_count": 583,
+    "oov_rate": 0.11716
+  },
+  "diachronic_tcp__evans_tcp__1785__n16600": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5609,
+    "checked_tokens_len3plus": 4323,
+    "oov_count": 371,
+    "oov_rate": 0.08582
+  },
+  "diachronic_tcp__evans_tcp__1786__n17603": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5832,
+    "checked_tokens_len3plus": 4370,
+    "oov_count": 432,
+    "oov_rate": 0.09886
+  },
+  "diachronic_tcp__evans_tcp__1792__n18871": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4011,
+    "checked_tokens_len3plus": 3269,
+    "oov_count": 291,
+    "oov_rate": 0.08902
+  },
+  "diachronic_tcp__evans_tcp__1792__n19252": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6442,
+    "checked_tokens_len3plus": 4921,
+    "oov_count": 864,
+    "oov_rate": 0.17557
+  },
+  "diachronic_tcp__evans_tcp__1793__n19626": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4353,
+    "checked_tokens_len3plus": 3376,
+    "oov_count": 318,
+    "oov_rate": 0.09419
+  },
+  "diachronic_tcp__evans_tcp__1787__n20452": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 46259,
+    "checked_tokens_len3plus": 36593,
+    "oov_count": 4159,
+    "oov_rate": 0.11366
+  },
+  "diachronic_tcp__evans_tcp__1794__n21346": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4893,
+    "checked_tokens_len3plus": 3970,
+    "oov_count": 401,
+    "oov_rate": 0.10101
+  },
+  "diachronic_tcp__evans_tcp__1795__n22165": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 45947,
+    "checked_tokens_len3plus": 35637,
+    "oov_count": 4035,
+    "oov_rate": 0.11323
+  },
+  "diachronic_tcp__evans_tcp__1795__n22451": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 10277,
+    "checked_tokens_len3plus": 7677,
+    "oov_count": 703,
+    "oov_rate": 0.09157
+  },
+  "diachronic_tcp__evans_tcp__1796__n23842": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 6273,
+    "checked_tokens_len3plus": 4748,
+    "oov_count": 522,
+    "oov_rate": 0.10994
+  },
+  "diachronic_tcp__evans_tcp__1797__n24815": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 4458,
+    "checked_tokens_len3plus": 3445,
+    "oov_count": 357,
+    "oov_rate": 0.10363
+  },
+  "diachronic_tcp__evans_tcp__1798__n25415": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5855,
+    "checked_tokens_len3plus": 4584,
+    "oov_count": 478,
+    "oov_rate": 0.10428
+  },
+  "diachronic_tcp__evans_tcp__1798__n25888": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5615,
+    "checked_tokens_len3plus": 4507,
+    "oov_count": 533,
+    "oov_rate": 0.11826
+  },
+  "diachronic_tcp__evans_tcp__1799__n26521": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5508,
+    "checked_tokens_len3plus": 4341,
+    "oov_count": 439,
+    "oov_rate": 0.10113
+  },
+  "diachronic_tcp__evans_tcp__1799__n26856": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 5482,
+    "checked_tokens_len3plus": 4373,
+    "oov_count": 669,
+    "oov_rate": 0.15298
+  }
+}

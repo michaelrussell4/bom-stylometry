@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Raw, external, and large derived data (reproducible via pipeline scripts)
+data/raw/
+data/external/
+data/derived/
+data/processed/texts/
+*.pdf
+*.epub
+
+# Frontend build artifacts
+site/node_modules/
+site/dist/
+site/.astro/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp

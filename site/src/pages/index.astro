@@ -1,0 +1,120 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import audit from '../data/phase1_corpus_audit.json';
+import exp01 from '../data/exp01_jockers_vs_ensc.json';
+import exp02 from '../data/exp02_personal_relatives.json';
+import exp03 from '../data/exp03_mosiah_priority.json';
+import exp04 from '../data/exp04_open_set_attribution.json';
+import exp05 from '../data/exp05_orthogonal_segmentation.json';
+import exp06 from '../data/exp06_diachronic_dating.json';
+import exp07 from '../data/exp07_adversarial_audit.json';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const e1 = exp01.primary_results.skousen_earliest_text_regimes.controlled.B_with_js_holograph;
+const e2b = exp02.primary_results.strict_antecedents;
+const e3 = exp03.primary_results.controlled.large_vs_small_therefore_wherefore;
+const e4gi = exp04.control_group_sanity_check.controlled;
+const e4cd = exp04.primary_results.controlled.cosine_delta_with_pb_and_kjv.mean_distance_to_bom as Record<string, number>;
+const e5 = exp05.primary_results.controlled.unique_partial_r2_mfw150;
+const e6best = exp06.primary_results.best_tcp_bin_summary as Record<string, any>;
+const e7 = exp07.primary_results;
+---
+<BaseLayout title="Overview">
+  <section class="max-w-4xl space-y-4">
+    <div class="inline-flex items-center gap-2 pill border-accent-indigo/30 bg-accent-indigo/5 text-accent-indigo">
+      Reproducible Open-Set Stylometry Investigation
+    </div>
+    <h1 class="text-4xl sm:text-5xl font-semibold leading-tight">
+      Computational &amp; Forensic Authorship Analysis of the Book of Mormon
+    </h1>
+    <p class="text-base sm:text-lg text-muted leading-relaxed">
+      An end-to-end, from-scratch replication and adversarial stress test built on Royal Skousen's <em>The Earliest Text</em> (audited via WinRT OCR at {(audit.skousen_earliest_text_audit.ocr_oov_rate * 100).toFixed(2)}% OOV), clean 1769 Blayney KJV masking, strict scribe isolation, zero punctuation features, and strictly open-set classifiers across <strong>{audit.total_docs_included} documents ({(audit.total_words_included / 1_000_000).toFixed(2)}M words)</strong>.
+    </p>
+    <div class="flex flex-wrap gap-3 pt-2">
+      <a href={`${base}/attribution`} class="px-4 py-2 rounded-lg bg-ink text-white text-sm font-medium hover:bg-ink/90 transition-colors">Explore Open-Set Attribution →</a>
+      <a href={`${base}/diachronic`} class="px-4 py-2 rounded-lg bg-white border border-rule text-ink text-sm font-medium hover:bg-black/5 transition-colors">Diachronic EME Timeline</a>
+      <a href={`${base}/audit`} class="px-4 py-2 rounded-lg bg-white border border-rule text-ink text-sm font-medium hover:bg-black/5 transition-colors">Adversarial Self-Audit</a>
+    </div>
+  </section>
+
+  <section class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+    <div class="card">
+      <div class="metric-label">Corpus Scale</div>
+      <div class="metric-value mt-1">{(audit.total_words_included / 1_000_000).toFixed(2)}M</div>
+      <div class="text-xs text-muted mt-1">{audit.total_docs_included} included primary docs</div>
+    </div>
+    <div class="card">
+      <div class="metric-label">GI Control Separation</div>
+      <div class="metric-value mt-1">{(e4gi.gi_same_author_mean_score * 100).toFixed(1)}% / {(e4gi.gi_oos_mean_score * 100).toFixed(1)}%</div>
+      <div class="text-xs text-muted mt-1">Same-author vs. out-of-set impostors</div>
+    </div>
+    <div class="card">
+      <div class="metric-label">ENSC Open-Set Rejection</div>
+      <div class="metric-value mt-1">{(e1.open_ensc_unknown_rate * 100).toFixed(0)}%</div>
+      <div class="text-xs text-muted mt-1">BoM assigned to UNKNOWN (Regime B)</div>
+    </div>
+    <div class="card">
+      <div class="metric-label">Personal <em>which</em> (Strict)</div>
+      <div class="metric-value mt-1">{e2b.bom_earliest_ctrl.which_pct}%</div>
+      <div class="text-xs text-muted mt-1">vs. KJV {e2b.kjv_1769.which_pct}% &amp; Pseudo-Bib {e2b.pseudo_biblical_all.which_pct}%</div>
+    </div>
+  </section>
+
+  <section class="mt-10 card space-y-4">
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <h2 class="text-2xl font-semibold">Empirical Findings Across Four Competing Hypotheses</h2>
+      <span class="text-xs text-muted">Neutral scorecard — no foregone conclusion</span>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-left text-sm border-collapse">
+        <thead>
+          <tr class="border-b border-rule text-xs uppercase tracking-wider text-muted">
+            <th class="py-2.5 pr-4">Hypothesis</th>
+            <th class="py-2.5 pr-4">Consistent Empirical Signals</th>
+            <th class="py-2.5">Tension / Unexplained Evidence</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-rule/70 align-top">
+          <tr>
+            <td class="py-3 pr-4 font-semibold text-accent-indigo whitespace-nowrap">1. Ancient Multi-Author<br/><span class="text-xs font-normal text-muted">Translated Record</span></td>
+            <td class="py-3 pr-4">Open-set ENSC rejects {(e1.open_ensc_unknown_rate * 100).toFixed(0)}% of BoM chunks to <code>UNKNOWN</code>; claimed narrator carries unique partial R² = <strong>{e5.narrator_given_window_and_genre}</strong> controlling for window &amp; genre; Large/Small break aligns with source plates.</td>
+            <td class="py-3">Single-author controls (<em>Bleak House</em>, <em>Twain</em>) yield comparable/higher PERMANOVA R²; dictation window carries slightly larger partial R² (<strong>{e5.window_given_narrator_and_genre}</strong>); closest Cosine Delta neighbor on Pipeline B is clerk-dictated JS (<strong>{e4cd.joseph_smith_dictated?.toFixed(3)}</strong>).</td>
+          </tr>
+          <tr>
+            <td class="py-3 pr-4 font-semibold text-accent-crimson whitespace-nowrap">2. Joseph Smith Solo<br/><span class="text-xs font-normal text-muted">19th-c. Oral Composition</span></td>
+            <td class="py-3 pr-4">Strong <em>Mosiah</em>-priority shift (OR = <strong>{e3.odds_ratio}</strong>, dictation ρ = {exp03.primary_results.controlled.dictation_order_tests.therefore_vs_wherefore.spearman_rho}); <code>joseph_smith_dictated</code> sits closest in Pipeline B Cosine Delta (<strong>{e4cd.joseph_smith_dictated?.toFixed(3)}</strong>); single-author voice-switching controls reproduce internal separation.</td>
+            <td class="py-3">Strict personal <em>which</em> rate (<strong>{e2b.bom_earliest_ctrl.which_pct}%</strong>) diverges sharply from JS holographs (<strong>{e2b.joseph_smith_holograph.which_pct}%</strong>), JS dictated (<strong>{e2b.joseph_smith_dictated.which_pct}%</strong>), and pseudo-biblical controls (<strong>{e2b.pseudo_biblical_all.which_pct}%</strong>); significant distance remains between holograph &amp; dictated JS ({e7.dictation_shift_calibration.js_holo_to_js_dictated}).</td>
+          </tr>
+          <tr>
+            <td class="py-3 pr-4 font-semibold text-accent-amber whitespace-nowrap">3. 19th-c. Collaborative<br/><span class="text-xs font-normal text-muted">Spalding–Rigdon–Cowdery</span></td>
+            <td class="py-3 pr-4">Closed-set NSC reproduces Jockers (2008) relative shares (Rigdon 35.7%, Spalding 27.5%).</td>
+            <td class="py-3">Closed-set NSC forces 100% of unrelated controls (Dickens, Madison, Hawthorne, Melville) onto candidates at 83–91% probability. Under open-set ENSC, Cosine Delta, and GI with pseudo-biblical controls, Rigdon, Spalding, and Cowdery sit well outside BoM's cluster.</td>
+          </tr>
+          <tr>
+            <td class="py-3 pr-4 font-semibold text-accent-teal whitespace-nowrap">4. Early Modern English<br/><span class="text-xs font-normal text-muted">1530–1690 Translation</span></td>
+            <td class="py-3 pr-4">Strict personal <em>which</em> (<strong>{e2b.bom_earliest_ctrl.which_pct}%</strong>) substantially exceeds 19th-c. prose ({e2b.impostors_19c_prose.which_pct}%), pseudo-biblical controls ({e2b.pseudo_biblical_all.which_pct}%), and even 1769 KJV ({e2b.kjv_1769.which_pct}%); best-fit TCP bin is <strong>{e6best.bom_earliest_ctrl?.best_bin?.replace('_', '–') || '—'}</strong>.</td>
+            <td class="py-3">BoM personal <em>which</em> even exceeds 1550–1599 EEBO-TCP ({e2b.tcp_1550_1599.which_pct}%) and 1600–1649 ({e2b.tcp_1600_1649.which_pct}%); diachronic LM perplexity strongly reflects religious register and biblical vocabulary, requiring comparison against the 1740–1863 pseudo-biblical bin.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="mt-10 grid md:grid-cols-3 gap-4">
+    <a href={`${base}/corpus`} class="card hover:border-ink/40 transition-colors">
+      <div class="metric-label">Phase 1</div>
+      <h3 class="text-lg font-semibold mt-1">Corpus &amp; Hygiene Audit</h3>
+      <p class="text-xs text-muted mt-1">6/6 pytest invariants passed. Searchable 590-doc manifest, OCR OOV audit, and KJV masking breakdown.</p>
+    </a>
+    <a href={`${base}/replications`} class="card hover:border-ink/40 transition-colors">
+      <div class="metric-label">Phase 2</div>
+      <h3 class="text-lg font-semibold mt-1">Baseline Replications</h3>
+      <p class="text-xs text-muted mt-1">Jockers NSC vs. Schaalje ENSC, Carmack personal relative pronouns, and Metcalfe <em>Mosiah</em>-priority drift.</p>
+    </a>
+    <a href={`${base}/internal`} class="card hover:border-ink/40 transition-colors">
+      <div class="metric-label">Phase 3</div>
+      <h3 class="text-lg font-semibold mt-1">Narrator vs. Dictation</h3>
+      <p class="text-xs text-muted mt-1">Orthogonal partial R² comparing narrator, dictation window, and genre vs. <em>Federalist</em>, <em>Bleak House</em>, and <em>Twain</em>.</p>
+    </a>
+  </section>
+</BaseLayout>

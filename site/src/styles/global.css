@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #FAF9F6;
+    color: #14181F;
+    font-feature-settings: "kern" 1, "liga" 1;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased bg-paper text-ink;
+  }
+  h1, h2, h3 {
+    @apply font-serif tracking-tight text-ink;
+  }
+}
+
+.card {
+  @apply bg-white border border-rule rounded-xl p-5 shadow-[0_1px_2px_rgba(20,24,31,0.04)];
+}
+.metric-label {
+  @apply text-[11px] font-semibold uppercase tracking-[0.08em] text-muted;
+}
+.metric-value {
+  @apply font-serif text-2xl sm:text-3xl font-semibold text-ink tabular-nums;
+}
+.pill {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium border;
+}

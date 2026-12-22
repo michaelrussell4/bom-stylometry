@@ -1,0 +1,161 @@
+{
+  "edition": "ed1830_openscripture",
+  "total_raw_words": 268317,
+  "kjv_spans_count": 572,
+  "kjv_masked_words": 22135,
+  "formula_occurrences": 1162,
+  "formula_removed_words": 6888,
+  "total_controlled_words": 239294,
+  "top_25_spans": [
+    {
+      "start": 42558,
+      "end": 43646,
+      "length": 1088,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 229250,
+      "end": 229865,
+      "length": 615,
+      "kjv_book": "Malachi"
+    },
+    {
+      "start": 219873,
+      "end": 220487,
+      "length": 614,
+      "kjv_book": "Matthew"
+    },
+    {
+      "start": 39799,
+      "end": 40359,
+      "length": 560,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 219024,
+      "end": 219569,
+      "length": 545,
+      "kjv_book": "Matthew"
+    },
+    {
+      "start": 43653,
+      "end": 44182,
+      "length": 529,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 41160,
+      "end": 41681,
+      "length": 521,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 228287,
+      "end": 228784,
+      "length": 497,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 40700,
+      "end": 41155,
+      "length": 455,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 44850,
+      "end": 45294,
+      "length": 444,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 82937,
+      "end": 83323,
+      "length": 386,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 33236,
+      "end": 33570,
+      "length": 334,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 40366,
+      "end": 40695,
+      "length": 329,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 42094,
+      "end": 42418,
+      "length": 324,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 39482,
+      "end": 39791,
+      "length": 309,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 39185,
+      "end": 39455,
+      "length": 270,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 22831,
+      "end": 23094,
+      "length": 263,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 23492,
+      "end": 23745,
+      "length": 253,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 41848,
+      "end": 42085,
+      "length": 237,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 33802,
+      "end": 34036,
+      "length": 234,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 44503,
+      "end": 44723,
+      "length": 220,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 44188,
+      "end": 44380,
+      "length": 192,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 33629,
+      "end": 33797,
+      "length": 168,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 41686,
+      "end": 41843,
+      "length": 157,
+      "kjv_book": "Isaiah"
+    },
+    {
+      "start": 38869,
+      "end": 39022,
+      "length": 153,
+      "kjv_book": "Isaiah"
+    }
+  ]
+}

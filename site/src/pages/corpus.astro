@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CorpusDashboard from '../components/CorpusDashboard';
+---
+<BaseLayout title="Corpus & Hygiene Audit">
+  <div class="mb-6">
+    <h1 class="text-3xl font-semibold">Phase 1: Corpus Engineering &amp; Data Hygiene Audit</h1>
+    <p class="text-sm text-muted mt-1">Every hard protocol constraint is enforced in code and verified via automated <code>pytest</code> invariants before modeling.</p>
+  </div>
+  <CorpusDashboard client:load />
+</BaseLayout>

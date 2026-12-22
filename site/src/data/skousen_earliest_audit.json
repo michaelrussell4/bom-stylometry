@@ -1,0 +1,269 @@
+{
+  "source_pdf": "skousen_earliest_text.pdf",
+  "body_page_range": [
+    53,
+    784
+  ],
+  "ocr_pages_processed": 732,
+  "skipped_blank_or_chrome_pages": [
+    784
+  ],
+  "skousen_total_words": 269228,
+  "ed1830_total_words": 268317,
+  "word_count_delta": 911,
+  "word_count_delta_pct": 0.34,
+  "ocr_metrics": {
+    "unicode_long_s_normalized": 0,
+    "legacy_f_to_s_repairs": 0,
+    "hyphen_eol_repairs": 0,
+    "removed_header_lines": 0,
+    "total_alpha_tokens": 269267,
+    "checked_tokens_len3plus": 217888,
+    "oov_count": 1478,
+    "oov_rate": 0.00678,
+    "skousen_ligature_repairs": {
+      "yv_vv_to_w": 125,
+      "fi_ligature_repairs": 80,
+      "fused_ofthe": 5
+    }
+  },
+  "top_oov_tokens": [
+    [
+      "marvelous",
+      53
+    ],
+    [
+      "parhoron",
+      36
+    ],
+    [
+      "fullness",
+      33
+    ],
+    [
+      "morionton",
+      20
+    ],
+    [
+      "etc",
+      19
+    ],
+    [
+      "kishcumen",
+      19
+    ],
+    [
+      "miho",
+      14
+    ],
+    [
+      "traveled",
+      13
+    ],
+    [
+      "defense",
+      13
+    ],
+    [
+      "attackt",
+      13
+    ],
+    [
+      "savior",
+      12
+    ],
+    [
+      "today",
+      11
+    ],
+    [
+      "kingmen",
+      11
+    ],
+    [
+      "center",
+      9
+    ],
+    [
+      "nighttime",
+      9
+    ],
+    [
+      "cumorah",
+      9
+    ],
+    [
+      "armor",
+      8
+    ],
+    [
+      "grievious",
+      8
+    ],
+    [
+      "scimitars",
+      8
+    ],
+    [
+      "briars",
+      6
+    ],
+    [
+      "nithermost",
+      6
+    ],
+    [
+      "unequality",
+      6
+    ],
+    [
+      "headplates",
+      6
+    ],
+    [
+      "zenoch",
+      5
+    ],
+    [
+      "rebelleth",
+      4
+    ],
+    [
+      "formation",
+      4
+    ],
+    [
+      "offense",
+      4
+    ],
+    [
+      "tomorrow",
+      4
+    ],
+    [
+      "omni",
+      4
+    ],
+    [
+      "willfully",
+      4
+    ],
+    [
+      "muloch",
+      4
+    ],
+    [
+      "isay",
+      4
+    ],
+    [
+      "pled",
+      4
+    ],
+    [
+      "reunited",
+      4
+    ],
+    [
+      "marveled",
+      4
+    ],
+    [
+      "heighth",
+      4
+    ],
+    [
+      "harass",
+      4
+    ],
+    [
+      "abridgment",
+      3
+    ],
+    [
+      "mists",
+      3
+    ],
+    [
+      "condescension",
+      3
+    ]
+  ],
+  "per_book_comparison": {
+    "1 Nephi": {
+      "skousen_words": 25481,
+      "ed1830_words": 25252,
+      "chapters": 22
+    },
+    "2 Nephi": {
+      "skousen_words": 29525,
+      "ed1830_words": 29527,
+      "chapters": 33
+    },
+    "Jacob": {
+      "skousen_words": 9172,
+      "ed1830_words": 9168,
+      "chapters": 7
+    },
+    "Enos": {
+      "skousen_words": 1177,
+      "ed1830_words": 1171,
+      "chapters": 1
+    },
+    "Jarom": {
+      "skousen_words": 738,
+      "ed1830_words": 734,
+      "chapters": 1
+    },
+    "Omni": {
+      "skousen_words": 1410,
+      "ed1830_words": 1401,
+      "chapters": 1
+    },
+    "Words of Mormon": {
+      "skousen_words": 871,
+      "ed1830_words": 859,
+      "chapters": 1
+    },
+    "Mosiah": {
+      "skousen_words": 31415,
+      "ed1830_words": 31296,
+      "chapters": 29
+    },
+    "Alma": {
+      "skousen_words": 85798,
+      "ed1830_words": 85465,
+      "chapters": 63
+    },
+    "Helaman": {
+      "skousen_words": 20594,
+      "ed1830_words": 20476,
+      "chapters": 16
+    },
+    "3 Nephi": {
+      "skousen_words": 28763,
+      "ed1830_words": 28703,
+      "chapters": 30
+    },
+    "4 Nephi": {
+      "skousen_words": 1955,
+      "ed1830_words": 1951,
+      "chapters": 1
+    },
+    "Mormon": {
+      "skousen_words": 9478,
+      "ed1830_words": 9471,
+      "chapters": 9
+    },
+    "Ether": {
+      "skousen_words": 16721,
+      "ed1830_words": 16709,
+      "chapters": 15
+    },
+    "Moroni": {
+      "skousen_words": 6130,
+      "ed1830_words": 6134,
+      "chapters": 10
+    }
+  }
+}

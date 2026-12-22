@@ -1,0 +1,10 @@
+import { defineConfig } from 'astro/config';
+import react from '@astrojs/react';
+import tailwind from '@astrojs/tailwind';
+
+export default defineConfig({
+  site: 'https://michaelrussell4.github.io',
+  base: '/bom-stylometry',
+  integrations: [react(), tailwind()],
+  output: 'static',
+});
